@@ -1,5 +1,3 @@
-# Welcome to the wiki of AI4SD!
-
 AI, namely GenAI, is changing the way we do many activities, being software development one of them, an important one for our profession. 
 
 We aim to explore the current state of AI to effectively and surely assist software developers on performing typical activities of the software development lifecycle (SDLC), from requirements to delivery.
