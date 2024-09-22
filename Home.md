@@ -16,7 +16,7 @@ Each team will focus ideally on one single assistant or tool to develop and inte
 All teams will collaborate to co-architect, design, build, deploy and operate the overall system.
 
 * AI for Requirements Engineering. Supervised by Daniel Pinho. Classes 1MEIC03 and 1MEIC04.
-  * <add your assistant/tool name here>
+  * [<add your assistant/tool name here>](#)
   * ...
 * AI for Architecture and Design. Supervised by Carlos Duarte. Classes 1MEIC02 and 1MEIC06.
   * <add your assistant/tool name here>
