@@ -30,3 +30,6 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
 
 Since software development is a very broad topic, we will focus on supporting Agile Software Development (from user stories to acceptance tests and continuous delivery), eventually for a specific kind of applications and using a custom technological stack, still to be defined.
 
+## Architecture
+
+All teams will collaborate to architect, design, build, deploy and operate the overall system.
