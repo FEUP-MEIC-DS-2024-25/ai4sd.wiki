@@ -1,5 +1,24 @@
-Welcome to the GenAI4SD wiki!
+# Welcome to the wiki of AI4SD!
 
+AI, namely GenAI, is changing the way we do many activities, being software development one of them, an important one for our profession. 
 
+We aim to explore the current state of AI to effectively and surely assist software developers on performing typical activities of the software development lifecycle (SDLC), from requirements to delivery.
 
+## Vision 
+AI4SD is an integrated set of minimal AI assistants and tools that may help developers along the SDLC, to make software development **better and faster**. 
+
+## State of the art 
+We will start by researching existing and proven AI tools and approaches that might be suitable to be incorporated into a coherent set of tools.
+
+## One assistant per team 
+Each team will focus ideally on one single assistant or tool to develop and integrate in the whole ecosystem of assistants.
+
+All teams will collaborate to co-architect, design, build, deploy and operate the overall system.
+
+* AI for Requirements Engineering. Supervised by Daniel Pinho. Classes 1MEIC03 and 1MEIC04.
+* AI for Architecture and Design. Supervised by Carlos Duarte. Classes 1MEIC02 and 1MEIC06.
+* AI for Coding and Refactoring. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.
+* AI for Verification & Validation. Supervised by Mateus Silva. Classes 1MEIC01 and 1MEIC07.
+
+Since software development is a very broad topic, we will focus on supporting Agile Software Development (from user stories to acceptance tests and continuous delivery), eventually for a specific kind of applications and using a custom technological stack, still to be defined.
 
