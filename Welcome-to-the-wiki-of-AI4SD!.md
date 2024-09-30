@@ -14,7 +14,7 @@ Each team will focus ideally on one single assistant or tool to develop and inte
 All teams will collaborate to co-architect, design, build, deploy and operate the overall system.
 
 * AI for Requirements Engineering. Supervised by Daniel Pinho. Classes 1MEIC03 and 1MEIC04.
-  * [1MEIC04T02 : ReqToStory](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T02-:-ReqToStory)
+  * [1MEIC04T02 : ReqToStory](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T02:-ReqToStory)
   * ...
 * AI for Architecture and Design. Supervised by Carlos Duarte. Classes 1MEIC02 and 1MEIC06.
   * <add your assistant/tool name here>
