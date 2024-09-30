@@ -1,5 +1,4 @@
-The primary goal of our product is to facilitate the efficient classification of requirements, ensuring a more organized and structured approach. Additionally, it aims to produce detailed reports that provide valuable insights and analysis of those requirements, ultimately supporting better decision-making and project management processes.
-
+**RRBuddy** streamlines the requirements classification process and integrates with Google Cloud RAG. It automates report generation using a design template and supports requirements prioritization as to aid on the decision-making process. 
 
 ## Vision
 
