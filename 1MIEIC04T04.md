@@ -1,4 +1,4 @@
-Explain here in one or two sentences what is the goal of your product/assistant.  
+Our assistant aims to analyze a set of requirements and be able to provide some that are missing and may be relevant and/or point out others that may be redundant or not that admissable given the context. 
  
 More details about the product should be found here below, including the product vision, market research and domain analysis. 
  
