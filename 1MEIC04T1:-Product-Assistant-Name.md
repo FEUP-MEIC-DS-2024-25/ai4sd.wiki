@@ -1,6 +1,4 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
-
-More details about the product should be found here below, including the product vision, market research and domain analysis.
+The primary goal of our product is to facilitate the efficient classification of requirements, ensuring a more organized and structured approach. Additionally, it aims to produce detailed reports that provide valuable insights and analysis of those requirements, ultimately supporting better decision-making and project management processes.
 
 
 ## Vision
