@@ -1,0 +1,1 @@
+The purpose of our assistant is to convert requirements into user stories.
