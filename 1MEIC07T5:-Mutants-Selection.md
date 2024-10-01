@@ -2,7 +2,15 @@ The goal of our product is to produce and improve mutation tests based on a set 
 
 ## Vision
 
-Our product will receive an input from the user that gives information about the context of the code developed and unit tests already implemented. As an AI assistant, our goal is to generate mutation tests. 
+Our product will receive an input from the user that gives information about the context of the code developed and unit tests already implemented. As an AI assistant, our goal is to generate an extensive set of mutation tests and then select the most pertinent ones according to the user's input.
+
+
+
+
+
+
+
+
 
 Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
 
