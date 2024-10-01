@@ -52,10 +52,6 @@ Explain what a new developer should know in order to develop the tool, including
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
 ## Contributions
-
-Link to the factsheets of each team and of each team-member. For example:
-
- * [Team 1](factsheets/team1.md)
    * [Máximo Pereira](factsheets/john_doe.md) (PO)
    * [Eduardo Oliveira](factsheets/jane_doe.md)
    * [Ema Martins](factsheets/richard_doe.md) (SM)
