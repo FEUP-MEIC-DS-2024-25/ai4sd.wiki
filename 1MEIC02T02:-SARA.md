@@ -1,4 +1,4 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
+Our Software Architectural Repository Analyser will be responsible for analysing text-based artifacts (source-code, etc.) in software repositories and detect architectural patterns.
 
 More details about the product should be found here below, including the product vision, market research and domain analysis.
 
