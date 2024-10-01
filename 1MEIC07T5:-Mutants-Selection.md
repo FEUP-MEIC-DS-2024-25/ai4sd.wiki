@@ -1,8 +1,8 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
-
-More details about the product should be found here below, including the product vision, market research and domain analysis.
+The goal of our product is to produce and improve mutation tests based on a set of tests provided by the user. These tests are selected based on information given by the user.
 
 ## Vision
+
+
 
 Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
 
