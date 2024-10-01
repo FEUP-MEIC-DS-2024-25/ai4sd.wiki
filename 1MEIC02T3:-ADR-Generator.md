@@ -59,5 +59,5 @@ Link to the factsheets of each team and of each team-member.
    * [José Caríbe](factsheets/john_doe.md) (PO)
    * [Francisco Sousa](factsheets/richard_doe.md) (SM)
    * [Ana Carolina Brandão](factsheets/jane_doe.md)
-   * [Elton Tamele] (factsheets/richard_doe.md)
-   * [Antonio Augusto] (factsheets/richard_doe.md)
+   * [Elton Tamele](factsheets/richard_doe.md)
+   * [Antonio Augusto](factsheets/richard_doe.md)
