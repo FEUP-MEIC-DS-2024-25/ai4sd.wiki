@@ -2,8 +2,6 @@ The goal of our product is to produce and improve mutation tests based on a set 
 
 ## Vision
 
-
-
 Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
 
 ## Research
