@@ -1,4 +1,4 @@
-Analyze already-identified architectural patterns in software repositories and infer the associated design decisions. The output format should be an ADR (Architectural Decision Record) document.
+ADR Generator aims to assist software development teams in generating ADRs (Architectural Decision Records) for repositories with already identified architectural patterns.
 
 More details about the product should be found here below, including the product vision, market research and domain analysis.
 
