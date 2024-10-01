@@ -58,7 +58,7 @@ Link to the factsheets of each team and of each team-member. For example:
  * [Team 1](factsheets/team1.md)
    * [João Fernandes](factsheets/john_doe.md) (PO)
    * [Igor Andrade](factsheets/jane_doe.md)
-   * [Rita Lopes](factsheets/richard_doe.md) (SM)
+   * [Mª Rita Lopes](factsheets/richard_doe.md) (SM)
    * [João Sequeira](factsheets/jane_doe.md)
    * [Henrique Silva](factsheets/jane_doe.md)
 
