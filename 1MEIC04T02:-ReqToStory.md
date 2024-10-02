@@ -1,8 +1,14 @@
-The purpose of our assistant is to convert requirements into user stories.
+Our assistant product, called ReqToStory, aims to convert requirements into user stories, thus automating this time-consuming task.
+
+More details about the product should be found here below, including the product vision, market research and domain analysis.
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+As the complexity of a project increases, the process of converting requirements into user stories becomes increasingly time-consuming and prone to human error. Our product assistant, called ReqToStory, is ready to help software developers with this task. ReqToStory will use various AI algorithms, such as Natural Language Processing (NLP) techniques, to generate user stories from a list of requirements.
+
+This task, when done manually, is quite time-consuming, so with this automation, developers will have more time to focus on other more complex and/or creative activities. In addition, the quality of user stories will improve because they will now be generated with a well-structured pattern, which means they will be more protected from human errors such as misinterpretation or miscommunication.
+
+It will be a great pleasure for us to see ReqToStory’s success, as it will mean that the product that we developed has managed to make a positive contribution in an area that is also of interest of us, because we are also a future user.
 
 ## Research
 
