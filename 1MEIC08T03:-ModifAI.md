@@ -2,6 +2,10 @@ The goal of this project is to develop an IntelliJ plugin that utilizes AI to su
 
 ## Vision
 
+The vision for ModifAI is to enhance software development by integrating AI-driven refactoring suggestions into IntelliJ. Acting as an intelligent assistant, ModifAI will analyze code in real-time and offer personalized improvements to boost code quality, maintainability, and performance.
+
+By focusing on areas like simplifying methods, reducing redundancy, and improving naming, ModifAI helps developers maintain high coding standards with minimal effort. Unlike static tools, it delivers context-aware suggestions tailored to the developer’s style and project needs, aiming to reduce technical debt and promote cleaner, more scalable code.
+
 Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
 
 ## Research
