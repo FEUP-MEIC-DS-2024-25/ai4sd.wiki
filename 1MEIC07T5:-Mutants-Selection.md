@@ -2,11 +2,11 @@ The goal of our product is to produce and improve mutation tests based on a set 
 
 ## Vision
 
-Our product will receive an input from the user that gives information about the context of the code developed and unit tests already implemented. As an AI assistant, our goal is to generate an extensive set of mutation tests and then select the most pertinent ones according to the user's input.
+Our vision is to create an AI chatbot that transforms the mutation testing. The chatbot will suggest improvements and cover weaknesses in the set that was provided and enhance the robustness and reliability of software.
 
+Our product will receive two prompts provided by the user. The first one being the context of the already developed code and what needs improvement in its tests and the second, the existing unit tests set. The chatbot then analyzes these inputs, identifies potential limitations and suggests refinements. It also generates more test cases that address uncovered scenarios, ensuring total coverage.
 
-
-
+As an AI assistant, the goal is to generate an extensive set of mutation tests and then select the most pertinent ones according to the user's input.
 
 
 
