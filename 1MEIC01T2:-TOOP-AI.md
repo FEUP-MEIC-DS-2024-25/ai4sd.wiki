@@ -55,7 +55,7 @@ Defer technical details to the technical documentation below, which should inclu
 
 Link to the factsheets of each team and of each team-member. For example:
 
- * [Team 2](factsheets/team1.md)
+ * [Team 2](factsheets/team2.md)
    * [Lucas Nakajima](factsheets/lucas_nakajima.md) (PO)
    * [Tomas Macedo](factsheets/tomas_macedo.md) (SM)
    * [Bianca Oliveira](factsheets/bianca_oliveira.md)
