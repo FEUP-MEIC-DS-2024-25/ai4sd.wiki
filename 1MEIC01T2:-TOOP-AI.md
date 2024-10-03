@@ -57,7 +57,7 @@ Link to the factsheets of each team and of each team-member. For example:
 
  * [Team 2](factsheets/team2.md)
    * [Lucas Nakajima](factsheets/lucas_nakajima.md) (PO)
-   * [Tomas Macedo](factsheets/tomas_macedo.md) (SM)
+   * [Tomás Macedo](factsheets/tomas_macedo.md) (SM)
    * [Bianca Oliveira](factsheets/bianca_oliveira.md)
    * [Rodrigo Pinheiro](factsheets/rodrigo_pinheiro.md)
    * [Ilies Sghiar](factsheets/ilies_sghiar.md)
