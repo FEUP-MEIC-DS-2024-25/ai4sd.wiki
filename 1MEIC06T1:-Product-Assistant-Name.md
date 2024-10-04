@@ -54,8 +54,8 @@ Defer technical details to the technical documentation below, which should inclu
 Link to the factsheets of each team and of each team-member:
 
  * [Team 1](factsheets/team1.md)
-   * [Carlota Leite](factsheets/john_doe.md) (PO)
-   * [Davide Teixeira](factsheets/richard_doe.md) (SM)
+   * [Carlota Leite](https://github.com/carlotaleite) (PO)
+   * [Davide Teixeira](https://github.com/Davide64-dev) (SM)
    * [Eduardo Sousa](factsheets/jane_doe.md)
-   * [Pedro Oliveira](factsheets/richard_doe.md)
-   * [Tomás Vicente](factsheets/fs.md)
+   * [Pedro Oliveira](https://github.com/pfpo)
+   * [Tomás Vicente](https://github.com/tomasvicente3)
