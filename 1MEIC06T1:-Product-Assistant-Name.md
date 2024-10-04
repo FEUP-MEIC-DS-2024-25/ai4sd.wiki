@@ -55,6 +55,7 @@ Link to the factsheets of each team and of each team-member:
 
  * [Team 1](factsheets/team1.md)
    * [Carlota Leite](factsheets/john_doe.md) (PO)
-   * [Richard Doe](factsheets/richard_doe.md) (SM)
-   * [Jane Doe](factsheets/jane_doe.md)
-   * [Richard Doe](factsheets/richard_doe.md) (SM)
+   * [Davide Teixeira](factsheets/richard_doe.md) (SM)
+   * [Eduardo Sousa](factsheets/jane_doe.md)
+   * [Pedro Oliveira](factsheets/richard_doe.md)
+   * [Tomás Vicente](factsheets/fs.md)
