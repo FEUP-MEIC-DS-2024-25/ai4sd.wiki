@@ -15,7 +15,10 @@ Survey of similar projects and analysis of their pros and cons when compared to 
  
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.). 
  
-## Architecture and design 
+## Architecture and design
+
+### Theme, Epics, etc...
+[AI Assistant Documentation - Opti Req](https://docs.google.com/document/d/1IFn9727xc2GZtxbQSV1H5NyTaCZg2iPnVn36GkB6FWk/edit?usp=sharing)
  
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.  
  
