@@ -1,6 +1,4 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
-
-More details about the product should be found here below, including the product vision, market research and domain analysis.
+**Story2Test** automates the conversion of User Stories into acceptance tests, revolutionizing the Agile development process. By streamlining this crucial task, this helps development teams save time and reduce errors while ensuring tests align with user requirements.
 
 ## Vision
 
