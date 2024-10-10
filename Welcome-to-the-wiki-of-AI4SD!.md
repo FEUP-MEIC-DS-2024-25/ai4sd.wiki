@@ -24,7 +24,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * <add your assistant/tool name here>
   * ...
 * AI for Verification & Validation. Supervised by Mateus Silva. Classes 1MEIC01 and 1MEIC07.
-  * <add your assistant/tool name here>
+  * [1MEIC01T01: AI Assistant for Code Evaluation](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1:-AI-Assistant-for-Code-Evaluation)
   * ...
 
 Since software development is a very broad topic, we will focus on supporting Agile Software Development (from user stories to acceptance tests and continuous delivery), eventually for a specific kind of applications and using a custom technological stack, still to be defined.
