@@ -4,6 +4,7 @@ With LavraAI, you can visualize the flowchart of your application with the click
 
 ## Vision
 Users like to abstract theories and knowledge into visual representation, so why not save "cpu resources" in understanding the code,finding problems or things that are complicating the flow of the work? This product envisions a code flow that is easy to understand and easy to pick up for users that are new to it's developement.
+The user ought not need to worry about the complicated function calls anymore, in just a few clicks of the mouse, they can see in the clear what is going on in the big picture with a sequence diagram for those who prefer a white box approach. And if they wish to check for the details they can expand each of the functions into flow diagrams of the control flow context.
 
 The [Vision](http://scrumbook.org.datasenter.no/value-stream/vision.html) is a description of how the product supports a desired future toward which an envisioned future Product Organization advances
 Typically, the Product Vision ([1], p. 24) covers these considerations:
