@@ -1,6 +1,6 @@
 LavraAI, your companion on code visualization.
 
-More details about the product should be found here below, including the product vision, market research and domain analysis.
+With LavraAI, you can visualize the flowchart of your application with the click of a button.
 
 ## Vision
 
