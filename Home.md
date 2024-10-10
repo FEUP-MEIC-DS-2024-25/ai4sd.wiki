@@ -23,7 +23,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * <add your assistant/tool name here>
   * ...
 * AI for Coding and Refactoring. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.
-  * <add your assistant/tool name here>
+  * aaaa
   * ...
 * AI for Verification & Validation. Supervised by Mateus Silva. Classes 1MEIC01 and 1MEIC07.
   * <add your assistant/tool name here>
