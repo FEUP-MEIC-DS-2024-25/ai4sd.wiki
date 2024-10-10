@@ -3,7 +3,7 @@ LavraAI, your companion on code visualization.
 With LavraAI, you can visualize the flowchart of your application with the click of a button.
 
 ## Vision
-Users like to abstract theories and knowledge into visual representation, so why not save "cpu resources" in understanding the code,finding problems or things that are complicating the flow of the work? This product envisions a code flow that is easy to understand and easy to pick up for users that are new to it's developement or those who want a fluid flow.
+Users like to abstract theories and knowledge into visual representation, so why not save "cpu resources" in understanding the code,finding problems or things that are complicating the flow of the work? This product envisions a code flow that is easy to understand and easy to pick up for users that are new to it's developement or those who want a fluid experience.
 
 Our product LavraAI is a VSCode extension embeded with AI that will surely save all the user's stress in understanding what other developers did, unlike the traditional boring IDE experience where they have to adventure by themselves in this jungle of function calls and branches. In just a few clicks of the mouse, they can see in the clear what is going on in the big picture with a sequence diagram. And if they wish to check for the details they can expand each of the functions into flow diagrams of the control flow context.
 
