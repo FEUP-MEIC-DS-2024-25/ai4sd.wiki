@@ -1,3 +1,5 @@
+The goal of our AI assistant is to use large language models (LLMs) to analyze architectural diagrams and other visual information in software repositories, enabling the inference and identification of architectural patterns present in the system.
+
 Explain here in one or two sentences what is the goal of your product/assistant. 
 
 More details about the product should be found here below, including the product vision, market research and domain analysis.
