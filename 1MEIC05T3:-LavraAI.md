@@ -51,6 +51,7 @@ Explain what a new developer should know in order to develop the tool, including
 
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
+<!--
 ## Contributions
 
 Link to the factsheets of each team and of each team-member. For example:
@@ -61,3 +62,4 @@ Link to the factsheets of each team and of each team-member. For example:
    * [Richard Doe](factsheets/richard_doe.md) (SM)
  * [Team 2](factsheets/team2.md)
    * ...
+->
