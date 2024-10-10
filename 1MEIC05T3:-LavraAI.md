@@ -7,7 +7,7 @@ Users like to abstract theories and knowledge into visual representation, so why
 
 The user ought not need to worry about the complicated function calls anymore! For dreamers who like to abstract and for those who are in search of a more interactive coding experience, in just a few clicks of the mouse, they can see in the clear what is going on in the big picture with a sequence diagram for those who prefer a white box approach. And if they wish to check for the details they can expand each of the functions into flow diagrams of the control flow context.
 
-Our product LavraAI will surely save all the user's stress in understanding what other developers did unlike the traditional boring IDE experience, where they have to adventure by themselves in this jungle of function calls and branches.
+Our product LavraAI is an AI that will surely save all the user's stress in understanding what other developers did unlike the traditional boring IDE experience, where they have to adventure by themselves in this jungle of function calls and branches.
 
 The [Vision](http://scrumbook.org.datasenter.no/value-stream/vision.html) is a description of how the product supports a desired future toward which an envisioned future Product Organization advances
 Typically, the Product Vision ([1], p. 24) covers these considerations:
@@ -70,9 +70,7 @@ Defer technical details to the technical documentation below, which should inclu
 Link to the factsheets of each team and of each team-member. For example:
 
  * [Team 1](factsheets/team1.md)
-   * [John Doe](factsheets/john_doe.md) (PO)
-   * [Jane Doe](factsheets/jane_doe.md)
-   * [Richard Doe](factsheets/richard_doe.md) (SM)
- * [Team 2](factsheets/team2.md)
-   * ...
+   * [João](factsheets/john_doe.md) (PO)
+   * [HaoChang Fu](factsheets/jane_doe.md)
+   * [Tiago Ribeiro](factsheets/richard_doe.md) (SM)
 ->
