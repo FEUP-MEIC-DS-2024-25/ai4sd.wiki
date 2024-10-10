@@ -26,6 +26,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * ...
 * AI for Coding and Refactoring. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.
   * [1MEIC08T2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T2)
+  * [1MEIC08T4](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T4:)
   * ...
 * AI for Verification & Validation. Supervised by Mateus Silva. Classes 1MEIC01 and 1MEIC07.
   * <add your assistant/tool name here>
