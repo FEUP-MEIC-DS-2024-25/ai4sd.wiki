@@ -1,5 +1,7 @@
 # Welcome to the ai4sd wiki!
 
+...
+
 AI, namely GenAI, is changing the way we do many activities, being software development one of them, an important one for our profession. 
 
 We aim to explore the current state of AI to effectively and surely assist software developers on performing typical activities of the software development lifecycle (SDLC), from requirements to delivery.
@@ -23,7 +25,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * <add your assistant/tool name here>
   * ...
 * AI for Coding and Refactoring. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.
-  * aaaa
+  * <add your assistant/tool name here>
   * ...
 * AI for Verification & Validation. Supervised by Mateus Silva. Classes 1MEIC01 and 1MEIC07.
   * <add your assistant/tool name here>
