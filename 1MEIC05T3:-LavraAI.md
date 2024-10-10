@@ -3,6 +3,15 @@ LavraAI, your companion on code visualization.
 With LavraAI, you can visualize the flowchart of your application with the click of a button.
 
 ## Vision
+Users like to abstract theories and knowledge into visual representation, so why not save "cpu resources" in understanding the code,finding problems or things that are complicating the flow of the work? This product envisions a code flow that is easy to understand and easy to pick up for users that are new to it's developement.
+
+The [Vision](http://scrumbook.org.datasenter.no/value-stream/vision.html) is a description of how the product supports a desired future toward which an envisioned future Product Organization advances
+Typically, the Product Vision ([1], p. 24) covers these considerations:
+
+Key features of the product
+Who is going to use the product
+Customer needs the product will address
+How the vendor will benefit
 
 Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
 
