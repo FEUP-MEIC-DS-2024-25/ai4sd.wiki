@@ -1,10 +1,11 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
+The goal of [name] is to evaluate the accessibility of websites/software 
 
 More details about the product should be found here below, including the product vision, market research and domain analysis.
 
 ## Vision
 
 Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+Using AI
 
 ## Research
 
@@ -55,8 +56,8 @@ Defer technical details to the technical documentation below, which should inclu
 
 Link to the factsheets of each team and of each team-member. For example:
 
- * [Team 1](factsheets/team1.md)
-   * [John Doe](factsheets/john_doe.md) (PO)
+ * [Team 4](factsheets/team1.md)
+   * [](factsheets/john_doe.md) (PO)
    * [Jane Doe](factsheets/jane_doe.md)
    * [Richard Doe](factsheets/richard_doe.md) (SM)
  * [Team 2](factsheets/team2.md)
