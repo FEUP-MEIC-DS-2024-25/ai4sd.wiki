@@ -2,7 +2,7 @@ The goal of the product is to generate Acceptance tests from the project require
 
 ## Vision
 
-Enjoying the power of AI, Req2Test envisions a world where converting software requirements to acceptance tests is efficient and accessible for all development teams. The objective is to eliminate the traditional lack of communication, reduce the margin of error, and speed up the development cycles, ensuring quality and reliability are always present. 
+Enjoying the power of AI, Req2Test envisions a world where converting software requirements to acceptance tests is efficient and accessible for all development teams.
 Our product aims to simplify the acceptance test generation, making it intuitive and helpful for technical or non-technical users to meet the non-functional and functional requirements of the clients. 
 
 ## Research
