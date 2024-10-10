@@ -2,7 +2,7 @@ Our product leverages AI to provide intelligent refactoring suggestions. By inte
 
 ## Vision
 
-The plugin will run within IntelliJ, analyzing open files for code smells and suggesting refactorings. These suggestions will showcase the differences between the old and new code, with justifications based on complexity metrics, such as time and space efficiency, to help developers make informed decisions.
+reFactorX will run within IntelliJ, analyzing open files for code smells and suggesting refactorings. These suggestions will showcase the differences between the old and new code, with justifications based on complexity metrics, such as time and space efficiency, to help developers make informed decisions.
 
 ## Research
 
