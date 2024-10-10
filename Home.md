@@ -1,4 +1,4 @@
-Welcome to the ai4sd wiki!
+# Welcome to the ai4sd wiki!
 
 AI, namely GenAI, is changing the way we do many activities, being software development one of them, an important one for our profession. 
 
