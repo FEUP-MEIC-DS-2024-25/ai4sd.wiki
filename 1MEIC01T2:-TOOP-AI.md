@@ -8,7 +8,7 @@ The assistant will examine object-oriented codebases and comprehend the code's s
 
 ## Research
 
-To evaluate the most relevant tools for unit test automation in object-oriented programming, we examined JUnit, NUnit, PyTest, and IntelliTest. These tools provide support for writing and automating unit tests and generating comprehensive tests for object-oriented codebases. Our analysis emphasizes capabilities related to automation, test coverage and ease of use.
+To evaluate the most relevant tools for unit test automation in object-oriented programming, we examined JUnit, NUnit, PyTest. These tools provide support for writing and automating unit tests and generating comprehensive tests for object-oriented codebases. Our analysis emphasizes capabilities related to automation, test coverage and ease of use.
 
 ### JUnit
 **Language Support**: Java
