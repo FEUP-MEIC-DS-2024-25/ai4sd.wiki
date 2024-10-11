@@ -1,10 +1,14 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
-
-More details about the product should be found here below, including the product vision, market research and domain analysis.
+Our goal with <projectname> is to help the process of Requirements Elicitation, the practice of researching and discovering the requirements of a system from users, customers, and other stakeholders, with a simple AI tool that can translate non-technical speech into technical requirements that developers can work with.
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+Non-technical speech recognition and its processing into technical requirements are <projectname>'s key features. Thus, <productname> would be used by an engineering project's Product Owners and Stakeholders to allow for a more streamlined Requirements Elicitation process.
+
+<projectname> addresses the need for clear communication, ensuring all team members understand project goals. It streamlines the process, reducing errors, misinterpretations, and delays while boosting collaboration between technical and non-technical teams.
+
+<projectname> differentiates itself in the market by addressing a common pain point: the communication gap between business stakeholders and development teams. This leads to increased customer satisfaction, as clients see faster project timelines and reduced rework due to misinterpretations. 
+
+Over time, it is possible to gather valuable data on common stakeholder-to-engineer communication patterns, potentially enhancing <projectname>'s AI/algorithm to better serve future clients, driving long-term innovation and competitiveness.
 
 ## Research
 
