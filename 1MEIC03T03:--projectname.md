@@ -41,7 +41,7 @@ Identify the main technologies, languages and frameworks used. Clearly identify 
 Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
 
 ##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
+Explain what a new developer to the project should know in order to develop the system, including how to build, run and test it in a development environment. 
 
 Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 
