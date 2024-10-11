@@ -14,8 +14,7 @@ Over time, it is possible to gather valuable data on common stakeholder-to-engin
 
 Here below are some similar tools and projects that we found during our research. We plan on using them as inspiration and to fix some of their issues.
 
-- IBM Engineering Requirements Management DOORS Next
-> This is a widely-used tool that helps capture, trace, and manage requirements throughout the project lifecycle using AI to analyze requirements, ensuring consistency and helping prevent conflicts. It facilitates collaboration among stakeholders and helps with traceability and impact analysis, however, the tool's setup is very complex. *<projectname>*, in contrast, aims for a more simple approach that will facilitate this process.
+- IBM Engineering Requirements Management DOORS Next <br> > This is a widely-used tool that helps capture, trace, and manage requirements throughout the project lifecycle using AI to analyze requirements, ensuring consistency and helping prevent conflicts. It facilitates collaboration among stakeholders and helps with traceability and impact analysis, however, the tool's setup is very complex. *<projectname>*, in contrast, aims for a more simple approach that will facilitate this process.
 
 
 
