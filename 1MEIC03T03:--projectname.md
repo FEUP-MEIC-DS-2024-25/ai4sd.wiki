@@ -12,13 +12,16 @@ Over time, it is possible to gather valuable data on common stakeholder-to-engin
 
 ## Research
 
-Here below are some similar tools and projects that we found during our research. We plan on using them as inspiration and to fix some of their issues.
+Listed here below are some similar tools and projects that we found during our research. We plan on using them as inspiration and to fix some of their issues.
 
 - IBM Engineering Requirements Management DOORS Next
 > This is a widely-used tool that helps capture, trace, and manage requirements throughout the project lifecycle using AI to analyze requirements, ensuring consistency and helping prevent conflicts. It facilitates collaboration among stakeholders and helps with traceability and impact analysis, however, the tool's setup is very complex. *<projectname>*, in contrast, aims for a more simple approach that will facilitate this process.
 
+- Jama Connect
+> Modern requirements management tool that leverages AI for better traceability and requirements analysis. It helps teams to capture, manage, and validate requirements, and provides traceability across the development lifecycle, offering strong traceability features, it's a good choice for complex projects. However, similarly to DOORS Next it has a steep learning curve, and is more adequate for larger scale projects, whereas *<projectname>* will be usable for smaller projects too.
 
-
+- Requirements Assistant by RequirementsAI
+> A real AI-based tool that helps automate requirements analysis. It uses NLP to extract and structure requirements from documents and stakeholder communications. It offers strong pros such as the automation of requirements gathering from text and support of documentation processing. On the other hand, NLP models might struggle with complex or ambiguous language. While <projectname> can't simply ignore the limitations of NLP, we have in mind different strategies to work around this. For instance, the mode, upon detection of ambiguous language, could prompt the stakeholder to confirm their intent.
 
 ## Domain Analysis
 
