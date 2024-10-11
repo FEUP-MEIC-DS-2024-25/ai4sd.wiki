@@ -1,4 +1,4 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
+FeatureCraft aims to improve the software development process by using AI to suggest useful features based on project requirements.
 
 More details about the product should be found here below, including the product vision, market research and domain analysis.
 
