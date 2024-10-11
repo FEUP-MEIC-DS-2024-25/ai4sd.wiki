@@ -8,8 +8,40 @@ The assistant will examine object-oriented codebases and comprehend the code's s
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+To evaluate the most relevant tools for unit test automation in object-oriented programming, we examined JUnit, NUnit, PyTest, and IntelliTest. These tools provide support for writing and automating unit tests and generating comprehensive tests for object-oriented codebases. Our analysis emphasizes capabilities related to automation, test coverage and ease of use.
 
+### JUnit
+**Language Support**: Java
+**Strengths**:
+- Strong integration with Java IDEs such as Eclipse, IntelliJ IDEA, and VS Code.
+- Provides annotations that simplify the creation and execution of unit tests.
+- Supports parameterized tests and assertions to cover various test scenarios.
+
+**Weaknesses**:
+- JUnit requires a manual approach to writing tests for each class and method, which might make it less efficient for large projects with complex class relationships.
+- Lack of direct support for automatically preserving or understanding class relationships; developers need to create explicit test suites to manage dependencies.
+
+### NUnit
+**Language Support**: C#/.NET
+**Strengths**:
+- Similar to JUnit but focused on the .NET ecosystem, providing a solid framework for unit testing in C# projects.
+- Well-integrated with Visual Studio and offers compatibility with CI/CD tools.
+- Supports data-driven testing with parameterized test cases, which enhances coverage of different scenarios.
+
+**Weaknesses**:
+- Like JUnit, NUnit requires developers to explicitly create unit tests, and while it is effective for testing individual methods, there is limited automation in preserving class relationships.
+- It lacks an autonomous mechanism to understand complex interdependencies among classes, requiring additional effort to create comprehensive test coverage.
+
+### PyTest
+**Language Support**: Python
+**Strengths**:
+- PyTest is known for its simplicity and ease of use, allowing quick setup and effective testing of Python projects.
+- It provides extensive plugins to facilitate testing, including fixtures and parameterized tests that ensure good coverage.
+- Offers features such as auto-discovery of test cases, which makes it more convenient for developers to organize and run tests.
+
+**Weaknesses**:
+- While PyTest does well with object-oriented Python projects, it lacks a built-in feature for analyzing and preserving class relationships.
+- The creation of unit tests still relies heavily on developer input, with no native support for autonomously generating tests for complex dependencies.
 
 ## Domain Analysis
 
