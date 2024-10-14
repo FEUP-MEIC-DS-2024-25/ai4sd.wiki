@@ -1,6 +1,8 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
+**WhatTheDuck** is an AI-powered assistant designed to boost your refactoring experience in VSCode. Not only is it a powerful tool, but it also takes the form of a Rubber Duck: the iconic problem-solving companion every developer needs.
 
-More details about the product should be found here below, including the product vision, market research and domain analysis.
+<div align="center">
+	<img src="https://github.com/user-attachments/assets/cc5b51eb-fb48-4028-8007-94e4f8730663">
+</div>
 
 ## Vision
 
@@ -53,11 +55,11 @@ Defer technical details to the technical documentation below, which should inclu
 
 ## Contributions
 
-Link to the factsheets of each team and of each team-member. For example:
+This project is being equally developed by:
 
- * [Team 1](factsheets/team1.md)
-   * [John Doe](factsheets/john_doe.md) (PO)
-   * [Jane Doe](factsheets/jane_doe.md)
-   * [Richard Doe](factsheets/richard_doe.md) (SM)
- * [Team 2](factsheets/team2.md)
-   * ...
+ * [Team 1](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic08t1)
+   * [João Fernandes](https://github.com/joaonevesf)
+   * [Pedro Madureira](https://github.com/pramadureira) (PO)
+   * [Sofia Pinto](https://github.com/SofiaViP) (SM)
+   * [Tomás Gaspar](https://github.com/Tomas-Gaspar)
+   * [Tomás Palma](https://github.com/tomaspalma)
