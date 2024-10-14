@@ -26,9 +26,12 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+The client did not impose any restrictions on the frameworks to be used, so we chose Express as our web framework to develop the backend API, which is built in the Node.js runtime, meaning there is a vast ecosystem of libraries available which will allow us to fearlessly extend the functionalities . It’s also an excellent choice for building robust and fast APIs, which aligns with our project’s goals. Although javascript is a garbage collected interpreted language, the main bottlenecks of our system are I/O operations so the performance difference between a compiled and interpreted language would not be that noticeable.
+The only languages which are supported for the development of Visual Studio Code extensions are JavaScript and TypeScript. We chose TypeScript due to its superior features, such as static typing.
+The client required that the AI model be free. With this restriction in mind, we compared both locally hosted and remotely hosted options. We arrived at the conclusion that hosting the model ourselves would be too resource intensive. Instead, we found Gemini to be the best solution. It allows for up to 15 requests per minute and 1500 per day, and has a well documented API.
+Finally, we plan to use Docker to ensure consistency across various environments.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+*Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.*
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
