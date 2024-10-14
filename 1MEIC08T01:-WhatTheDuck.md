@@ -1,8 +1,9 @@
 **WhatTheDuck** is an AI-powered assistant designed to boost your refactoring experience in VSCode. Not only is it a powerful tool, but it also takes the form of a Rubber Duck: the iconic problem-solving companion every developer needs.
 
 <div align="center">
-	<img src="https://github.com/user-attachments/assets/cc5b51eb-fb48-4028-8007-94e4f8730663">
+	<img src="https://github.com/user-attachments/assets/f7d3ab3b-9fa4-46d6-a6a3-b1695d04d1e7">
 </div>
+
 
 ## Vision
 
