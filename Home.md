@@ -34,6 +34,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * [1MEIC01T2: TOOP AI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T2:-TOOP-AI)
   * [1MEIC07T1: Story2Test](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T1:-Story2Test)
   * [1MEIC07T5](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T5:-Mutants-Selection)
+  * [1MEIC07T4](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T4:-BotChat)
   * ...
 
 Since software development is a very broad topic, we will focus on supporting Agile Software Development (from user stories to acceptance tests and continuous delivery), eventually for a specific kind of applications and using a custom technological stack, still to be defined.
