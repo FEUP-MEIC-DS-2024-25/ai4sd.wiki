@@ -1,8 +1,10 @@
-Our software 
+Our software aims to facilitate the process of unit testing with the help of an AI assistant.
 # Vision
+
 Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the Vision pattern in [The Scrum Book](http://scrumbook.org/).
 
 # Research
+When using similar products, usually the user needs have a good idea of what types of unit tests they want to do or give a detailed explanation of the context. Our tool aims to automatically read the files 
 Survey of similar projects and analysis of their pros and cons when compared to the product to be developed.
 
 # Domain Analysis
