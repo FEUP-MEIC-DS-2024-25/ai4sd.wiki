@@ -1,6 +1,10 @@
+X is an AI-powered tool to automatically generate comments for code.
+
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+The product vision for our AI-driven automatic comment generation tool is to enable developers to easily improve the readibility, maintanibility and overall quality of their code by helping them generate specific and useful documentation in an efficient way.
+
+In a world with increasingly complex and dynamic software, our tool aims to reduce the work on the developer's backs in documentation, allowing them to focus their time on code writing.
 
 ## Research
 
