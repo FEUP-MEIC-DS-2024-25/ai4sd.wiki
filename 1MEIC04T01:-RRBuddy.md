@@ -13,7 +13,19 @@ Ultimately, RRBuddy will become an indispensable tool for teams looking to optim
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+We discovered the following when investigating and investigating AI tools that might be relevant to our work:
+### Chat GPT
+#### What it is
+Based on prompts, ChatGPT, an AI language model created by OpenAI, can comprehend and produce text that appears human. It can be used to write material, answer queries, and help with brainstorming and knowledge summarization, among other things.
+
+#### Pros
+* **Automation of Repetitive Tasks**: Requirements engineers can save time by automating the requirements classification process with ChatGPT. It facilitates the rapid classification of needs into functional, non-functional, technical, and business requirements.
+* **Consistency**: ChatGPT can offer reliable classifications based on training data or pre-established criteria, which lowers human error and variability in requirement classification.
+* **Flexible and Adaptive**: It can be adjusted or modified to meet the needs of a particular project or domain and gradually increase accuracy.
+
+#### Cons
+* **Accuracy Limitations**: ChatGPT might not always classify data with high accuracy, particularly if the requirements are very technical or domain-specific. Complex or unclear requirements could be difficult for it to handle.
+* **Lack of Context**: It might overlook contextual details that a human analyst might notice. For instance, it could be difficult to comprehend connections between requirements or implicit needs.
 
 
 ## Domain Analysis
