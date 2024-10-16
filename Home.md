@@ -26,7 +26,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * ...
 * AI for Coding and Refactoring. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.
   * [1MEIC08T1: WhatTheDuck](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T01:-WhatTheDuck)
-  * [1MEIC08T2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T2)
+  * [1MEIC08T2: SPARK](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T2)
   * [1MEIC08T3: ModifAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T03:-ModifAI)
   * [1MEIC08T4: reFactorX](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T4:-reFactorX)
   * ...
