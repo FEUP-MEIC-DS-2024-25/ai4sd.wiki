@@ -3,22 +3,13 @@ LavraAI, your companion on code visualization.
 With LavraAI, you can visualize the flowchart of your application with the click of a button.
 
 ## Vision
-Users like to abstract theories and knowledge into visual representation, so why not save "cpu resources" in understanding the code,finding problems or things that are complicating the flow of the work? This product envisions a code flow that is easy to understand and easy to pick up for users that are new to it's developement or those who want a fluid experience.
+Users like to abstract theories and knowledge into visual representation, so why not save "cpu resources" in understanding the code and finding problems or things that are complicating the flow of the work? This product envisions a code flow that is easy to understand and easy to pick up for users that are new to its development or those who want a fluid experience.
 
-Our product LavraAI is a VSCode extension embeded with AI that will surely save all the user's stress in understanding what other developers did, unlike the traditional boring IDE experience where they have to adventure by themselves in this jungle of function calls and branches. In just a few clicks of the mouse, they can see in the clear what is going on in the big picture with a sequence diagram. And if they wish to check for the details they can expand each of the functions into flow diagrams of the control flow context.
-
-
-The [Vision](http://scrumbook.org.datasenter.no/value-stream/vision.html) is a description of how the product supports a desired future toward which an envisioned future Product Organization advances
-Typically, the Product Vision ([1], p. 24) covers these considerations:
-
-Key features of the product
-Who is going to use the product
-Customer needs the product will address
-How the vendor will benefit
-
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+Our product LavraAI is a VSCode extension embedded with AI that will surely save all the user's stress in understanding what other developers did, unlike the traditional boring IDE experience where they have to adventure by themselves in this jungle of function calls and branches. In just a few clicks of the mouse, they can see clearly what is going on in the big picture with a sequence diagram. And if they wish to check for the details they can expand each of the functions into flow diagrams of the control flow context.
 
 ## Research
+
+There is a VSCode extension that currently makes it possible to render a **PlantUML** in the VSCode IDE. However, that extension does not give the user the ability to translate a piece of code into the UML representation, which is the main selling point of our product.
 
 Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
 
