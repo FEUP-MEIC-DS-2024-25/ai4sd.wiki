@@ -1,4 +1,4 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
+GeraldAI is a project management assistant designed to help teams organize and analyze project data effectively. It can process various inputs, such as text files (e.g., meeting minutes), software engineering Q&A, GitHub repositories, and, potentially in the future, Google Drive and audio files, to provide insights into the project's current state and suggest next steps based on the collected information.
 
 More details about the product should be found here below, including the product vision, market research and domain analysis.
 
@@ -50,15 +50,3 @@ Explain how to use your tool from an user standpoint. This can include short vid
 Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
 
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
-
-## Contributions
-
-Link to the factsheets of each team and of each team-member. For example:
-
- * [Team 2](factsheets/team2.md)
-   * [António Azevedo](factsheets/antonio_azevedo.md)
-   * [Francisco Cardoso](factsheets/francisco_cardoso.md) (SM)
-   * [José Martins](factsheets/jose_martins.md) (PO)
-   * [Justin Pinheiro](factsheets/justin_pinheiro.md)
-   * [Madalena Ye](factsheets/madalena_ye.md)
-   * [Tomás Martins](factsheets/tomas_martins.md)
