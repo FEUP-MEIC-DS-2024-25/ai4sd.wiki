@@ -1,12 +1,5 @@
-Explain here in one or two sentences what is the goal of your product/assistant. 
-
-More details about the product should be found here below, including the product vision, market research and domain analysis.
 
 ## Vision
-
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
-
--draft
 
 The “AI Assistant for Code Evaluation” provides a powerful tool that uses AI to automatically evaluate code with regard to established standards, providing feedback in practice to developers. By analyzing the code, the assistant can detect conformity to widely accepted coding guidelines. It would help developers not only to improve code quality, but also to simplify the review process, ensuring consistency, reducing human error and speeding up delivery. Such AI-driven assessment promotes high standards, improves maintainability and increases software assurance in a wide range of domains.
 
