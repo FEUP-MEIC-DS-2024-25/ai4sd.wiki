@@ -16,7 +16,10 @@ In a rapidly changing world where the software keeps getting more and more compl
 
 Our X will be flexible/adaptable, allowing users to implement this tool in various programming and markup languages, such as Python and HTML. How our AI tool is going to be integrated (bash script, website, extension,...) is still to be determined.Just like the overall concept of AI, it will learn and improve over time, contributing to a better code understanding and maintenance across all teams and projects. 
 
-Regarding the customizability, 
+Regarding the customizability, users will be able to modify the settings of the AI Assistant, according to their needs, such as the technical depth of the comment (either novice or expert), the language (?) and many more…
+
+In our vision, the AI Assistant will change how developers and coders will do their documentation, saving time, reducing errors and ambiguity leading to a facilitated documentation process.
+
 
 ## Research
 
