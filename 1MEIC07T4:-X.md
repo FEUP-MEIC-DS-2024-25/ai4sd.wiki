@@ -13,7 +13,17 @@ In our vision, this AI Assistant will change how developers and coders will do t
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+To develop EasyComment, we researched already existing AI-based tools similar to the one we will develop.
+
+
+Docify is an automated code comment generator and documentation tool. It enables users to choose the format of the comments, the detail they have or the language they are written in and is able to comment a single function or complete files at a time.
+
+Akvelon also developed an Auto Comment AI-powered Extension that is able to automatically generate comment for selected snippets of code although not as customizable or powerful as Docify.
+
+Several other similar tools also exist, such as Docly, which is limited to Python, as well as various lesser-known tools developed by individuals rather than companies.
+
+Most of these are integrated into IDEs, with Visual Studio Code (VSCode) being the most prominent.
+
 
 
 ## Domain Analysis
