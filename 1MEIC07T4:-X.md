@@ -2,23 +2,13 @@ X is an AI-powered tool to automatically generate comments for code.
 
 ## Vision
 
-Draft 1
+In a rapidly changing world where software keeps getting more and more complex, it’s necessary to increase the efficiency and the pace at which developers work while still having a clear and understandable documentation of code. That’s what our tool, AI Assistant for Automatic Comment Generation, or for short, EasyComment, was created for. To enable developers to focus on the actual code and let EasyComment deal with documentation. Our tool will read the code, understand it and based on it, generate concise comments for functions, methods, tests, among others.
 
-The product vision for our AI-driven automatic comment generation tool is to enable developers to easily improve the readibility, maintanibility and overall quality of their code by helping them generate specific and useful documentation in an efficient way.
+EasyComment will be flexible/adaptable, allowing users to implement this tool in various programming and markup languages, such as Python and HTML. 
 
-In a world with increasingly complex and dynamic software, our tool aims to reduce the work on the developer's backs regarding documentation, allowing them to focus their time on code writing.
+Users will be able to modify the settings of the AI Assistant, according to their needs, such as the technical depth of the comment, the language in which the comments are generated, which functions should or should not be analysed, and so on.
 
-As we move forward, the team's focus will be to create an innovative and valuable product that will transform the way developers approach documentation.
-
-Draft 2
-
-In a rapidly changing world where the software keeps getting more and more complex, it’s necessary to increase the efficiency and the pace. That’s where our tool, AI Assistant for Automatic Comment Generation, or for short, X, was created for, giving the developers more time to focus and refine their code. Our X will read the code, understand it and based on it, generate concise comments for functions, methods and some more things.
-
-Our X will be flexible/adaptable, allowing users to implement this tool in various programming and markup languages, such as Python and HTML. How our AI tool is going to be integrated (bash script, website, extension,...) is still to be determined.Just like the overall concept of AI, it will learn and improve over time, contributing to a better code understanding and maintenance across all teams and projects. 
-
-Regarding the customizability, users will be able to modify the settings of the AI Assistant, according to their needs, such as the technical depth of the comment (either novice or expert), the language (?) and many more…
-
-In our vision, the AI Assistant will change how developers and coders will do their documentation, saving time, reducing errors and ambiguity leading to a facilitated documentation process.
+In our vision, this AI Assistant will change how developers and coders will do their documentation, saving time, reducing errors and ambiguity and ultimately leading to a facilitated documentation process.
 
 
 ## Research
