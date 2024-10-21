@@ -26,7 +26,17 @@ Similar to Cucumber (also a BDD tool), but specific to .NET environments.
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+### Class Diagram
+
+![ClassDiagram](https://github.com/user-attachments/assets/af3ba7f9-af8f-405d-aa2a-e02a5d86830d)
+
+### Activity Diagram
+
+![ActivityDiagram](https://github.com/user-attachments/assets/9d6d3877-56e8-48fa-ae69-533f21b6f6c0)
+
+### Sequence Diagram
+
+![SequenceDiagram](https://github.com/user-attachments/assets/5f9b5bc8-1ae8-4f20-be1c-7c7ddd6cca8e)
 
 ## Architecture and design
 
