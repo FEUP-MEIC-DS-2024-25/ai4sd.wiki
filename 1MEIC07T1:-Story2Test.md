@@ -10,8 +10,19 @@ We want to create a simple tool, yet very powerful, allowing users to almost eff
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+Below is a survey of similar projects and how they compare to our Story2Test project:
 
+**Cucumber:** 
+Cucumber is a widely used behaviour-driven development (BDD) tool that helps teams define tests in plain language and then automate them using Gherkin.
+
+* **Pros:** It has a very large community, lots of support, and complex and robust capabilities for writing/running tests across a variety programming languages.
+* **Cons:** It requires manual writing of acceptance tests. Cucumber doesn’t automatically convert user stories into test cases, which can lead to a very time-consuming task.
+
+**SpecFlow:** 
+Similar to Cucumber (also a BDD tool), but specific to .NET environments.
+
+* **Pros:** It integrates very well with the .NET framework, making it ideal for teams working in Microsoft technologies.
+* **Cons:** Like Cucumber, it requires manual effort to write the tests and doesn't automate the process of converting user stories.
 
 ## Domain Analysis
 
