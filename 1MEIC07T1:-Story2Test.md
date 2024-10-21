@@ -40,10 +40,26 @@ Similar to Cucumber (also a BDD tool), but specific to .NET environments.
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+Our current system architecture focus on three key components: Django, the Gemini API and Retrieval-Augmented Generation (RAG).
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+### Current Architecture
+
+* **Django** provides the user-friendly interface for our project, as well as the database for storing User Stories and Acceptance Tests. It will also be responsible for the handling of user inputs, requests and responses.
+* **Gemini** API is the brain of the system. It is responsible for parsing the User Stories and performing NLP tasks in order to convert the text in actionable items that will further be converted into tests.
+* **RAG** (Retrieval-Augmented Generation) will allow the system to generate more accurate and robust acceptance tests, as it brings external knowledge to enrich the test cases.
+
+### Future Architecture
+
+As the project grows, we could improve it by using cloud-based services (e.g. Google Cloud) to handle scaling and enhance performance, especially if we need to process a larger number of activities, or if the system requires more sophisticated NLP capabilities.
+
+### Risks and Choices
+
+* **Risks:** The reliance on external APIs such as Gemini and RAG introduces some potential points of failure, especially if those services experience downtime or performance issues. There is also a risk associated with scalability if the system's usage grows rapidly as mentioned above.
+* **Key Choices:** We decided to use Django by its ease of use and flexibility for web applications. Similarly, Gemini and RAG were chosen for their strengths in NLP and generating robust and high-quality outputs. These decisions aim to provide a solid foundation while keeping the architecture simple and maintainable.
+
+### Diagram
+
+![Architecture](https://github.com/user-attachments/assets/c7479044-1245-4746-834f-e5b4e1b97998)
 
 ## Technologies
 
