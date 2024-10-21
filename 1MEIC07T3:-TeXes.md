@@ -2,16 +2,33 @@
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+In the future we are going to develop an artificial intelligence chatbot that would offer recommendations to the users in a bid to enhance their testing techniques. This product would allow users to send their tests to AI, get detailed assessments with previous data around the case, and modify their tests based on the suggestions submitted. The primary objective is to provide an environment where tests are done in the most efficient manner, targeting the most essential aspects of the system through relentless feedbacks and involvement from the AI.
+
+The system will be able to review the test history, learn from the failures, recommend changes and the areas with the highest prospective of failures. In addition, artificial intelligence would be able to identify and mark outdated tests, enforcing their applicability even after changes to the systems. Artificial intelligence will also assist in the creation of functional non-functional test cases which address various metrics and ensure that the system is fully assessed.
+
+This product implements business principles based on agile’s philosophy where there is improvement and adaptation for better performance. By addressing the perspectives of the users, AI will take part in facilitating the generation of tests and contributing to possible scenarios improving the overall test performance progression.
 
 ## Research
 
 Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
 
-
 ## Domain Analysis
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+
+### Class Diagram
+
+![classDiagramDS](https://github.com/user-attachments/assets/d08da54e-bdc0-4804-be53-856243399ee6)
+
+* User: Describes the people who interact with the AI. An individual can submit several tests (List).
+* Evaluation: Contains data such as evaluationID, concise description and evaluationType (which can be practical or theoretical). A single user can submit several tests, with each test being directly linked to the user.
+* Chatbot: The AI that analyses the evaluations and provides answers. It takes advantage of the test record to provide more relevant suggestions.
+* Feedback: Consists of feedbackID, description and focusArea (which can be criticism or suggestions for improvement), giving suggestions based on analysing the test.
+* HistoryTest: Is a collection of previous tests that helps the chatbot analyse previous mistakes and improve feedback.
+
+### Activity Diagram
+
+### Sequence Diagram
 
 ## Architecture and design
 
@@ -54,7 +71,8 @@ Defer technical details to the technical documentation below, which should inclu
 Link to the factsheets of each team and of each team-member. For example:
 
  * [Team 3](factsheets/team3.md)
-   * [Pedro Plácido](factsheets/john_doe.md) (PO)
    * [Artur Oliveira](factsheets/jane_doe.md)
-   * [john_doe](factsheets/richard_doe.md) (SM)
    * [João Teixeira](factsheets/jane_doe.md)
+   * [Pedro Plácido](factsheets/john_doe.md) (PO)
+   * [Ruben Esteves](factsheets/richard_doe.md) (SM)
+   * [Rui Silveira](factsheets/jane_doe.md)
