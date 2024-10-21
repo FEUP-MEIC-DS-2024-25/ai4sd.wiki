@@ -1,4 +1,4 @@
-X is an AI-powered tool to automatically generate comments for code.
+EasyComment is an AI-powered tool to automatically generate comments for code.
 
 ## Vision
 
