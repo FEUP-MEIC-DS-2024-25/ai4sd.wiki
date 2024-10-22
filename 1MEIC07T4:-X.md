@@ -4,8 +4,8 @@ EasyComment is an AI-powered tool to automatically generate comments for code.
 
 In a rapidly changing world where software keeps getting more and more complex, it’s necessary to increase the efficiency and the pace at which developers work while still having a clear and understandable documentation of code. That’s what our tool, AI Assistant for Automatic Comment Generation, or for short, EasyComment, was created for. To enable developers to focus on the actual code and let EasyComment deal with documentation. Our tool will read the code, understand it and based on it, generate concise comments for functions, methods, tests, among others.
 
-EasyComment will be flexible/adaptable, allowing users to implement this tool in various programming and markup languages, such as Python and HTML. 
-
+EasyComment will be flexible/adaptable, allowing users to implement this tool in various programming and markup languages, such as Python and HTML.The integration of EasyComment will be implemented through a Visual Studio Code Extension, allowing users to generate automatic comments for their code directly within the editor environment, contributing for a easier use and acessibility for developers, coders and users, improving work efficiency.
+ 
 Users will be able to modify the settings of the AI Assistant, according to their needs, such as the technical depth of the comment, the language in which the comments are generated, which functions should or should not be analysed, and so on.
 
 In our vision, this AI Assistant will change how developers and coders will do their documentation, saving time, reducing errors and ambiguity and ultimately leading to a facilitated documentation process.
