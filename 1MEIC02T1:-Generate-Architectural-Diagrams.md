@@ -88,9 +88,10 @@ Defer technical details to the technical documentation below, which should inclu
 
 Link to the factsheets of each team and of each team-member. For example:
 
-- [[Team 1](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1%3A-Generate-Architectural-Diagrams/factsheets/team1.md)](factsheets/team1.md)
-  
-  - [[Francisco Ribeiro](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1%3A-Generate-Architectural-Diagrams/factsheets/john_doe.md)](factsheets/john_doe.md) (PO)
-  - [[José Costa](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1%3A-Generate-Architectural-Diagrams/ola.md)](ola.md)
-  - [[Marisa Azevedo](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1%3A-Generate-Architectural-Diagrams/factsheets/richard_doe.md)](factsheets/richard_doe.md) (SM)
-  - [[Tiago Simões](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1%3A-Generate-Architectural-Diagrams/factsheets/jane_doe.md)](factsheets/jane_doe.md)
+- **Team 1**
+
+  - [Eduardo Areias] (https://github.com/EduardoAreias1906)
+  - [Francisco Ribeiro](https://github.com/franciscoribeiro2003) (PO)
+  - [José Costa](https://github.com/JaySuave)
+  - [Marisa Azevedo](https://github.com/marisaazevedo) (SM)
+  - [Tiago Simões](https://github.com/TiagoTavaresSimoes)
