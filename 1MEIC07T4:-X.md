@@ -13,16 +13,24 @@ In our vision, this AI Assistant will change how developers and coders will do t
 
 ## Research
 
-To develop EasyComment, we researched already existing AI-based tools similar to the one we will develop.
+To develop EasyComment, we researched already existing AI-based tools similar to the one we will develop. The following tools are:
 
+### Docify
 
-Docify is an automated code comment generator and documentation tool. It enables users to choose the format of the comments, the detail they have or the language they are written in and is able to comment a single function or complete files at a time.
+Docify is an automated code comment generator and documentation tool. It enables users to choose the format of the comments, the detail they have or the language they are written in and is able to comment a single function or complete files at a time. At the current time, it doesn't seems to be working, most likely because their security certificate expired.
+
+### Akvelon
 
 Akvelon also developed an Auto Comment AI-powered Extension that is able to automatically generate comment for selected snippets of code although not as customizable or powerful as Docify.
 
-Several other similar tools also exist, such as Docly, which is limited to Python, as well as various lesser-known tools developed by individuals rather than companies.
+### CodeGeeX
 
-Most of these are integrated into IDEs, with Visual Studio Code (VSCode) being the most prominent.
+A all-rounder AI assistant that does a bit of evrything, including adding documentation/comments to the written code. Something similar to the ChatGPT/Gemini, but it's a extension to the Visual Studio Code. Currently, although it is working, it might raise security issues as it's originated from China with different regulations regarding data privacy and information usage, which may not align with European data protection standards.
+
+
+Several other similar tools also exist, such as Docly, which is limited to Python, as well Auto-Comment extension in the VSCode. Aside from these, there are various lesser-known tools developed by individuals rather than companies.
+
+Most of these are integrated into IDEs, with Visual Studio Code (VSCode) being the most prominent. 
 
 
 
