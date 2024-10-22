@@ -10,10 +10,6 @@ As an AI assistant, the goal is to generate an extensive set of mutation tests a
 
 
 
-
-
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
-
 ## Research
 
 Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
