@@ -92,10 +92,8 @@ Defer technical details to the technical documentation below, which should inclu
 
 ## Contributions
 
-Link to the factsheets of each team and of each team-member. For example:
-
- * [Team 1](factsheets/team1.md)
-   * [Manuel Alves](factsheets/john_doe.md) (PO)
-   * [Pedro Simões](factsheets/jane_doe.md)
-   * [Diogo Santos](factsheets/richard_doe.md) (SM)
-   * [Guilherme Martins](factsheets/jane_doe.md)
+ * Team
+   * [Manuel Alves](https://github.com/manuelcralves) (PO)
+   * [Pedro Simões](https://github.com/gundar16)
+   * [Diogo Santos](https://github.com/diogofpsantos23) (SM)
+   * [Guilherme Martins](https://github.com/guize35)
