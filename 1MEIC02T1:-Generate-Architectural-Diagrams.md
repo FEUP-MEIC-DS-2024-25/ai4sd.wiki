@@ -90,7 +90,7 @@ Link to the factsheets of each team and of each team-member. For example:
 
 - **Team 1**
 
-  - [Eduardo Areias] (https://github.com/EduardoAreias1906)
+  - [Eduardo Areias](https://github.com/EduardoAreias1906)
   - [Francisco Ribeiro](https://github.com/franciscoribeiro2003) (PO)
   - [José Costa](https://github.com/JaySuave)
   - [Marisa Azevedo](https://github.com/marisaazevedo) (SM)
