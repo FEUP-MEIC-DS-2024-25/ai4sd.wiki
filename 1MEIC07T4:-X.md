@@ -1,5 +1,12 @@
 EasyComment is an AI-powered tool to automatically generate comments for code.
 
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/ffc4433e-603b-47f2-8215-0d49698853e6" width="400">
+</div>
+
+
+
+
 ## Vision
 
 In a rapidly changing world where software keeps getting more and more complex, it’s necessary to increase the efficiency and the pace at which developers work while still having a clear and understandable documentation of code. That’s what our tool, AI Assistant for Automatic Comment Generation, or for short, EasyComment, was created for. To enable developers to focus on the actual code and let EasyComment deal with documentation. Our tool will read the code, understand it and based on it, generate concise comments for functions, methods, tests, among others.
@@ -32,11 +39,15 @@ Several other similar tools also exist, such as Docly, which is limited to Pytho
 
 Most of these are integrated into IDEs, with Visual Studio Code (VSCode) being the most prominent. 
 
-
-
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+### Class Diagram
+
+### Activity Diagram
+
+### Sequence Diagram
+
+### Use Case Diagram
 
 ## Architecture and design
 
