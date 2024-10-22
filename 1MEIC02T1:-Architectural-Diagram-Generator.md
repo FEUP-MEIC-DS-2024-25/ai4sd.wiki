@@ -10,7 +10,7 @@ In the long term, this tool will serve as a key asset in software development wo
 
 ## Research
 
-The following are examples of "similar" projects, analyzed in terms of their strengths and weaknesses compared to the envisioned product:
+The following are examples of similar projects, analyzed in terms of their strengths and weaknesses compared to the envisioned product:
 
 - **PlantUML**
   
@@ -37,20 +37,29 @@ The following are examples of "similar" projects, analyzed in terms of their str
   - **Cons**: Requires manual configuration for creating initial diagrams, limiting automation. Primarily designed for specific IDEs, which restricts flexibility for teams using other development environments or tools.
     
 
-Compared to these projects, our product differentiates by focusing on converting unstructured natural language descriptions from repository documentation into meaningful, accurate diagrams, saving time and reducing manual overhead for developers, and such tools, according to our research, aren't available.
+Compared to these projects, our product differentiates by focusing on converting unstructured natural language descriptions from repository documentation into accurate diagrams, saving time and reducing manual overhead for developers, and such tools, according to our research, aren't available.
 
 The main downside compared to some existing tools is that it may take longer to gather data to refine the model in order to recognize a wide range of architectural patterns.
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+The domain model includes key concepts such as architectural patterns, software repositories, diagram generation, and documentation analysis. The system detects architectural patterns, and generates UML diagrams using the vector database with RAG for efficient retrieval, with the assistance of Google Gemini for pattern recognition and diagram generation.
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.
+The current architecture consists of the following key components:
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+- **Django**: Backend framework for managing requests and database interactions.
+
+- **SQLite**: Used as the vectorial database to store and retrieve architectural pattern embeddings.
+
+- **Google Gemini**: AI component that processes the repository data, detects architectural patterns, and generates diagrams.
+
+- **PlantUML**: Generates architectural diagrams based on pattern retrieval and analysis.
+
+### **Sprint 0 Prototype**
+
+During Sprint 0, we implemented a base prototype that demonstrated the feasibility of using a vectorial database stored in SQLite and RAG to process software repository documentation, extract architectural patterns, and generate corresponding UML diagrams with the assistance of Google Gemini.
 
 ## Technologies
 
@@ -60,11 +69,11 @@ Explain the prototype or base implementation that you have implemented in Sprint
 
 ## Development guide
 
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.
+### Setup Instructions:
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+1. Install Dependencies: Run ```pip install -r requirements.txt``` to install the necessary Python dependencies.
 
-Describe coding conventions and other guidelines adopted by the team(s).
+2. Running the Server: Use ```python manage.py runserver``` to start the Django server.
 
 ## Security concerns
 
@@ -85,8 +94,6 @@ Explain what a new developer should know in order to develop the tool, including
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
 ## Contributions
-
-Link to the factsheets of each team and of each team-member. For example:
 
 - **Team 1**
 
