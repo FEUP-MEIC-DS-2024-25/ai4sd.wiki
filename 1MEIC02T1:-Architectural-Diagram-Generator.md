@@ -43,7 +43,13 @@ The main downside compared to some existing tools is that it may take longer to 
 
 ## Domain Analysis
 
-The domain model includes key concepts such as architectural patterns, software repositories, diagram generation, and documentation analysis. The system detects architectural patterns, and generates UML diagrams using the vector database with RAG for efficient retrieval, with the assistance of Google Gemini for pattern recognition and diagram generation.
+The domain model, as illustrated in the attached image, involves two key calls to Google Gemini for pattern detection and diagram generation. In the **first call** to Gemini, the system receives a vector database containing embedded architectural patterns information along with data from the software repository. Gemini processes this data to detect architectural patterns and returns a detailed description of the identified patterns.
+
+Following this, a **second call** to Gemini occurs. Here, Gemini receives the detailed description from the first call along with a vector database containing architectural diagrams and their respective UML code. This step, allows Gemini to generate and return the corresponding UML diagrams based on the architectural patterns detected earlier. This dual interaction with Gemini, first for pattern recognition and then for diagram generation, is central to the system’s functionality as shown in the diagram.
+
+| *Figure 1: Domain Model* |
+| :----------:|
+| <img width="1425" alt="ds-diagram" src="https://github.com/user-attachments/assets/3bb323ef-0010-47f8-b495-fbb483491c7d"> |
 
 ## Architecture and design
 
