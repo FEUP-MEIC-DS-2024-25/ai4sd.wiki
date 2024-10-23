@@ -12,7 +12,7 @@ AI4SD is an integrated set of minimal AI assistants and tools that may help deve
 ## State of the art 
 We will start by researching existing and proven AI tools and approaches that might be suitable to be incorporated into a coherent set of tools.
 
-## One team one assistant
+## One team one assistant (so far...)
 Each team will focus ideally on one single assistant or tool to develop and integrate in the whole ecosystem of assistants.
 
 All teams will collaborate to co-architect, design, build, deploy and operate the overall system.
