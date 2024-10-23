@@ -40,11 +40,49 @@ Another technology we are going to be using is [Docker](https://www.docker.com/)
 *Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.*
 
 ##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+In order to further develop our system, there are some aspects one should take into consideration.
 
-Describe coding conventions and other guidelines adopted by the team(s).
+### Prerequisites
+
+- [Docker](https://www.docker.com): it is important to install it, for the purpose of running the backend.
+
+- [TypeScript](https://www.typescriptlang.org): our project uses TypeScript to prevent certain errors. It can be installed globally by running:
+
+    ```bash
+    npm install -g typescript
+    ```
+
+- [VSCode Extension Host](https://code.visualstudio.com/api/advanced-topics/extension-host) and [VSCode API](https://code.visualstudio.com/api/references/vscode-api): for the development of the plugin.
+
+- API key: Run the following command:
+
+    ```bash
+    cp .env.example .env
+    ```
+    And add the API key to the `.env` file.
+
+
+### Running
+
+After installing Docker, to run the backend, navigate to the project root directory and run the following command:
+
+```bash
+docker compose up
+```
+
+This will set up and launch the backend in a containerised environment.
+
+Once Docker is running, you can simulate the current state of development by opening Visual Studio Code and choosing the option "Start Debugging" from the menu (or simply press F5). This will allow you to debug the application directly and see how the system behaves.
+
+
+### Coding Conventions
+
+We follow some standard coding conventions:
+
+- camelCase for variables and methods
+- PascalCase for classes
+- Consistent identation (4 spaces)
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
@@ -54,7 +92,11 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+As our system is still under development, there is currently no way of taking advantage of it.
+
+However, our plugin will be available to everyone under the Extensions tab of VSCode.
+
+Following the installation, you will need to open the file containing the code you wish to refactor. After selecting that portion of code, you can choose one of the refactoring options available and let WhatTheDuck do its magic ✨
 
 ## How to contribute
 
