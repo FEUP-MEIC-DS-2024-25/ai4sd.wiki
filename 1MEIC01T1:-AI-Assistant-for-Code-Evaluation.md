@@ -5,10 +5,9 @@ The “AI Assistant for Code Evaluation” provides a powerful tool that uses AI
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+In the realm of V&V, Pylint, SonarQube, and Codacy are actually a very strong tools equipped with static code analysis to improve code quality and discover certain syntax errors, code smells, and the compliance situation with best practices. These tools are mostly used for the reason of coding standards enforcement and to also pinpoint the error before execution but the lack of their capability to look beyond the static analysis is their biggest disadvantage.
 
-
-
+In contrast, our solution, using Gemini's ability to understand the code's logic and intent allows for more intelligent suggestions and potential improvements.
 
 ## Domain Analysis
 
