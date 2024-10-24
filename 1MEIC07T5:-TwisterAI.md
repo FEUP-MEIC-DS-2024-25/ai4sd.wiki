@@ -38,7 +38,7 @@ There are several existing tools used for mutation testing, some of the most not
 
 ## Architecture and design
 
-*Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. *
+*Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.*
 
 *Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
 Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.*
@@ -74,7 +74,7 @@ Some people may be working on confidential code, so it's important to make sure 
 
 ## How to contribute
 
-*Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. *
+*Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment.*
 
 *Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.*
 
