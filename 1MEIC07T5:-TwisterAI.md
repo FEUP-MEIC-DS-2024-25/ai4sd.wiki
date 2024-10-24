@@ -56,7 +56,7 @@ Explain what a new developer should know in order to develop the tool, including
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
 ## Contributions
-   * [Máximo Pereira](factsheets/john_doe.md) (PO)
-   * [Eduardo Oliveira](factsheets/jane_doe.md)
-   * [Ema Martins](factsheets/richard_doe.md) (SM)
-   * [Sofia Moura](factsheets/richard_doe.md)
+   * [Máximo Pereira](https://github.com/maxbper) (PO)
+   * [Eduardo Oliveira](https://github.com/edu-2107)
+   * [Ema Martins](https://github.com/ema-12-martins) (SM)
+   * [Sofia Moura](https://github.com/sofiamoura)
