@@ -21,9 +21,25 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+### Python
+Team chose Python as a backend due to the familiar with it within the team. It provides a simple and fast method to set up the APIs which is great for building the backend services we need. 
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+### Django 
+As the backend framework as building robust web applications with it is very easy. One of its main advantages is its focus on clean and reusable code, that helps the project to sustain its usability as it continues to grow.
+
+### React
+The initial motivation to use React in front-end development was due the flexibility of React's component-based architecture that enables the codebase to be easily reused, thus facilitates the maintenance process.
+
+### Docker
+The use of Docker was done to guarantee the similarity of environments during all the stages of development, from local testing to production.
+
+### Google Gemini (AI)
+Enforced by the Stakeholders as the AI platform they wanted because this it is more affordable and flexible and align with the final product objectives. 
+
+### Prototype
+In Sprint 0, our prototype can request an evaluation of a code submitted using Python to make a request to the Gemini component which responds with the evaluation.
+This setup was a proof of concept for the actual process of submitting the code, sending the evaluation request to the AI which in turn sends the responses.
+The desired frontend was designed with [Figma](https://www.figma.com/design/ohElEcxnGY8rNo1kXovZz2/DS-Design-Guidelines?node-id=0-1&t=Ub9Oj4lMrga5junc-1). 
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
