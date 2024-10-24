@@ -74,7 +74,9 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+In the following video, you will learn how to use the chatbot and all the features implemented until 24th of October 2024.
+
+https://github.com/user-attachments/assets/e45df8c3-df80-49a3-ac0c-02e7c38bfab2
 
 ## How to contribute
 
