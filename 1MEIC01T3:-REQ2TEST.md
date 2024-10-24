@@ -15,8 +15,7 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Activity Diagram
 
-[Activity Diagram.pdf](https://github.com/user-attachments/files/17503064/Mapa.conceitual.pdf)
-
+![Activity Diagram](https://github.com/user-attachments/assets/faef14f0-1e3e-4d5c-89e0-3f068a4edb9a)
 
 ## Architecture and design
 
