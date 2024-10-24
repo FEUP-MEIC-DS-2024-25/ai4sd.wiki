@@ -10,7 +10,7 @@ Our product aims to simplify the acceptance test generation, making it intuitive
 Cucumber is a tool that supports behavior-driven development using a language parser named Gherkin. It's used to develop test cases based on user stories to test the behavior of the software. It uses simple, but structured, English prompts in Gherkin to create the tests. However, it cannot generate tests from unformatted and ambiguous requirements, written in natural language like Req2Test.
 A tool that works similar to this one is SpecFlow, that also uses Gherkin syntax to help write tests and requires you to write structured prompts and to manually write the acceptance criteria.
 
-ReQtest is a tool that helps you manage testing, requirements and track bugs. While it is very useful in dealing with requirements and the process of linking them to the tests, it does not automatically create tests based on requirements like our tool. 
+Req2Test is a tool that helps you manage testing, requirements and track bugs. While it is very useful in dealing with requirements and the process of linking them to the tests, it does not automatically create tests based on requirements like our tool. 
 
 
 ## Domain Analysis
@@ -71,10 +71,10 @@ As soon as the containers are running, you can access the Req2Test by visiting t
 [Req2Test](http://localhost:3000)
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+The usage of such a tool raises obvious security concerns, namely regarding the use of a network-based service in the context of a project in which confidentiality is paramount, though it also manifests through the sharing of personal or sensitive information with the service. In order to address these concerns, Req2Test will make use of user authentication to provide the necessary confidentiality to its communication channels, thus ensuring that eavesdroppers cannot get access to any valuable data.
 
 ## Quality assurance
-To ensure the quality of Req2Test, we will test the output of our assistant against real gherkin tests by experts in the field. We'll provide high quality training data, such as requirements from diverse domains and ensure that they cover a wide range of edge cases, both simple and complex scenarios. We also plan to do A/B testing: test different versions of the assistant with varying configurations, such as different prompts, to compare performance. Finally, since our focus is the final user of the assitant, we plan to involve human testers to validate the output, especially for edge cases and complex requirements, and to gather their feedback.
+To ensure the quality of Req2Test, we will test the output of our assistant against real gherkin tests by experts in the field. We'll provide high quality training data, such as requirements from diverse domains and ensure that they cover a wide range of edge cases, both simple and complex scenarios. We also plan to do A/B testing: test different versions of the assistant with varying configurations, such as different prompts, to compare performance. Finally, since our focus is the final user of the assistant, we plan to involve human testers to validate the output, especially for edge cases and complex requirements, and to gather their feedback.
 
 ## How to use
 
