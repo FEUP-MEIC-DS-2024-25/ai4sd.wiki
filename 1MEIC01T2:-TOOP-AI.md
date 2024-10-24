@@ -45,18 +45,23 @@ To evaluate the most relevant tools for unit test automation in object-oriented 
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+![toopai_domain_diagram](https://i.imgur.com/NIIhuBz.png)
+
+## Activity Diagram
+
+![toopai_Activity_diagram](https://i.imgur.com/HGHlhlI.png)
+
+## Sequence Diagram
+
+![toopai_sequence_diagram](https://i.imgur.com/sUFxzPH.png)
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
-
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+![toopai_architecure](https://i.imgur.com/EaBHRDI.png)
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+For the tool we use python for backend and frontend. For the frontend we use QTDesigner library, because of it's powerful Design capabilities. As for the Backend and the AI, we'll use the FastAPI library and the gemini AI, since it is the teacher's recommendation and it's free.
 
 Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
 
