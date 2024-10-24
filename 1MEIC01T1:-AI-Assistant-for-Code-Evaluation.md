@@ -8,6 +8,8 @@ The “AI Assistant for Code Evaluation” provides a powerful tool that uses AI
 Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
 
 
+
+
 ## Domain Analysis
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
