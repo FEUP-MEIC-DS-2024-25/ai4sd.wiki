@@ -13,6 +13,11 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
+## Activity Diagram
+
+[Activity Diagram.pdf](https://github.com/user-attachments/files/17503064/Mapa.conceitual.pdf)
+
+
 ## Architecture and design
 
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
