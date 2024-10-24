@@ -33,12 +33,12 @@ Explain the prototype or base implementation that you have implemented in Sprint
 
 ##  Development guide
 
-We started using Docker for portability and consistency because it will help us build, share, and run containerized applications. [Learn more about Docker] (https://www.docker.com/).
+We started using Docker for portability and consistency because it will help us build, share, and run containerized applications. [Docker Official Website](https://www.docker.com/).
 
 ### Step 1: Generate a Gemini API Key 
 
 Go to the following website to generate a Gemini API key: 
-[https://aistudio.google.com/app/apikey?hl=pt-br](https://aistudio.google.com/app/apikey?hl=pt-br)
+[Gemini API Key Generator](https://aistudio.google.com/app/apikey?hl=pt-br)
 
 This API key is required to access and use the Gemini AI.
 
