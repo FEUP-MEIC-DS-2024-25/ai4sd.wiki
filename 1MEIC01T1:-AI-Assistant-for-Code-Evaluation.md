@@ -10,8 +10,9 @@ In the realm of V&V, Pylint, SonarQube, and Codacy are actually a very strong to
 In contrast, our solution, using Gemini's ability to understand the code's logic and intent allows for more intelligent suggestions and potential improvements.
 
 ## Domain Analysis
+![DS_classes](https://github.com/user-attachments/assets/f8bf23ef-8b58-4bc7-9622-df67035d03b0)
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+[comment]: <> (Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate activity, sequence, etc...)
 
 ## Architecture and design
 
