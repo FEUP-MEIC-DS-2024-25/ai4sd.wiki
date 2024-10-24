@@ -1,4 +1,4 @@
-![]([Flowchart (2).pdf](https://github.com/user-attachments/files/17512550/Flowchart.2.pdf))The goal of the project is to create an AI-powered assistant that ensures web applications are accessible and user-friendly for people with various impairments, following best practices for accessibility and usability. 
+The goal of the project is to create an AI-powered assistant that ensures web applications are accessible and user-friendly for people with various impairments, following best practices for accessibility and usability. 
 
 ## Vision
 
@@ -19,11 +19,6 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 ![Flowchart (1)](https://github.com/user-attachments/assets/7b36ce79-ad2a-4bc0-a332-835617b2a738)
-
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
-
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
 ## Technologies
 
