@@ -1,6 +1,4 @@
-The goal of [name] is to evaluate the accessibility of websites/software 
-
-More details about the product should be found here below, including the product vision, market research and domain analysis.
+The goal of the project is to evaluate the accessibility of websites/software 
 
 ## Vision
 
