@@ -11,15 +11,11 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+![req2test_class_diagram](https://github.com/user-attachments/assets/83823ea2-67b0-460e-9420-86f25841f938)
 
 ## Activity Diagram
 
 ![Activity Diagram](https://github.com/user-attachments/assets/faef14f0-1e3e-4d5c-89e0-3f068a4edb9a)
-
-## Class Diagram
-
-![req2test_class_diagram](https://github.com/user-attachments/assets/83823ea2-67b0-460e-9420-86f25841f938)
 
 ## Architecture and design
 
