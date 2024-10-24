@@ -19,6 +19,8 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 
+[Flowchart (2).pdf](https://github.com/user-attachments/files/17512550/Flowchart.2.pdf)
+
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
 
 Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
