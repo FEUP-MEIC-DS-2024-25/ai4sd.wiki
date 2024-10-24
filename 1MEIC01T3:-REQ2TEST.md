@@ -17,6 +17,10 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 ![Activity Diagram](https://github.com/user-attachments/assets/faef14f0-1e3e-4d5c-89e0-3f068a4edb9a)
 
+## Sequence Diagram
+
+![req2test_sequence_diagram](https://github.com/user-attachments/assets/55a55061-7802-407c-8933-5415066aeda7)
+
 ## Architecture and design
 
 ![req2test_architecture](https://github.com/user-attachments/assets/be3b51b2-18d8-4a5f-968a-e98087415782)
