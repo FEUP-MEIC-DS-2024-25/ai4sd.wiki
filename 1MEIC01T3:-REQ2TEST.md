@@ -70,7 +70,7 @@ As soon as the containers are running, you can access the Req2Test by visiting t
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
 ## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+To ensure the quality of Req2Test, we will test the output of our assistant against real gherkin tests by experts in the field. We'll provide high quality training data, such as requirements from diverse domains and ensure that they cover a wide range of edge cases, both simple and complex scenarios. We also plan to do A/B testing: test different versions of the assistant with varying configurations, such as different prompts, to compare performance. Finally, since our focus is the final user of the assitant, we plan to involve human testers to validate the output, especially for edge cases and complex requirements, and to gather their feedback.
 
 ## How to use
 
