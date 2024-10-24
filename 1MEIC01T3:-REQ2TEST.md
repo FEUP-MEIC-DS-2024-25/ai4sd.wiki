@@ -27,9 +27,7 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
-
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+The main technologies used in this project are Next.js for the frontend and Python for interacting with the Gemini API. Next.js was chosen primarily because the development team had prior experience with it, making implementation more efficient. Additionally, it provided a seamless way to connect with the Python backend. Python was used to interact with the Gemini API as it offered the most straightforward integration for our needs. Initially, we planned to use Google Cloud, but due to constraints, we opted for the Gemini API for our prototype.
 
 ##  Development guide
 
