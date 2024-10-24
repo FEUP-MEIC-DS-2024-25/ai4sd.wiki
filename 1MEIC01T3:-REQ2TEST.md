@@ -66,7 +66,7 @@ make build
 ```
 
 As soon as the containers are running, you can access the Req2Test by visiting the following URL in your browser: 
-[Req2Test](localhost:3000)
+[Req2Test](http://localhost:3000)
 
 
 
