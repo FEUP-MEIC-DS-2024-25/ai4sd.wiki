@@ -23,7 +23,7 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 
-![req2test_architecture](https://github.com/user-attachments/assets/610675e8-c0a1-4a9b-90d1-60344bf25fe3)
+![req2test_architecture](https://github.com/user-attachments/assets/be3b51b2-18d8-4a5f-968a-e98087415782)
 
 ## Technologies
 
