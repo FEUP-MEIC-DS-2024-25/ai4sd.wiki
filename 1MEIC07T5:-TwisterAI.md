@@ -73,6 +73,7 @@ Explain what a new developer should know in order to develop the tool, including
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
 ## Contributions
+* [Team 5](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic07t5)
    * [Máximo Pereira](https://github.com/maxbper) (PO)
    * [Eduardo Oliveira](https://github.com/edu-2107)
    * [Ema Martins](https://github.com/ema-12-martins) (SM)
