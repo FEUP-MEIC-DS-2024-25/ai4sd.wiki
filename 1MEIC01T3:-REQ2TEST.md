@@ -29,7 +29,7 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 The main technologies used in this project are [Next.js](https://nextjs.org/) for the frontend and [Python](https://www.python.org/) for interacting with the Gemini API. Next.js was chosen primarily because the development team had prior experience with it, making implementation more efficient. Additionally, it provided a seamless way to connect with the Python backend. Python was used to interact with the Gemini API as it offered the most straightforward integration for our needs. Initially, we planned to use Google Cloud, but due to constraints, we opted for the Gemini API for our prototype.
 
-##  Development guide
+##  Development Guide
 
 We started using Docker for portability and consistency because it will help us build, share, and run containerized applications. [Docker Official Website](https://www.docker.com/).
 
@@ -80,13 +80,12 @@ https://github.com/user-attachments/assets/e45df8c3-df80-49a3-ac0c-02e7c38bfab2
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+At the moment we are closing sprint 0. As the team is still developing the project we are always open to ideas, so if you want to contribute to the project, you can always fork, improve, and then make a request.
+For further details on how to run the project please check the topic: Development Guide
 
 ## Contributions
 
-Link to the factsheets of each team and of each team-member. For example:
+Link to the factsheets of each team and of each team member. For example:
 
  * [Team 3](factsheets/team3.md)
    * [Rita Carneiro](factsheets/rita_carneiro.md) (PO)
