@@ -32,9 +32,47 @@ Identify the main technologies, languages and frameworks used. Clearly identify 
 Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
 
 ##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+We started using Docker for portability and consistency because it will help us build, share, and run containerized applications. [Learn more about Docker] (https://www.docker.com/).
+
+### Step 1: Generate a Gemini API Key 
+
+Go to the following website to generate a Gemini API key: 
+[https://aistudio.google.com/app/apikey?hl=pt-br](https://aistudio.google.com/app/apikey?hl=pt-br)
+
+This API key is required to access and use the Gemini AI.
+
+### Step 2: Update the .env file 
+
+- Rename .env-example to .env 
+- Inside the .env file, replace the MACRO GOOGLE_API_KEY with the API key generated in the previous step. 
+
+#### Step 3: Create Docker Containers
+
+Now that the API key is set up, you're ready to work with Docker and create the necessary containers: one for frontend and another one API.
+
+```bash 
+docker-compose up --build
+```
+In the first terminal run the following commands: 
+```bash
+docker run -it -p 8000:8000 --name api-container t01_g3-api
+make api
+```
+In the second terminal run the following commands: 
+```bash 
+docker -run -it -p 3000:3000 --name frontend-container t01_g3-frontend
+make build
+```
+
+As soon as the containers are running, you can access the Req2Test by visiting the following URL in your browser: 
+[Req2Test](localhost:3000)
+
+
+
+
+
+
 
 Describe coding conventions and other guidelines adopted by the team(s).
 
