@@ -1,9 +1,12 @@
-The goal of the project is to evaluate the accessibility of websites/software 
+The goal of the project is to create an AI-powered assistant that ensures web applications are accessible and user-friendly for people with various impairments, following best practices for accessibility and usability. 
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
-Using AI
+Our product vision for the AI-powered accessibility assistant is to create an inclusive digital space where everyone, regardless of their abilities, can easily interact with web applications. We believe technology should break down barriers rather than create them. Our tool will use AI to automatically identify accessibility issues, suggest fixes, and help developers understand best practices.
+
+We want this assistant to be easy to use, allowing developers to add accessibility features without needing extensive training. By providing clear recommendations, we will ensure all users have equal access to information and services.
+
+Ultimately, we want to make accessibility a key part of the user experience, helping to create a digital world that is welcoming for everyone.
 
 ## Research
 
