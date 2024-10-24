@@ -12,8 +12,25 @@ As an AI assistant, the goal is to generate an extensive set of mutation tests a
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+There are several existing tools used for mutation testing, some of the most notable are:
 
+**PIT:** PIT is one of the most widely used mutation testing tools for Java.
+
+- **Pros:** Uses selective mutation to reduce the time to run tests, has good integration with popular Java build tools, and has a strong community support.
+
+- **Cons:** It's limited to Java, and configuring PIT for large or complex projects can take time.
+
+**Stryker:** Stryker is a popular cross-platform mutation testing framework that supports JavaScript, TypeScript, C# and Scala.
+
+- **Pros:** Multi-language support, ease of use, fast performance, and integration with some popular frameworks.
+
+- **Cons:** Configuration can be complex, especially when using multiple languages.
+
+**Mutmut:** Mutmut is a mutation testing tool for Python that focuses on being simple and fast.
+
+- **Pros:** Good Pytest integration, terminal-based reporting.
+
+- **Cons:** Limited features compared to other tools, and smaller user base.
 
 ## Domain Analysis
 
