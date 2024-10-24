@@ -25,11 +25,12 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * <add your assistant/tool name here>
   * ...
 * AI for Coding and Refactoring. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.
+  * [1MEIC05T1: WardenAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T1-%E2%80%90-WardenAI)
+  * [1MEIC05T4: SAM](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T4-%E2%80%90-SAM)
   * [1MEIC08T1: WhatTheDuck](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T01:-WhatTheDuck)
   * [1MEIC08T2: SPARK](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T2)
   * [1MEIC08T3: ModifAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T03:-ModifAI)
   * [1MEIC08T4: reFactorX](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T4:-reFactorX)
-  * [1MEIC05T4: SAM](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T4-%E2%80%90-SAM)
   * ...
 * AI for Verification & Validation. Supervised by Mateus Silva. Classes 1MEIC01 and 1MEIC07.
   * [1MEIC01T1: AI Assistant for Code Evaluation](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1:-AI-Assistant-for-Code-Evaluation)
