@@ -27,7 +27,7 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 ## Technologies
 
-The main technologies used in this project are Next.js for the frontend and Python for interacting with the Gemini API. Next.js was chosen primarily because the development team had prior experience with it, making implementation more efficient. Additionally, it provided a seamless way to connect with the Python backend. Python was used to interact with the Gemini API as it offered the most straightforward integration for our needs. Initially, we planned to use Google Cloud, but due to constraints, we opted for the Gemini API for our prototype.
+The main technologies used in this project are [Next.js](https://nextjs.org/) for the frontend and [Python](https://www.python.org/) for interacting with the Gemini API. Next.js was chosen primarily because the development team had prior experience with it, making implementation more efficient. Additionally, it provided a seamless way to connect with the Python backend. Python was used to interact with the Gemini API as it offered the most straightforward integration for our needs. Initially, we planned to use Google Cloud, but due to constraints, we opted for the Gemini API for our prototype.
 
 ##  Development guide
 
