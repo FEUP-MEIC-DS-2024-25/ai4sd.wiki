@@ -7,7 +7,11 @@ Our product aims to simplify the acceptance test generation, making it intuitive
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+Cucumber is a tool that supports behavior-driven development using a language parser named Gherkin. It's used to develop test cases based on user stories to test the behavior of the software. It uses simple, but structured, English prompts in Gherkin to create the tests. However, it cannot generate tests from unformatted and ambiguous requirements, written in natural language like Req2Test.
+A tool that works similar to this one is SpecFlow, that also uses Gherkin syntax to help write tests and requires you to write structured prompts and to manually write the acceptance criteria.
+
+ReQtest is a tool that helps you manage testing, requirements and track bugs. While it is very useful in dealing with requirements and the process of linking them to the tests, it does not automatically create tests like our tool. 
+
 
 ## Domain Analysis
 
