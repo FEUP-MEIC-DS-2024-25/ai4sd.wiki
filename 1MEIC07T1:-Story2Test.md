@@ -61,6 +61,8 @@ As the project grows, we could improve it by using cloud-based services (e.g. Go
 
 ![Architecture](https://github.com/user-attachments/assets/c7479044-1245-4746-834f-e5b4e1b97998)
 
+<!---
+
 ## Technologies
 
 Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
@@ -89,6 +91,8 @@ Explain how to use your tool from an user standpoint. This can include short vid
 Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
 
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+
+-->
 
 ## Contributions
 
