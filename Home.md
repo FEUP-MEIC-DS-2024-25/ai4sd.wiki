@@ -37,6 +37,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
 * AI for Verification & Validation. Supervised by Mateus Silva. Classes 1MEIC01 and 1MEIC07.
   * [1MEIC01T1: AI Assistant for Code Evaluation](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1:-AI-Assistant-for-Code-Evaluation)
   * [1MEIC01T2: TOOP AI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T2:-TOOP-AI)
+  * [1MEIC01T4: AI Assistant for Accessability Assessment](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T4:-AI-Assistant-for-Accessability-Assessment)
   * [1MEIC07T1: Story2Test](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T1:-Story2Test)
   * [1MEIC07T5: TwisterAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T5:-TwisterAI)
   * [1MEIC07T4](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T4:-X)
