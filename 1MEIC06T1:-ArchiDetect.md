@@ -53,7 +53,7 @@ Defer technical details to the technical documentation below, which should inclu
 
 Link to the factsheets of each team and of each team-member:
 
- * [Team 1](factsheets/team1.md)
+ * Team 1
    * [Carlota Leite](https://github.com/carlotaleite) (PO)
    * [Davide Teixeira](https://github.com/Davide64-dev) (SM)
    * [Eduardo Sousa](factsheets/jane_doe.md)
