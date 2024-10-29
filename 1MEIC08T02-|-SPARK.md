@@ -7,7 +7,7 @@ But it doesn't stop there. What makes SPARK really innovative is its integration
 Once everthing is in the right place in Miro, SPARK automatically synchronizes everything back to GitHub. This way, your backlog is up to date, the sprints are ready to start and the team is fully aligned. 
 Plan, visualize, adjust and execute - all with the help of AI.
 
-##Research
+## Research
 The initial research process included a survey of AI tools aimed at Software Development
 The analysis focused on identifying solutions that could be used for planning sprints, organizing tasks and optimizing the allocation of development resources. It was then possible to identify both the limitations and strengths of each available solution.
 
@@ -34,7 +34,7 @@ Explain what a new developer should know in order to develop the tool, including
 
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
-##Contributions
+## Contributions
 This work was carried out equally by all members.
 * [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/T08_G02)
   * [Catarina Felgueiras](https://github.com/catarina0903) (PO)
