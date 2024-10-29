@@ -34,16 +34,6 @@ Explain what a new developer should know in order to develop the tool, including
 
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
-## Contributions
-
-Link to the factsheets of each team and of each team-member. For example:
-
- * [Team 2](factsheets/team2.md)
-   * [Lucas Nakajima](factsheets/lucas_nakajima.md) (PO)
-   * [Tomás Macedo](factsheets/tomas_macedo.md) (SM)
-   * [Rodrigo Pinheiro](factsheets/rodrigo_pinheiro.md)
-   * [Ilies Sghiar](factsheets/ilies_sghiar.md)
-
 ##Contributions
 This work was carried out equally by all members.
 * [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/T08_G02)
