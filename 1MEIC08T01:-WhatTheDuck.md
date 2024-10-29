@@ -7,7 +7,14 @@
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+Have you ever felt the urge to get an answer back from your Rubber Duck after you shower him with all your questions and thoughts? Well, now, thanks to **WhatTheDuck**, you can!
+
+It will lend you the friendly wing you need when your code is in desperate need of refactoring. By preserving functionality and adhering to coding conventions, **WhatTheDuck** promises a revolutionary way of refactoring with AI integration.
+
+Our main goals can be summarized in three simple statements:
+ - Improve the overall readibility of the code
+ - Save developer's time
+ - Avoid future bugs due to bad code written today
 
 ## Research
 
