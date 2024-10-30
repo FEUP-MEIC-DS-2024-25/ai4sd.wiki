@@ -19,14 +19,14 @@ Esquema
 
 ## Technologies
 
-Django was chosen to develop the backend, which allows for an organized and scalable architecture. It provides a set of high-level tools that facilitate integration with external APIs, data manipulation and the construction of secure and efficient HTTP routes. Django also has an excellent authentication and authorization library, which is essential for ensuring security in interactions with external services such as GitHub and Miro.
+Django is a framework that uses Python for backend development, which allows for an organized and scalable architecture. It provides a set of high-level tools that facilitate integration with external APIs, data manipulation and the construction of secure and efficient HTTP routes. Django also has an excellent authentication and authorization library, which is essential for ensuring security in interactions with external services such as GitHub and Miro.
 SPARK integrates three main APIs to fetch data from GitHub, generate sprints with Gemini and display tasks in Miro:
 
 * GitHub API: We use GitHub's GraphQL API to access project data, including tasks and their details such as title, description, assignees and status. The project key is provided by the user, allowing SPARK to access specific information and display it in the interface.
 * Gemini API: Gemini is an advanced language model that receives the project's task data and suggests which ones should be prioritized in the iteration's backlog. The answer is a list in JSON format that SPARK uses to identify tasks with the greatest impact and automatically classify them.
 * Miro API: SPARK uses Miro's REST API to create and organize stickies on the user's planning board. Each task is represented by a sticky note, with a code that randomly positions the notes on the board and chooses dynamic colors for visual organization.
 
-The user interface design is created in Figma and implemented with CSS. Figma offers a collaborative design environment, allowing you to create intuitive interfaces that follow SPARK's visual style, and CSS helps style and adjust the interface for a fluid and responsive user experience.
+The user interface design is created in Figma and implemented with CSS. Figma offers a collaborative design environment, enabling the creation of intuitive interfaces aligned with SPARK’s visual style, while CSS ensures a responsive and fluid user experience. SPARK uses Gemini's JSON response to automatically organize sprints; when the sprint button is clicked, tasks are transferred to the Miro board, where a Python function positions the sticky notes in predefined locations to avoid layout conflicts.
 SPARK uses Gemini's JSON response to organize sprints automatically. When you click on the sprint button, the tasks are moved to the Miro wall, and a Python function analyzes and organizes the sticky notes according to the proposed iterations. In this way, SPARK reduces manual planning time by offering a visual and organized view of priorities directly in Miro.
 Interactions with GitHub and Miro are authenticated by secure API tokens, preventing unauthorized access. The security of Django's HTTP routes and the use of best practices for storing credentials ensure that SPARK works securely.
 
