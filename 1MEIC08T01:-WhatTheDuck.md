@@ -18,8 +18,15 @@ Our main goals can be summarized in three simple statements:
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+While surveying similar projects to ours, we found out about the following applications:
 
+- [ReSharper](https://www.jetbrains.com/resharper/promo/?source=google&medium=cpc&campaign=EMEA_en_WEST_ReSharper_Search&term=visual%20studio%20code%20refactoring%20tools&content=504452609692&gad_source=1&gbraid=0AAAAADloJzhblW4LxJjJ4bGAt-iB4WMLZ&gclid=CjwKCAjw9p24BhB_EiwA8ID5Bnm0ueFoS85F6D1QwHRCVRzZj8i9k9wZZXQnRW5l-CkDS46k0AHZahoC6LUQAvD_BwE) is a powerful tool that provides features such as coding analysis, code generation, code smells and error elimination, and more. However, it is designed for Visual Studio and not Visual Studio Code.
+
+- [Refactoring](https://code.visualstudio.com/docs/editor/refactoring) is a built-in Visual Studio Code feature that provides refactoring options for TypeScript and JavaScript code. Nevertheless, it does not use Artificial Intelligence to generate its refactorings, contrary to **WhatTheDuck**.
+
+- [Refact](https://marketplace.visualstudio.com/items?itemName=smallcloud.codify) is an open-source AI coding assistant that provides multiple options to increase the developers' productivity. Nonetheless, it can become confusing with such a variety of possibilities. Moreover, there is a need to type your desired refactoring command, which might not be ideal.
+
+Therefore, we can conclude that none of these implements precisely the same aspects as **WhatTheDuck** promises. We are proud to be presenting an innovative solution to such a well-known problem!
 
 ## Domain Analysis
 
