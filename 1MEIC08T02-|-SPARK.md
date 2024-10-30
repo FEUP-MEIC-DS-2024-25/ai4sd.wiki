@@ -15,7 +15,7 @@ The analysis focused on identifying solutions that could be used for planning sp
 Esquema
 
 ## Architecture and Design
-Esquema
+![image](https://github.com/user-attachments/assets/07067c8a-5147-44fd-abff-70ec58050b63)
 
 ## Technologies
 
