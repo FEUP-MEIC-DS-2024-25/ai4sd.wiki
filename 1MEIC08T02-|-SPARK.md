@@ -30,6 +30,15 @@ The user interface design is created in Figma and implemented with CSS. Figma of
 SPARK uses Gemini's JSON response to organize sprints automatically. When you click on the sprint button, the tasks are moved to the Miro wall, and a Python function analyzes and organizes the sticky notes according to the proposed iterations. In this way, SPARK reduces manual planning time by offering a visual and organized view of priorities directly in Miro.
 Interactions with GitHub and Miro are authenticated by secure API tokens, preventing unauthorized access. The security of Django's HTTP routes and the use of best practices for storing credentials ensure that SPARK works securely.
 
+## Development guide
+XXXXXXXX
+
+## Security concerns
+XXXXXXXXX
+
+## Quality assurance
+XXXXXXXXX
+
 ## How to use
 
 XXXXXXXXX
