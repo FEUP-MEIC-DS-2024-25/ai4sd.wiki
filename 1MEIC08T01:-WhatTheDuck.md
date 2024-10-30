@@ -69,19 +69,20 @@ In order to further develop our system, there are some aspects one should take i
 
 - [VSCode Extension Host](https://code.visualstudio.com/api/advanced-topics/extension-host) and [VSCode API](https://code.visualstudio.com/api/references/vscode-api): for the development of the plugin.
 
-- API key: Run the following command:
+- API key: Navigate to the *backend* folder and run the following command:
 
     ```bash
     cp .env.example .env
     ```
-    And add the API key to the `.env` file.
+    Then, add the API key (that can be generated [here](https://ai.google.dev/gemini-api/docs/api-key)) to the `.env` file.
 
 
 ### Running
 
-After installing Docker, to run the backend, navigate to the project root directory and run the following command:
+After installing Docker, to run the backend, navigate to the project root directory and run the following commands:
 
 ```bash
+docker compose build
 docker compose up
 ```
 
@@ -106,17 +107,21 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-As our system is still under development, there is currently no way of taking advantage of it.
+Our plugin is currently available under the Extensions tab of VSCode. Simply search for **WhatTheDuck** and fill free to install it!
 
-However, our plugin will be available to everyone under the Extensions tab of VSCode.
-
-Following the installation, you will need to open the file containing the code you wish to refactor. After selecting that portion of code, you can choose one of the refactoring options available and let WhatTheDuck do its magic ✨
+Following the installation, you will need to open the file containing the code you wish to refactor. After selecting that portion of code, you can choose one of the refactoring options available and let **WhatTheDuck** do its magic ✨
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
+First of all, we are delighted by your interest in contributing to **WhatTheDuck**!
 
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+You should start by contacting our [Scrum Master](up2021088682@up.pt), so that she can guide you in your new journey.
+
+However, keep in mind that there are some aspects which you may be asked to do:
+
+- Develop new refactoring operations
+- Improve already implemented refactoring options
+- Expand the refactorings to other programming languages
 
 ## Contributions
 
