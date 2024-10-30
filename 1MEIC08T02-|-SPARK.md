@@ -12,7 +12,7 @@ The initial research process included a survey of AI tools aimed at Software Dev
 The analysis focused on identifying solutions that could be used for planning sprints, organizing tasks and optimizing the allocation of development resources. It was then possible to identify both the limitations and strengths of each available solution.
 
 ## Domain Analysis
-![image](https://github.com/user-attachments/assets/84e0d78c-e948-417c-9456-2ae01b3cb84d)
+![image](https://github.com/user-attachments/assets/5c7ea1d0-2a7d-4e4e-8888-4734a871e6e5)
 
 ## Architecture and Design
 ![image](https://github.com/user-attachments/assets/07067c8a-5147-44fd-abff-70ec58050b63)
