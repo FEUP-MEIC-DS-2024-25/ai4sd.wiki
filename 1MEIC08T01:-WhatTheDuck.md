@@ -39,17 +39,17 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Technologies
 
-Since the client did not impose any specific restrictions on any of the technologies we could use, we were free to choose whichever we wanted.
+Since there were no restrictions imposed by the client on the technologies we could use, we were free to choose at our own will.
 
-For implementing the backend, we chose [ExpressJS](https://expressjs.com/), which is a server framework built on the [NodeJS](https://nodejs.org/en) runtime in order to develop the backend API. By choosing ExpressJS, it means that there is a vast ecosystem of libraries available which will allow us to fearlessly extend the functionalities of the backend of our system. In addition, ExpressJS is an excellent choice for building robust and fast APIs, which aligns with our project’s goals. 
+To build the backend API, we chose [ExpressJS](https://expressjs.com/), which is a server framework based on [NodeJS](https://nodejs.org/en) runtime. By choosing ExpressJS, it means that there is a vast ecosystem of libraries available which will allow us to fearlessly extend the functionalities of the backend of our system. In addition, ExpressJS is an excellent choice for building robust and fast APIs, which aligns with our project's goals. 
 
-We could have chosen another language for our backend other than javascript citing performance issues. However, even though javascript is a garbage collected interpreted language, the main bottlenecks of our system are I/O operations so the performance difference between a compiled and interpreted language would not be that noticeable.
+We could have chosen another language for our backend other than JavaScript, citing performance issues. However, even though JavaScript is a garbage collected interpreted language, the main bottlenecks of our system are I/O operations, so the performance difference between a compiled and interpreted language would not be that noticeable.
 
-For the visual studio code extension, since VSCode is an electron app, making it a website inside a desktop app, it is easier to program an extension to it using either typescript, which we chose because of features it has than javascript does not such as a more complex type system that can help us make less mistakes during development.
+Since VSCode is an electron app (i.e. a website inside a desktop app) we had two options for programming the Visual Studio Code extension: TypeScript or JavaScript. We ended up choosing the first one, due to its more complex type system that can help us avoid mistakes during development.
 
-In addition, the client required that the AI model be free. We then compared both locally hosted and remotely hosted options, arriving at the conclusion that hosting the model ourselves would be too resource intensive for the available resources that we are going to have available to us. So we looked for an AI model that had a good free plan which lead us to find Gemini to be the best solution. It allows for up to 15 requests per minute and 1500 per day, and has a well documented API.
+In addition, the client required the AI model to be free, since this is only one of 32 projects that is being developed. Therefore, we compared both locally and remotely hosted options and concluded that hosting the model ourselves would be too resource intensive. Then, we searched for an AI model with a good free plan and settled on [Gemini](https://gemini.google.com). It allows for up to 15 requests per minute and 1500 per day, plus it has a well documented API.
 
-Another technology we are going to be using is [Docker](https://www.docker.com/) in order to ensure consistency in package versions as well as replication between the computers of the people developing these projects. Also, by containerizing early on we make our product more easy to deploy in the cloud or in our own infraestructure.
+Another technology we will be using is [Docker](https://www.docker.com/), in order to ensure consistency in package versions as well as replication between developers' computers. Also, by containerizing early on, we make our product easier to deploy in the cloud or in our own infrastructure.
 
 *Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.*
 
