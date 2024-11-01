@@ -13,7 +13,11 @@ The primary users of FeatureCraft will be requirements engineers and product own
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+No single existing product on the market does exactly what FeatureCraft aims to achieve. Tools like IBM Engineering Requirements Quality Assistant and Visure Solutions primarily focus on refining and validating requirements through NLP, ensuring quality and compliance but stopping short of proposing new or innovative feature ideas. Their main purpose is to ensure requirements are well-documented and meet standards, not to identify opportunities for overlooked or new features that could add business value​ to the product.
+
+ChatGPT and Gemini APIs offer robust capabilities for generating feature suggestions based on input requirements. These models leverage natural language processing to analyze text and provide creative ideas, which can aid in brainstorming sessions and refine product features. Users can engage in dynamic conversations to extract insights, utilize the models to clarify vague requirements, and explore various angles for enhancing their projects. 
+
+However, while ChatGPT and Gemini APIs can generate feature suggestions, they require carefully crafted prompts to yield relevant results. This means that users need to have a clear understanding of how to formulate their inquiries to get the most out of these models. Without specific prompts, the responses may lack the precision or relevance needed for effective feature suggestion. In contrast, FeatureCraft is designed to facilitate this process by automatically interpreting requirements and generating tailored suggestions without requiring users to structure their queries meticulously. This improves the user experience, making it faster and more organic to gather insights.
 
 
 ## Domain Analysis
@@ -22,10 +26,7 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
-
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+![Architecture](https://github.com/FEUP-MEIC-DS-2024-25/T03_G01/blob/main/Docs/Architecture_highlevel.png)
 
 ## Technologies
 
