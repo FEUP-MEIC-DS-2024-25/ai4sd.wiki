@@ -13,7 +13,7 @@ The primary users of FeatureCraft will be requirements engineers and product own
 
 ## Research
 
-No single existing product on the market does exactly what FeatureCraft aims to achieve. Tools like IBM Engineering Requirements Quality Assistant and Visure Solutions primarily focus on refining and validating requirements through NLP, ensuring quality and compliance but stopping short of proposing new or innovative feature ideas. Their main purpose is to ensure requirements are well-documented and meet standards, not to identify opportunities for overlooked or new features that could add business value​ to the product.
+To our knowlegdge, no existing product on the market does exactly what FeatureCraft aims to achieve. Tools like IBM Engineering Requirements Quality Assistant and Visure Solutions primarily focus on refining and validating requirements through NLP, ensuring quality and compliance but stopping short of proposing new or innovative feature ideas. Their main purpose is to ensure requirements are well-documented and meet standards, not to identify opportunities for overlooked or new features that could add business value​ to the product.
 
 ChatGPT and Gemini APIs offer robust capabilities for generating feature suggestions based on input requirements. These models leverage natural language processing to analyze text and provide creative ideas, which can aid in brainstorming sessions and refine product features. Users can engage in dynamic conversations to extract insights, utilize the models to clarify vague requirements, and explore various angles for enhancing their projects. 
 
@@ -22,7 +22,9 @@ However, while ChatGPT and Gemini APIs can generate feature suggestions, they re
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+![Domain](https://github.com/FEUP-MEIC-DS-2024-25/T03_G01/blob/main/Docs/domain%20analysis.png)
+
+![Sequence_Diag](https://github.com/FEUP-MEIC-DS-2024-25/T03_G01/blob/main/Docs/Sequence_Diagram.jpg)
 
 ## Architecture and design
 
@@ -30,9 +32,10 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+Our project utilizes Python for backend processing and AI integration, and JavaScript for the frontend, chosen for its responsiveness in real-time interactions. We use the Gemini API to harness advanced NLP for analyzing requirements, central to FeatureCraft’s feature-suggestion functionality. Docker was chosen for containerization, ensuring consistent deployments and scalability across environments.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+During sprint 0, our team built a basic prototype that receives user messages, sends them to the Gemini API, and displays the responses back to the user. This established the core functionality of our product.
+
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
@@ -62,8 +65,7 @@ Defer technical details to the technical documentation below, which should inclu
 Link to the factsheets of each team and of each team-member. For example:
 
  * [Team 1](factsheets/team1.md)
-   * [John Doe](factsheets/john_doe.md) (PO)
-   * [Jane Doe](factsheets/jane_doe.md)
-   * [Richard Doe](factsheets/richard_doe.md) (SM)
- * [Team 2](factsheets/team2.md)
-   * ...
+   * [Alexandre Cunha](factsheets.alexandre_cunga.md)
+   * [Dany Ferreira](factsheets/dany_ferreira.md) (PO)
+   * [Martim Maciel](factsheets/martim_maciel.md) 
+   * [Ricardo Peralta](factsheets/ricardo_peralta.md) (SM)
