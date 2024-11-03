@@ -51,7 +51,7 @@ In addition, the client required the AI model to be free, since this is only one
 
 Another technology we will be using is [Docker](https://www.docker.com/), in order to ensure consistency in package versions as well as replication between developers' computers. Also, by containerizing early on, we make our product easier to deploy in the cloud or in our own infrastructure.
 
-*Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.*
+The prototype we implemented for Sprint 0 follows the exact decisions that were mentioned above. Moreover, we expect that no changes will be needed in the area of technology throughout development.
 
 ##  Development guide
 
@@ -100,10 +100,12 @@ We follow some standard coding conventions:
 - Consistent identation (4 spaces)
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+
+For now, we have yet to identify any security vulnerabilities as the development is still in its initial phase. However, we will be attentive to these concerns and document them in this section in the event they arise.
 
 ## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+
+As we are still in the early stages of development, we have yet to do any tests to our system. Nevertheless, every pull request is reviewed by someone else besides the code developer, which represents an extra layer of quality assurance during the development process.
 
 ## How to use
 
