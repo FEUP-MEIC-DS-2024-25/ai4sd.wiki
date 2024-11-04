@@ -51,10 +51,6 @@ XXXXXXXXX
 
 XXXXXXXXX
 
-## How to contribute
-
-XXXXXXXXX
-
 ## Contributions
 This work was carried out equally by all members.
 * [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/T08_G02)
