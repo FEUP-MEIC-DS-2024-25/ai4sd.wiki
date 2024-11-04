@@ -8,7 +8,9 @@ Once everthing is in the right place in Miro, SPARK automatically synchronizes e
 Plan, visualize, adjust and execute - all with the help of AI.
 
 ## Research
-ome of these tools include **Jira**, **Azure DevOps** and **Asana**.
+The initial research process included a survey of AI tools aimed at Software Development The analysis focused on identifying solutions that could be used for planning sprints, organizing tasks and optimizing the allocation of development resources. It was then possible to identify both the limitations and strengths of each available solution. On the other hand, we also analyze tools aimed at managing teams in agile projects and their functionalities.
+
+Some of these tools include **Jira**, **Azure DevOps** and **Asana**.
 * **Jira**, developed by Atlassian, is one of the most widely used tools for agile project management, especially in software development teams. With features such as creating sprints, backlogs and integration with development tools, Jira makes it possible to organize tasks at different stages of the development cycle. It also offers detailed progress reports, delivery predictability and a wide range of plugins, including integrations with AI APIs. This tool can serve as an inspiration for SPARK's functionality, especially with regard to the visualization and automatic organization of tasks.
 * Another example is **Azure DevOps**, which has a complete set of tools for planning and controlling projects, including agile boards and advanced reports.
 Azure DevOps allows you to automate workflows through integration with GitHub, as well as providing progress metrics for tracking sprints. Azure DevOps' automation structure and customization options are relevant references for SPARK, especially when it comes to integration with GitHub, which is fundamental to SPARK's proposal of importing tasks from repositories and organizing them automatically.
