@@ -36,7 +36,7 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 <p align="center" id="architecture-uml">
     <img src="https://github.com/user-attachments/assets/6b951feb-04a0-4015-8dfe-75aefafa4c31">
-    <p align="center">Figure 1: Architecture UML>
+    <p align="center">Figure 1: Architecture UML</p>
 </p>
 
 
