@@ -67,9 +67,23 @@ The architecture consists of three primary components, each fulfilling a specifi
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+Our project leverages a variety of modern tools, languages, and frameworks to deliver an intuitive and efficient solution for transforming audio meeting content into structured user stories, themes, and epics. Below is a breakdown of the technologies used, categorized by client-imposed restrictions and team-selected tools.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+### Client-imposed Restrictions
+
+* Large Language Model (LLM) - **Google Gemini**:
+The client required the use of Google Gemini for analyzing transcriptions and extracting user stories, themes, and epics. Gemini was chosen due to its advanced NLP capabilities and high accuracy in interpreting contextual data, which is crucial for breaking down complex, unstructured text into meaningful requirements.
+
+* **Whisper API** for Transcription:
+The client mandated the use of Whisper for transcribing audio into text due to its robust performance and reliability in accurately capturing spoken content. Whisper’s ability to handle varied accents and background noise was a significant factor in this restriction, as it ensures that transcription quality remains high across diverse inputs.
+
+### Team Selected Technologies
+
+** **Streamlit** (Frontend):
+We chose Streamlit for the frontend interface due to its simplicity in creating data-centric web applications. It allows rapid prototyping and is well-suited for projects where real-time data updates and interactions are key. Streamlit’s integration with Python also allows for streamlined communication with our backend services.
+
+** **Python** (Backend):
+Python was chosen for the backend as it offers a wide range of libraries and frameworks for AI and data processing. The ease of integrating APIs and libraries like Whisper and Streamlit made Python an ideal choice. Its readability and popularity in machine learning and data processing were additional motivating factors.
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
