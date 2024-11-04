@@ -79,10 +79,10 @@ The client mandated the use of Whisper for transcribing audio into text due to i
 
 ### Team Selected Technologies
 
-** **Streamlit** (Frontend):
+* **Streamlit** (Frontend):
 We chose Streamlit for the frontend interface due to its simplicity in creating data-centric web applications. It allows rapid prototyping and is well-suited for projects where real-time data updates and interactions are key. Streamlit’s integration with Python also allows for streamlined communication with our backend services.
 
-** **Python** (Backend):
+* **Python** (Backend):
 Python was chosen for the backend as it offers a wide range of libraries and frameworks for AI and data processing. The ease of integrating APIs and libraries like Whisper and Streamlit made Python an ideal choice. Its readability and popularity in machine learning and data processing were additional motivating factors.
 
 ##  Development guide
