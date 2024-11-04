@@ -28,6 +28,11 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
+In order to achieve our goal to implement a fully working AI generator that converts requirements into user stories, we used several technologies. 
+We would say the main and most important would be the use of the Gemini API, an AI assistant from Google. 
+
+The second most important technology we are using is Docker, an open source container service provider. This way we can  
+
 Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
 
 Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
