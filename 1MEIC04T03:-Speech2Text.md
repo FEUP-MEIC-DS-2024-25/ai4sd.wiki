@@ -113,7 +113,36 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+### Prerequisites
+
+1. Install the required libraries by running:
+   ```bash
+   pip install streamlit whisper openai
+   ```
+
+2. Ensure `ffmpeg` is installed for audio processing:
+   ```bash
+   sudo apt update && sudo apt install ffmpeg
+   ```
+
+### Running the App
+
+1. Launch the Streamlit app:
+   ```bash
+   streamlit run app.py
+   ```
+
+2. Open the provided URL in your web browser (usually http://localhost:8501).
+
+### Using the App
+
+1. **Upload Audio**: Click on "Upload an MP3 file" and select an audio file (.mp3).
+   
+2. **Transcription**: The app will automatically transcribe the audio, displaying the text in the "Transcription" section.
+
+3. **Download Results**: Copy or save the transcribed text as needed.
+
+---
 
 ## How to contribute
 
