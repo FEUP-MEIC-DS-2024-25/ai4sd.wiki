@@ -90,5 +90,3 @@ Link to the factsheets of each team and of each team-member. For example:
    * [John Doe](factsheets/john_doe.md) (PO)
    * [Jane Doe](factsheets/jane_doe.md)
    * [Richard Doe](factsheets/richard_doe.md) (SM)
- * [Team 2](factsheets/team2.md)
-   * ...
