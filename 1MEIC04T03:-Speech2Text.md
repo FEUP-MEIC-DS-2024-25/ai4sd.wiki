@@ -93,7 +93,20 @@ Document any APIs, formats and protocols needed for development (but don't forge
 Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+
+In developing this system, we have proactively identified several classes of security vulnerabilities and implemented measures to mitigate them. Below are the main security risks identified and the decisions made to reduce exposure.
+
+### Data Privacy and Confidentiality
+
+The audio files and transcriptions may contain sensitive information, including confidential meeting content or proprietary business information. Sending this data to external APIs (e.g., Whisper and Google Gemini) could expose it to third-party risk if not handled securely.
+
+To mitigate these risks, we ensure that all audio file uploads and resulting transcriptions are encrypted during transit using HTTPS to prevent interception by unauthorized parties. Also, both Whisper and Google Gemini APIs are used in accordance with their privacy policies, and we follow data retention guidelines to minimize exposure.
+
+### Data Exposure
+
+The application’s reliance on third-party APIs for core functionalities may expose it to risks related to API misuse or data leakage.
+
+To mitigate these risks, the API keys for Whisper and Google Gemini are stored securely and are not hardcoded in the codebase. We use environment variables to manage secrets, reducing the risk of accidental exposure.
 
 ## Quality assurance
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
