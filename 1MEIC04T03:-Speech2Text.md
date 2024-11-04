@@ -35,7 +35,31 @@ Airfocus is a prioritization and roadmapping tool designed to help product teams
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+This system is designed to simplify the process of transcribing audio files and converting the transcribed text into actionable insights in the form of user stories, themes, and epics. This functionality is essential for users who need to extract structured requirements or summaries from raw audio, making it especially useful in domains like requirements engineering and meeting documentation.
+Key Components
+
+The architecture consists of three primary components, each fulfilling a specific role within the application:
+
+   * Application Layer:
+        Frontend: The frontend interface, built with a Streamlit-based application, allows users to upload audio files and receive transcriptions structured as user stories, themes, or epics. It provides a user-friendly means for uploading and viewing outputs while handling the initial request to transcribe audio.
+        Backend: The backend orchestrates interactions between the frontend and external APIs (Whisper API and Gemini LLM). When an audio file is uploaded, the backend receives the request, forwards it to the Whisper API for transcription, and then sends the transcribed text to the Gemini LLM for processing into structured requirements.
+
+   * Whisper API:
+        This API serves as the audio transcription service. Upon receiving an audio file from the backend, Whisper processes the file and returns a text transcription. This transcription forms the basis for further analysis and structuring.
+
+   * LLM - Gemini:
+        Gemini is responsible for analyzing the transcription and converting it into structured output in the form of user stories, themes, and epics. This step transforms raw text into high-level insights that align with requirements engineering concepts, making it easier for stakeholders to understand and act upon the audio content.
+
+### Workflow Overview
+
+    - **User Interaction**: A user uploads an audio file via the frontend.
+    - **Audio Transcription**: The backend forwards the file to Whisper API, which returns a transcription of the audio.
+    - **Structured Output Generation**: The backend sends this transcription to the Gemini LLM, prompting it to analyze and categorize the content into user stories, themes, and epics.
+    - **Response Delivery**: The frontend displays the structured output to the user.
+
+The class diagram illustrates these high-level interactions between components and demonstrates the sequence of actions from audio upload to the final presentation of structured content. Additional sequence and activity diagrams further clarify this process by breaking down the individual steps taken to process each audio file into actionable insights.
+
+![uml_ds](https://github.com/user-attachments/assets/1ee58b66-6222-430c-8d26-3b662998ba73)
 
 ## Architecture and design
 
