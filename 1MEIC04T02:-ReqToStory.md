@@ -45,9 +45,15 @@ Identify main risks and justify the most important choices to show the soundness
 ## Technologies
 
 In order to achieve our goal to implement a fully working AI generator that converts requirements into user stories, we used several technologies. 
-We would say the main and most important would be the use of the Gemini API, an AI assistant from Google. 
+We would say the main and most important would be the use of the Gemini API, an AI assistant from Google. It is the core technology we are using for our project. It was our own choice to use this AI tool, as we are very confident it is one of the best technologies out there. It is easy to set up and integrate in our project.  
 
-The second most important technology we are using is Docker, an open source container service provider. This way we can  
+The second most important technology we are using is Docker, an open source container service provider, to deploy the application. It is an easy and powerful way to run our tool. 
+
+The next technology is JavaScript/TypeScript. This technology is being used to deal with the front-end and back-end of the application. 
+
+We are also using CSS, to organize and style the user interface the way we think would make sense. We are aware that maybe in the future we will be using a generalized UI across projects, but for now, we are using our own designed user interface. 
+
+HTML is being used for the structure and layout of the application user interface.  
 
 Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
 
