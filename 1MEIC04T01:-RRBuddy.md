@@ -39,6 +39,8 @@ Include high-level class diagram with key domain concepts. Complement this diagr
     <p align="center">Figure 1: Architecture UML</p>
 </p>
 
+The architecture consists of four primary components, each fulfilling a specific role within the application:
+- **Frontend**: The frontend is the user interface, developed with React, and integrated with the AI4SD main platform. Through this interface, users can interact with RRBuddy, sending requests and customizing them to achieve the desired outcomes. The frontend offers an intuitive and responsive design, ensuring a smooth and efficient user experience.
 
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
 
