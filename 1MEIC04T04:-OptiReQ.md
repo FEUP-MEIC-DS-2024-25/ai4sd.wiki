@@ -8,8 +8,20 @@ Explain in few paragraphs what is the product vision that will guide the develop
  
 ## Research 
  
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed.  
- 
+### Similar Project: IBM Engineering Requirements Management DOORS Next
+
+**Description**:  
+DOORS Next is a widely-used tool for managing requirements, enabling teams to capture, trace, analyze, and manage changes throughout the software development lifecycle. It is especially popular in industries that require strict compliance, such as automotive and aerospace.
+
+#### Pros
+- **Traceability**: Provides strong traceability features, which allow users to track requirements from inception through to testing and deployment. 
+- **Collaboration**: Supports team collaboration, with options to comment, discuss, and make decisions within the requirements management environment.
+- **Version Control**: Offers advanced version control and baselining, enabling teams to manage changes effectively over time.
+
+#### Cons
+- **Complexity**: Has a steep learning curve, which can make it challenging for new users or smaller teams without dedicated training.
+- **Cost**: Can be expensive, particularly for small to medium-sized businesses that don’t need the full suite of enterprise-level features.
+- **Heavyweight for Simple Projects**: The extensive features and complexity may be unnecessary for simpler projects, potentially leading to inefficiencies in smaller teams.
  
 ## Domain Analysis 
  
