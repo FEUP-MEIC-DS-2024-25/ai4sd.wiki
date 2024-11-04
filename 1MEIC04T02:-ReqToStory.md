@@ -14,15 +14,15 @@ It will be a great pleasure for us to see ReqToStory’s success, as it will mea
 
 Here are examples of comparable projects, assessed based on their advantages and drawbacks when compared ReqToStory:
 
-###Jira
+### Jira
 Pros: Jira's strong project management features make it popular among businesses. With plugins like user story mapping, it may be customised and adjusted to fit different workflows.
 Cons: Jira is not free, and the price can increase if you install more plugins. In comparison to ReqToStory, which is more specialised for turning requirements into user stories, it is less user-friendly because it also takes a significant amount of time to setup.
 
-###IBM Engineering Requirements Management DOORS Next
+### IBM Engineering Requirements Management DOORS Next
 Pros: DOORS Next is an excellent option for regulated sectors that need to adhere to tight regulations since it provides robust lifecycle management and good traceability.
 Cons: It is not appropriate for use by individuals or small teams because it is costly, complicated, and primarily meant for use in large organisations. It is not as easy to use and accessible as ReqToStory.
 
-###Aqua AI
+### Aqua AI
 Pros: ​​By using artificial intelligence to analyse requirements and generate user stories and test cases automatically, Aqua AI speeds up and improves efficiency of the process. Additionally, it provides integration with other platforms and technologies, increasing its adaptability in diverse settings.
 Cons: Compared to ReqToStory, which is intended to be more user-friendly, Aqua AI might have a steeper learning curve for consumers due to its complexity. Furthermore, compared to ReqToStory's free option, Aqua AI's price strategy might not be as feasible for smaller teams or individual users.
 
