@@ -10,7 +10,7 @@ In the long term, this tool will serve as a key asset in software development wo
 
 ## Research
 
-The following are examples of similar projects, analyzed in terms of their strengths and weaknesses compared to the envisioned product:
+The following are examples of projects that generate diagrams, analyzed in terms of their strengths and weaknesses compared to the envisioned product:
 
 - **PlantUML**
   
