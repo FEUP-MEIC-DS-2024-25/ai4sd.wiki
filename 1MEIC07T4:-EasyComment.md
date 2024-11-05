@@ -68,9 +68,22 @@ Most of these are integrated into IDEs, with Visual Studio Code (VSCode) being t
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+- User : Represents the person who interacts with EasyComment through the VSCode Extension interface. The user starts the code analysis and comment generation and can configure settings, such as comment depth or language preferences.
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
+- VsCode Extension (FrontEnd) : Facilitates user interaction, enabling features like calling the comment generation process and displaying generated comments directly within the editor. Captures user inputs and sends requests to the backend components for code analysis and comment generation. 
+
+- EasyComment AI : Not really a AI by itself, it's  a junction of the Gemini AI API and our functions.
+
+- Code Analyzer : This component parses and interprets the structure of the user's code. Recognizes functions, methods, classes, and other elements that require documentation.
+
+- Comment Generator: Suggests and writes meaningful comments, created by the Gemini AI, based on the analysis provided by the CodeAnalyzer. Takes into account settings like comment depth and preferred language to customize output.
+
+- Gemini AI : The AI which reads the parsed code, given by the Code Analyzer, and gives the outputted comments.
+
+
+![image](https://github.com/user-attachments/assets/646f0483-c390-4b01-be2d-534e329ddf9d)
+
+Dont forget about envision in the future, in case they are different. 
 Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
 ## Technologies
