@@ -18,10 +18,34 @@ SARA focuses on his access, directly from your code environment, which for us, d
 
 ## Research
 
+During the project planning of SARA, keeping in mind our idea and proposal, we researched several tools, already in the market, that can help us understand the offering and the lack of products in the market.
 
+1. Structure101
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+    Pros:
+        - Advanced management and visualization of all code structures.
+    Cons:
+        - Requires a separate interface, and lacks in the easy access.
+        - Focuses on a direct approach, which the flexibility of SARA can sometimes be more suitable.
 
+2. SonarQube
+
+    Pros:
+        - Can give good coverage on code quality and security, alongside the architecture.
+        - Can support multiple languages.
+    Cons:
+        - It is not focused on architecture.
+        - Requires a separate server, also lacks easy access.
+
+3. Lattix Architect
+
+    Pros:
+        - It is more suitable for large-scale systems, with dependency mapping and modelling.
+    Cons:
+        - Requires a complex setup and different environment, lacks in the easy access too.
+        - Not flexible, focusing on a direct approach.
+
+As it can be seen, most common tools, although very rich in features and different approaches to the same code, lack the flexibility, which a Generative AI can offer and also in accessibility, requiring other interfaces, servers and setups.
 
 ## Domain Analysis
 
