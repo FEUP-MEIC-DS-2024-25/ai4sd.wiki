@@ -45,23 +45,14 @@ The main downside compared to some existing tools is that it may take longer to 
 
 The domain model, as illustrated in the attached image, involves two key calls to Google Gemini for pattern detection and diagram generation. In the **first call** to Gemini, the system receives a vector database containing embedded architectural patterns information along with data from the software repository. Gemini processes this data to detect architectural patterns and returns a detailed description of the identified patterns.
 
-Following this, a **second call** to Gemini occurs. Here, Gemini receives the detailed description from the first call along with a vector database containing architectural diagrams and their respective UML code. This step, allows Gemini to generate and return the corresponding UML diagrams based on the architectural patterns detected earlier. This dual interaction with Gemini, first for pattern recognition and then for diagram generation, is central to the system’s functionality as shown in the diagram.
+Following this, a **second call** to Gemini occurs. Here, Gemini receives the detailed description from the first call along with a vector database containing architectural diagrams and their respective UML code. This step, allows Gemini to generate and return the corresponding UML diagrams based on the architectural patterns detected earlier. This dual interaction with Gemini, first for pattern recognition and then for diagram generation, is central to the system’s functionality as shown in the diagram (*Figure 1*).
+
+## Architecture and design
+
 
 | *Figure 1: Domain Model* |
 | :----------:|
 | <img width="1425" alt="ds-diagram" src="https://github.com/user-attachments/assets/3bb323ef-0010-47f8-b495-fbb483491c7d"> |
-
-## Architecture and design
-
-The current architecture consists of the following key components:
-
-- **Django**: Backend framework for managing requests and database interactions.
-
-- **SQLite**: Used as the vectorial database to store and retrieve architectural pattern embeddings.
-
-- **Google Gemini**: AI component that processes the repository data, detects architectural patterns, and generates diagrams.
-
-- **PlantUML**: Generates architectural diagrams based on pattern retrieval and analysis.
 
 ### **Sprint 0 Prototype**
 
