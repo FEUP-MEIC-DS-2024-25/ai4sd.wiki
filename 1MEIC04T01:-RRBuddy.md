@@ -6,7 +6,7 @@ RRBuddy aims to revolutionize the requirements classification by offering an int
 
 Our platform will act as a focal point for product managers, developers, and stakeholders, providing them with a report of the requirements organized as Functional and Non-Functional, and between the Non-Functional the requirements will be classified as Performance, Scalability, Portability, Compatibility, Reliability, Maintainability, Availability, Security, Usability. 
 
-With the use of an easy-to-use design template, RRBuddy will automate report production, giving customers rapid access to organized documentation that is customized to meet their needs. This automation will guarantee consistency throughout the project lifespan, lessen manual labor, and improve transparency. The prioritization feature supports better decision-making, ensuring that teams can focus on the most impactful tasks, improving project delivery timelines, and aligning with strategic goals. 
+This automation will guarantee consistency throughout the project lifespan, lessen manual labor, and improve transparency. The prioritization feature supports better decision-making, ensuring that teams can focus on the most impactful tasks, improving project delivery timelines, and aligning with strategic goals. 
 
 Ultimately, RRBuddy will become an indispensable tool for teams looking to optimize their processes, with the potential for integration into a broader ecosystem of development tools. RRBuddy will develop over time with ongoing learning and feedback, offering ever more accurate and context-aware suggestions to promote success in the contemporary digital environment.
 
