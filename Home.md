@@ -58,8 +58,8 @@ The details of the AI4SD architecture are documented in the [respective wiki pag
 
 Hera are conventions defined for all teams follow together.
 
-* [Definition of Readt, aka DoR](Definition of Ready)
-* [Definition of Done, aka DoD](Definition of Done)
+* [Definition of Readt, aka DoR](Definition-of-Ready)
+* [Definition of Done, aka DoD](Definition-of-Done)
 
 
 
