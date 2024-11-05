@@ -36,7 +36,7 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 ### Theme, Epics, etc...
 [AI Assistant Documentation - Opti Req](https://docs.google.com/document/d/1IFn9727xc2GZtxbQSV1H5NyTaCZg2iPnVn36GkB6FWk/edit?usp=sharing)
 
-![ds](https://github.com/user-attachments/assets/3a1937e0-6679-4b7c-a8c1-24ce90fcfe30)
+![ds](https://github.com/user-attachments/assets/0310f999-bc73-4e6f-a14f-8a734996d490)
 
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.  
  
