@@ -55,10 +55,6 @@ Defer technical details to the technical documentation below, which should inclu
 
 Link to the factsheets of each team and of each team-member. For example:
 
- * [Team 1](factsheets/team1.md)
-   * [John Doe](factsheets/john_doe.md) (PO)
-   * [Jane Doe](factsheets/jane_doe.md)
-   * [Richard Doe](factsheets/richard_doe.md) (SM)
  * [Team 4](factsheets/team4.md)
    * [Afonso Gouveia Dias](factsheets/john_doe.md) (PO)
    * [Nelson Teixeira Campos](factsheets/jane_doe.md)
