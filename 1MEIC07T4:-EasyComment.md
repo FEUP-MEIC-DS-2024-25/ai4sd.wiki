@@ -81,7 +81,7 @@ Most of these are integrated into IDEs, with Visual Studio Code (VSCode) being t
 - Gemini AI : The AI which reads the parsed code, given by the Code Analyzer, and gives the outputted comments.
 
 
-![image](https://github.com/user-attachments/assets/646f0483-c390-4b01-be2d-534e329ddf9d)
+![AI Assistant for Automatic Comment Generation - Architecture Diagram (1)](https://github.com/user-attachments/assets/5f46590d-2d4c-43aa-b927-3912e360711b)
 
 Dont forget about envision in the future, in case they are different. 
 Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
