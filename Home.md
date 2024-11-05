@@ -28,7 +28,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * [1MEIC02T2: SARA](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T02:-SARA)
   * [1MEIC02T4: Archy](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T04:-Archy)
   * [1MEIC06T2: Diagram Detective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T2:-Diagram-Detective)
-* AI for Coding and Refactoring. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.  
+* AI for Coding and Refactoring, or something else related. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.  
   * [1MEIC05T1: WardenAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T1:-WardenAI)
   * [1MEIC05T2: GeraldAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T2:-GeraldAI)
   * [1MEIC05T3: LavraAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T3:-LavraAI)
@@ -37,11 +37,10 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * [1MEIC08T2: SPARK](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T02-%7C-SPARK)
   * [1MEIC08T3: ModifAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T03:-ModifAI)
   * [1MEIC08T4: reFactorX](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T4:-reFactorX)
-  * ...
 * AI for Verification & Validation. Supervised by Mateus Silva. Classes 1MEIC01 and 1MEIC07.
   * [1MEIC01T1: AI Assistant for Code Evaluation](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1:-AI-Assistant-for-Code-Evaluation)
   * [1MEIC01T2: TOOP AI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T2:-TOOP-AI)
-  * 1MEIC01T4: AI Assistant for Accessability Assessment
+  * 1MEIC01T4: AI Assistant for Accessibility Assessment
   * [1MEIC07T1: Story2Test](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T1:-Story2Test)
   * [1MEIC07T5: TwisterAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T5:-TwisterAI)
   * [1MEIC07T4: EasyComment](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T4:-EasyComment)
@@ -53,4 +52,17 @@ Since software development is a very broad topic, we will focus on supporting Ag
 ## Architecture
 
 All teams will collaborate to architect, design, build, deploy and operate the overall system.
+The details of the AI4SD architecture are documented in the [respective wiki page](Architecture).
+
+## Development Conventions
+
+Hera are conventions defined for all teams follow together.
+
+* [Definition of Readt, aka DoR](Definition of Ready)
+* [Definition of Done, aka DoD](Definition of Done)
+
+
+
+
+
 
