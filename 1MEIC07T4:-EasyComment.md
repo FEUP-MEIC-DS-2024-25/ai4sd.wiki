@@ -88,6 +88,7 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
+- For now TypeScript, RAG Gemini, VS Code API 
 Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
 
 Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
