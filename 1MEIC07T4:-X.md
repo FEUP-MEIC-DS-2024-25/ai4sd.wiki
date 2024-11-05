@@ -43,6 +43,17 @@ Most of these are integrated into IDEs, with Visual Studio Code (VSCode) being t
 
 ### Class Diagram
 
+- EasyComment: This is the central AI component responsible for orchestrating the code analysis, comment generation, and interaction with VSCode.
+
+- CodeAnalyzer (AI Component): Uses AI techniques to understand the structure and semantics of the code (Python, HTML, etc.).
+
+- CommentGenerator (AI Component): The AI responsible for producing the relevant comments for code elements based on analysis.
+
+- VSCodeExtension: Integrates EasyComment with the Visual Studio Code environment, allowing interaction with the code editor, capturing user input, and displaying outputs.
+
+- SettingsManager: Manages user-customizable settings, such as comment depth, language, and functions to analyze.
+
+
 ### Activity Diagram
 
 ### Sequence Diagram
