@@ -43,9 +43,14 @@ Identify main risks and justify the most important choices to show the soundness
  
 ## Technologies 
  
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client. 
- 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development. 
+This project was developed using the **Python programming language**, chosen by our team due to its familiarity among all members and ease of use. Python is well-suited for projects involving machine learning, data processing, and API integration, making it a natural fit for this application.
+
+The **Gemini API** was integrated as a client-sugestion requirement. The motivation behind this restriction likely stemmed from the need to use a proven tool that provides specific functionalities, such as generating outputs based on static prompts, ensuring consistency and compatibility with preexisting systems or internal standards.
+
+### Base Implementation in Sprint 0
+During Sprint 0, we developed a prototype with a basic graphical user interface (GUI) where the user could select a text file as input. This prototype processed the file through the Gemini API and returned a Markdown (MD) file containing changes and improvements based on a predefined prompt. This initial prototype was essential for validating the API integration and understanding the challenges related to data flow and user interface response.
+
+This base implementation will guide the subsequent sprints by highlighting areas for improvement, such as optimizing the interface for better usability and refining data processing for enhanced performance.
  
 ##  Development guide 
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.  
