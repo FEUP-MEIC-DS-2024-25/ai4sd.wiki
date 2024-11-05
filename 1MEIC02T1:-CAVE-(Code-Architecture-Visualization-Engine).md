@@ -49,7 +49,6 @@ Following this, a **second call** to Gemini occurs. Here, Gemini receives the de
 
 ## Architecture and design
 
-
 | *Figure 1: Domain Model* |
 | :----------:|
 | <img width="1425" alt="ds-diagram" src="https://github.com/user-attachments/assets/3bb323ef-0010-47f8-b495-fbb483491c7d"> |
