@@ -1,10 +1,20 @@
 Our Software Architectural Repository Analyser (SARA) will be responsible for analysing text-based artifacts (source-code, etc.) in software repositories and automatically detecting architectural patterns.
 
-More details about the product should be found here below, including the product vision, market research and domain analysis.
+More details about the product should can be found here below, including the product vision, market research and domain analysis.
 
 ## Vision
 
-To be used as a "quick on the go" tool, easy access, that can quickly help you understand architectural patterns of your code.
+In a world where software projects are being created/developed in an immeasurable way, it is important to keep in mind, when creating a new project/developing on an already solid project: What architecture should I be using to address this problem? / What architecture am I working on?
+
+This task can be quite challenging, especially in a context when the developer does not have a perfect context for the problem.
+
+In the past few years, to address this issue, developers tend to use AIs to interpret their projects, as it saves some time and can give a nice, although not always precise and correct, as those AIs (normally LLMs) are not perfect, starting point to the path a team should go on that issue. But, on the contrary, it can be quite a pain to jump from software to software to just get those answers, adding the fact that it may not be the most specialized one AIs to address this question.
+
+With those problems in mind, we have SARA, a Software Architectural Repository Analyser, available by a VSCode Extension, which, with the help of a GenAI (Generative Artificial Intelligence, such as GPT, Gemini, etc...), gets all of your code from your remote repository and retrieves a report on the existing architecture.
+
+SARA focuses on his access, directly from your code environment, which for us, developers, is always a welcome accessibility feature. As your product vision says:
+
+"To be used as a "quick on the go" tool, easy access, that can quickly help you understand architectural patterns of your code."
 
 ## Research
 
