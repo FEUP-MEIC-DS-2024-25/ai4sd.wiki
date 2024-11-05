@@ -28,6 +28,20 @@ Based on prompts, ChatGPT, an AI language model created by OpenAI, can comprehen
 * **Lack of Context**: It might overlook contextual details that a human analyst might notice. For instance, it could be difficult to comprehend connections between requirements or implicit needs.
 
 
+### BERT
+#### What it is
+BERT is a bidirectional transformer that examines words by considering both left-to-right and right-to-left sentence contexts. It is trained using a technique called masked language modeling (MLM) by randomly masking words in a sentence and having the program predict the missing words based on the context.
+
+#### Pros
+* **Domain Adaptability**: The accuracy of BERT's comprehension of terms, phrases, and sentence patterns found in requirement documents can be increased by fine-tuning it on domain-specific corpora.
+* **Better Classification Accuracy**: Because of its deep representation of language semantics, BERT frequently outperforms other conventional machine learning or rule-based techniques in requirement categorization.
+
+#### Cons
+* **Computationally Intensive**: BERT is computationally intensive and huge, particularly when employing versions such as BERT-huge. Large hardware resources (such as GPUs or TPUs) may be needed for training or even optimizing BERT on requirement classification, which could be prohibitive for smaller applications.
+
+* **Latency in Real-Time Applications**: BERT's processing time may cause delays if requirement classification must be done instantly because it can be slower than lighter models.
+
+
 ## Domain Analysis
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
