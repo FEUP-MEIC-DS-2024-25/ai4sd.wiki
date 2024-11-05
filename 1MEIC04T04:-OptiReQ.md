@@ -38,6 +38,8 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ![ds](https://github.com/user-attachments/assets/6aaf3f61-3b0b-4b54-b7cd-3b13d58f5ff6)
 
+<img src="drawing.jpg" alt="drawing" width="200"/>
+
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.  
  
 Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different.  
