@@ -1,5 +1,6 @@
 Our product leverages AI to provide intelligent refactoring suggestions. By integrating the LiveRef plugin, it enhances the process with a pre-visualization of the proposed code changes, along with detailed comparisons to the existing code, including metrics like time and space complexity.
 
+
 ## Vision
 
 reFactorX will run within IntelliJ, analyzing open files for code smells and suggesting refactorings. These suggestions will showcase the differences between the old and new code, with justifications based on complexity metrics, such as time and space efficiency, to help developers make informed decisions.
