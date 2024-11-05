@@ -54,19 +54,34 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 </p>
 
 The architecture consists of four primary components, each fulfilling a specific role within the application:
+
 - **Frontend**: The frontend is the user interface, developed with React, and integrated with the AI4SD main platform. Through this interface, users can interact with RRBuddy, sending requests and customizing them to achieve the desired outcomes. The frontend offers an intuitive and responsive design, ensuring a smooth and efficient user experience.
+- **Backend**: The backend serves as the core of our project, handling all processing tasks except for the classification itself. In the event of scaling the application, the backend is the component that should be partitioned first, as many of its processes can be distributed across multiple servers.
+- **LLM Endpoint**: This is where the magic happens. Utilizing one of the supported Large Language Models (LLMs), and guided by the prompt engineered by the backend, the LLM classifies the document and returns the response to the backend.
+- **Database**: RRBuddy also includes a database for storing the history of user interactions, enabling a comprehensive record of all activities and facilitating future reference.
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
-
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+### Client-Imposed Restrictions
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+- **React**: The client required the frontend to be implemented using React. This decision is motivated by React's popularity, and by the central user interface all the apps need to have.
 
+### Our Choices
+
+- **Python**: We chose Python for the backend due to its simplicity and extensive library, which allows for rapid development and easy maintenance.
+- **Flask**: Flask was selected as the web framework for the backend because of its lightweight nature and flexibility. It enables quick setup and is ideal for small to medium-sized applications.
+- **LLM Endpoints (ChatGPT and Gemini)**: For our LLMs we decided to use both ChatGPT and Gemini. This was decided based on both  available free plans.
+- **SQLite**: Initially chosen for its simplicity and ease of setup, SQLite serves as a suitable database for development and testing purposes. If a more robust solution is required for production, we can switch to PostgreSQL, which offers advanced features, scalability, and better support for concurrent transactions.
+
+## Prototype and Base Implementation
+
+### Sprint 0 Implementation
+
+During Sprint 0, we focused on creating a foundational prototype to validate the core functionality and integration of the system. The prototype included:
+
+1. **Frontend-Backend Connection**: We established a connection between an HTML frontend and a Python Flask backend. This setup demonstrated the basic communication flow between the user interface and the server.
+2. **LLM Integration**: The Flask backend was configured to communicate with the Gemini language model. This involved sending user inputs from the frontend to the backend, processing the inputs using the Gemini model, and returning the generated responses to the frontend. 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
