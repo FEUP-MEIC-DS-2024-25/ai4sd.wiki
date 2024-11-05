@@ -53,6 +53,7 @@ Most of these are integrated into IDEs, with Visual Studio Code (VSCode) being t
 
 - SettingsManager: Manages user-customizable settings, such as comment depth, language, and functions to analyze.
 
+![AI Assistant for Automatic Comment Generation - Class Diagram](https://github.com/user-attachments/assets/4448cd8d-b7cd-44c7-98c4-679116e10e7b)
 
 ### Activity Diagram
 
@@ -102,8 +103,7 @@ Link to the factsheets of each team and of each team-member. For example:
 
  * [Team 1](factsheets/team1.md)
    * [Rodrigo Moucho](factsheets/john_doe.md) (PO)
-   * [Rodrigo Póvoa](factsheets/jane_doe.md)
+   * [Rodrigo Póvoa](https://github.com/Dragon29R)
    * [Tomás Sarmento](factsheets/jane_doe.md)
-   * [Rodrigo Póvoa](factsheets/jane_doe.md)
    * [Tomás Câmara](factsheets/jane_doe.md)
    * [Diogo Sarmento](factsheets/richard_doe.md) (SM)
