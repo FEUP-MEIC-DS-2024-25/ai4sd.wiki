@@ -34,8 +34,7 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 
-![DS Architecutre drawio](https://github.com/user-attachments/assets/f6ed7de7-ab5a-40b5-8ea3-9423aebe935d)
-
+![DS Architecutre drawio](https://github.com/user-attachments/assets/11e5d034-2869-485a-bc12-5e189aedfbad)
 
 ## Technologies
 
