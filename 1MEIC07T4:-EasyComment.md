@@ -87,7 +87,10 @@ Document any APIs, formats and protocols needed for development (but don't forge
 Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+
+- Data privacy and confidentiality: Sending code to an external API can expose sensitive information. Code may contain confidential data that must be protected from unhautorized access.
+
+To mitigate this problem the user will be allowed to choose (TBD)
 
 ## Quality assurance
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
