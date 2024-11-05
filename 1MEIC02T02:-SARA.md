@@ -4,9 +4,11 @@ More details about the product should be found here below, including the product
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+To be used as a "quick on the go" tool, easy access, that can quickly help you understand architectural patterns of your code.
 
 ## Research
+
+
 
 Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
 
