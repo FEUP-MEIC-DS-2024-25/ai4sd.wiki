@@ -25,7 +25,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * ...
 * AI for Architecture and Design. Supervised by Carlos Duarte. Classes 1MEIC02 and 1MEIC06.
   * <add your assistant/tool name here>
-  * ...
+  * [1MEIC06T2: Diagram Detective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T2:-Diagram-Detective)
 * AI for Coding and Refactoring. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.  
   * [1MEIC05T1: WardenAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T1:-WardenAI)
   * [1MEIC05T2: GeraldAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T2:-GeraldAI)
