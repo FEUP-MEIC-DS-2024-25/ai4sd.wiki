@@ -55,7 +55,9 @@ Following this, a **second call** to Gemini occurs. Here, Gemini receives the de
 
 ### **Sprint 0 Prototype**
 
-During Sprint 0, we implemented a base prototype that demonstrated the feasibility of using a vectorial database stored in SQLite and RAG to process software repository documentation, extract architectural patterns, and generate corresponding UML diagrams with the assistance of Google Gemini.
+During Sprint 0, we implemented a base prototype that demonstrated the feasibility of generate UML diagrams with the assistance of OpenAI GPT-4-Turbo. We also explored the use of a vectorial database stored in SQLite to give the LLM some content about architectural patterns (not implemented in the prototype).
+
+The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-2024-25/T02_G01/tree/Prototype%5D-Sprint_0)
 
 ## Technologies
 
