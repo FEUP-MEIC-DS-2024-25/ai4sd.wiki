@@ -13,33 +13,12 @@ Ultimately, RRBuddy will become an indispensable tool for teams looking to optim
 
 ## Research
 
-We discovered the following when investigating and investigating AI tools that might be relevant to our work:
-### Chat GPT
-#### What it is
-Based on prompts, ChatGPT, an AI language model created by OpenAI, can comprehend and produce text that appears human. It can be used to write material, answer queries, and help with brainstorming and knowledge summarization, among other things.
+We didn't uncover any products that were comparable to our project during our investigation, but we did come across some articles that examined the application of various models to categorize needs and assess the outcomes.
 
-#### Pros
-* **Automation of Repetitive Tasks**: Requirements engineers can save time by automating the requirements classification process with ChatGPT. It facilitates the rapid classification of needs into functional, non-functional, technical, and business requirements.
-* **Consistency**: ChatGPT can offer reliable classifications based on training data or pre-established criteria, which lowers human error and variability in requirement classification.
-* **Flexible and Adaptive**: It can be adjusted or modified to meet the needs of a particular project or domain and gradually increase accuracy.
+Nicolas Fafin, Camille Salinesi, and Abdelkarim El-Hajjami wrote a paper titled "Which AI Technique Is Better to Classify Requirements? In a study comparing SVM, LSTM, and ChatGPT, they discovered that while ChatGPT produced superior overall results, these models shouldn't be utilized as a tool without human review because they performed poorly in determining which requirements solely possessed quality aspects.
 
-#### Cons
-* **Accuracy Limitations**: ChatGPT might not always classify data with high accuracy, particularly if the requirements are very technical or domain-specific. Complex or unclear requirements could be difficult for it to handle.
-* **Lack of Context**: It might overlook contextual details that a human analyst might notice. For instance, it could be difficult to comprehend connections between requirements or implicit needs.
+In summary, linked research shown that models such as SVM, LSTM, and ChatGPT can help in classifying needs, even when no similar products were found.
 
-
-### BERT
-#### What it is
-BERT is a bidirectional transformer that examines words by considering both left-to-right and right-to-left sentence contexts. It is trained using a technique called masked language modeling (MLM) by randomly masking words in a sentence and having the program predict the missing words based on the context.
-
-#### Pros
-* **Domain Adaptability**: The accuracy of BERT's comprehension of terms, phrases, and sentence patterns found in requirement documents can be increased by fine-tuning it on domain-specific corpora.
-* **Better Classification Accuracy**: Because of its deep representation of language semantics, BERT frequently outperforms other conventional machine learning or rule-based techniques in requirement categorization.
-
-#### Cons
-* **Computationally Intensive**: BERT is computationally intensive and huge, particularly when employing versions such as BERT-huge. Large hardware resources (such as GPUs or TPUs) may be needed for training or even optimizing BERT on requirement classification, which could be prohibitive for smaller applications.
-
-* **Latency in Real-Time Applications**: BERT's processing time may cause delays if requirement classification must be done instantly because it can be slower than lighter models.
 
 
 ## Domain Analysis
