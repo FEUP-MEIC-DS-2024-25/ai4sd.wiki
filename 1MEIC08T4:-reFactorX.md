@@ -1,14 +1,42 @@
 Our product leverages AI to provide intelligent refactoring suggestions. By integrating the LiveRef plugin, it enhances the process with a pre-visualization of the proposed code changes, along with detailed comparisons to the existing code, including metrics like time and space complexity.
 
+<div align="center">
+	<img src="https://github.com/user-attachments/assets/f5b470ee-8018-4d7f-b070-8e1826ead1b7">
+</div>
 
 ## Vision
 
-reFactorX will run within IntelliJ, analyzing open files for code smells and suggesting refactorings. These suggestions will showcase the differences between the old and new code, with justifications based on complexity metrics, such as time and space efficiency, to help developers make informed decisions.
+Ever felt like your code could use a tune-up but aren’t sure where to start? **reFactorX** is here to lend a guiding hand, running right within IntelliJ to sniff out code smells and suggest smarter refactorings. No more endless guessing or trial and error—just clear, informed decisions that make your code better.
+
+**reFactorX** doesn’t just show you what could change; it walks you through the *why*. With every suggestion, you’ll see the impact on key metrics like time and space complexity, so you can know not just *how* the code improves, but also *why it matters*.
+
+### Our goals are clear and impactful:
+- **Elevate code quality** to meet today’s best practices and standards.
+- **Reduce the need for future refactoring** by getting it right the first time.
+
+It’s like having a refactoring mentor built right into your editor.
 
 ## Research
 
-LiveRef - use of metaheuristics to paint the code and suggest refactoring options - No preview or code metrics.
+### LiveRef (IntelliJ Plugin)
+- Uses metaheuristics to analyze code and highlight potential areas for refactoring.
+- Provides color-coded indicators within the code to mark areas needing improvement.
+- Offers refactoring suggestions but does not include previews or code complexity metrics.
 
+### Sourcery (IntelliJ & VS Code)
+- AI-powered tool that continuously reviews code and suggests refactorings in real-time.
+- Focuses on enhancing readability, reducing duplication, and simplifying complex logic.
+- Provides side-by-side previews and explanations for suggested changes, but emphasizes readability over performance metrics.
+
+### Refactor.io (IntelliJ Plugin)
+- Uses machine learning to identify refactoring opportunities based on patterns from popular repositories.
+- Specializes in structural improvements, such as method extraction and variable renaming, for cleaner, more maintainable code.
+- Offers a preview of refactored code, though complexity metrics and deeper performance insights are limited.
+
+### Code Inspector (IntelliJ & VS Code)
+- Analyzes code for maintainability and code smells using metaheuristic algorithms.
+- Highlights issues like duplication and cyclomatic complexity, offering improvement options to reduce code bloat.
+- Focused on maintainability, with limited preview capabilities but a strong emphasis on reducing complexity.
 
 ## Domain Analysis
 
