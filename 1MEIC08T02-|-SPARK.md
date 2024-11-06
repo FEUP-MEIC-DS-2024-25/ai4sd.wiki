@@ -48,11 +48,7 @@ This section provides a comprehensive guide to setting up, running, and working 
   ```bash
   python3 --version
   ```
-- **Pipenv** is used for dependency management. The old command to install it is:
-  ```bash
-  pip install pipenv
-  ```
-but now this works best:
+- **Pipenv** is used for dependency management. Install it with:
   ```bash
   sudo apt install pipenv
   ```
@@ -73,7 +69,7 @@ but now this works best:
   pipenv shell
   ```
 
-
+### Running the project
   ```bash
   python3 manage.py runserver
   ```
