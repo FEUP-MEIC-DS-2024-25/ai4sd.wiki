@@ -15,6 +15,8 @@ PatternPartner, although meant to be used mainly by developers, can also be used
 * Report Generator: Prepares analysis results in Markdown format (both for direct visualization and download to keep this information stored).
 
 # Architecture & Design
+![image](https://github.com/user-attachments/assets/af542873-6c13-4c58-b7b8-6617e88315fd)
+
 Our AI assistant is built based on a layered approach which divides the functionalities into 3 major fields:
 * Data Collection Layer: Accepts logs given by the users from multiple sources.
 * Analysis Layer: Powered by Google's Gemini LLM, this layer will be responsible for the detection of architectural patterns.
