@@ -53,7 +53,7 @@ This section provides a comprehensive guide to setting up, running, and working 
   pip install pipenv
   ```
 but now this works best:
-  ```bash
+  ``` bash
   sudo apt install pipenv
   ```
 
