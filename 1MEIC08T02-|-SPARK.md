@@ -46,7 +46,7 @@ This section provides a comprehensive guide to setting up, running, and working 
 
 - **Python**: Make sure you have Python3 installed. Check your version by running:
   ```bash
-  python --version
+  python3 --version
   ```
 - **Pipenv** is used for dependency management. The old command to install it is:
   ```bash
@@ -70,7 +70,7 @@ Then, you should be able to clone the project and get it up and running:
   ```bash
   pipenv shell
   ```
-  ```python
+  ``` python
   python3 manage.py runserver
   ```
 
