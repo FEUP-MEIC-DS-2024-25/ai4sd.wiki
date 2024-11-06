@@ -49,29 +49,31 @@ This section provides a comprehensive guide to setting up, running, and working 
   python3 --version
   ```
 - **Pipenv** is used for dependency management. The old command to install it is:
-  ```properties
+  ```bash
   pip install pipenv
   ```
 but now this works best:
-  ```shell
+  ```bash
   sudo apt install pipenv
   ```
 
 Then, you should be able to clone the project and get it up and running:
 
-  ~~~shell
+  ```bash
   git clone git@github.com:FEUP-MEIC-DS-2024-25/T08_G02.git
   cd spark
-  ~~~
+  ```
   ```bash
   pipenv install 
   ```
   ```bash
   pipenv shell
   ```
-  ```console
+  ```bash
   python3 manage.py runserver
   ```
+
+
 
 ## Security concerns
 XXXXXXXXX
