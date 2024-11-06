@@ -39,7 +39,15 @@ SPARK uses Gemini's JSON response to organize sprints automatically. When you cl
 Interactions with GitHub and Miro are authenticated by secure API tokens, preventing unauthorized access. The security of Django's HTTP routes and the use of best practices for storing credentials ensure that SPARK works securely.
 
 ## Development guide
-XXXXXXXX
+
+This section provides a comprehensive guide to setting up, running, and working on this Django project, ensuring that developers and testers have all the information needed to contribute effectively.
+
+### Prerequisites
+
+- **Python**: Ensure Python 3.x is installed. Check your Python version by running:
+  ```bash
+  python --version
+
 
 ## Security concerns
 XXXXXXXXX
