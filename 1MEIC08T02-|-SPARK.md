@@ -49,7 +49,7 @@ This section provides a comprehensive guide to setting up, running, and working 
   python3 --version
   ```
 - **Pipenv** is used for dependency management. The old command to install it is:
-  ```bash
+  ```properties
   pip install pipenv
   ```
 but now this works best:
