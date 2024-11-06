@@ -1,4 +1,4 @@
-# Welcome to the ai4sd wiki!
+# Welcome to the AI4SD wiki!
 
 ...
 
