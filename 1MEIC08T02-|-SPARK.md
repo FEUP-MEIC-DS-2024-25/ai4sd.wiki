@@ -52,7 +52,9 @@ This section provides a comprehensive guide to setting up, running, and working 
   ```bash
   pip install pipenv
   ```
-but now  ```bash sudo apt install pipenv ``` works best.
+but now  
+```bash sudo apt install pipenv ```
+works best.
 
 
 ## Security concerns
