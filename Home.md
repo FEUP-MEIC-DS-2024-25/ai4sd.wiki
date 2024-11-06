@@ -22,6 +22,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * [1MEIC04T02: ReqToStory](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T02:-ReqToStory)
   * [1MEIC04T04: OptiReQ](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T04:-OptiReQ)
   * [1MEIC04T03: Speech2Text](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T03:-Speech2Text)
+  * [1MEIC03T01: FeatureCraft](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC03T01:-FeatureCraft)
   * ...
 * AI for Architecture and Design. Supervised by Carlos Duarte. Classes 1MEIC02 and 1MEIC06.
   * [1MEIC02T1: Architectural Diagram Generator](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T1:-Architectural-Diagram-Generator)
