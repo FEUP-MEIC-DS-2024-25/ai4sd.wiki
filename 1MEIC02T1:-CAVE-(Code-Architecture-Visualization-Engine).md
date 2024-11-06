@@ -2,7 +2,7 @@ The goal of the product is to generate architectural diagrams from descriptions 
 
 ## Vision
 
-The product vision is to create a tool that empowers software development teams to automatically generate architectural diagrams from text descriptions of patterns found in software repositories. This tool will significantly streamline the process of understanding, designing, and maintaining complex software systems by reducing manual effort in creating and interpreting architectural diagrams.
+The product vision is to create a tool that empowers software development teams to automatically generate architectural diagrams from GitHub repositories. This tool will significantly streamline the process of understanding, designing, and maintaining complex software systems by reducing manual effort in creating and interpreting architectural diagrams.
 
 By offering easy-to-use, AI-powered functionality, the tool ensures that software teams can spend less time on repetitive tasks and more on decision-making, enhancing productivity and clarity. It aims to bridge the gap between architecture description and visualization, allowing teams to focus on refining their designs rather than documenting them. The tool will also promote consistency by adhering to best practices when generating diagrams, thus ensuring that every team member and stakeholder has a clear understanding of the software architecture at any point in the development process.
 
@@ -41,29 +41,45 @@ Compared to these projects, our product differentiates by focusing on converting
 
 The main downside compared to some existing tools is that it may take longer to gather data to refine the model in order to recognize a wide range of architectural patterns.
 
-## Domain Analysis
+## Domain Analysis - High-Level Overview of Architecture Diagram Generation from a GitHub Repository
 
-The domain model, involves two key calls to Google Gemini for pattern detection and diagram generation. In the **first call** to Gemini, the system receives a vector database containing embedded architectural patterns information along with data from the software repository. Gemini processes this data to detect architectural patterns and returns a detailed description of the identified patterns.
+1. **User Repository Selection:**
+- The user selects a GitHub repository for which they want to see an architectural diagram.
 
-Following this, a **second call** to Gemini occurs. Here, Gemini receives the detailed description from the first call along with a vector database containing architectural diagrams and their respective UML code. This step, allows Gemini to generate and return the corresponding UML diagrams based on the architectural patterns detected earlier. This dual interaction with Gemini, first for pattern recognition and then for diagram generation, is central to the system’s functionality as shown in the diagram (*Figure 1*).
+2. **First GenAI Processing:**
+- The first GenAI receives information about the selected GitHub repository, along with general documentation about architectural patterns.
+- It analyzes this input to understand the repository’s structure and relevant architectural concepts, generating a description of the most suitable architecture for the repository.
 
-## Architecture and design
+3. **Second GenAI Processing:**
+- The second GenAI receives the descriptive output from the first GenAI, as well as images of common architectural patterns with corresponding UML code for each pattern.
+- Using this information, it creates a customized architectural diagram that aligns with the structure and patterns relevant to the selected repository.
+
+4. **Final Output – Display of Architectural Diagram:**
+ - The final result is a generated architectural diagram specific to the selected GitHub repository, which is then displayed to the user. This diagram includes structural details and pattern-based insights, making the repository’s architecture easier to understand.
+
+This high-level overview highlights the two-step GenAI process, from initial repository analysis to the creation and display of a tailored architectural diagram.
+The overall workflow and interaction between components are illustrated in *Figure 1*.
 
 | *Figure 1: Domain Model* |
 | :----------:|
-| <img width="1425" alt="ds-diagram" src="https://github.com/user-attachments/assets/3bb323ef-0010-47f8-b495-fbb483491c7d"> |
+| ![image](https://github.com/user-attachments/assets/88625b52-947a-4973-ae86-679d83ac9ef9) |
+
+
+## Architecture and design
+
+Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.
+
+Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+
+## Technologies
+
+Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
 
 ### **Sprint 0 Prototype**
 
 During Sprint 0, we implemented a base prototype that demonstrated the feasibility of generate UML diagrams with the assistance of OpenAI GPT-4-Turbo. We also explored the use of a vectorial database stored in SQLite to give the LLM some content about architectural patterns (not implemented in the prototype).
 
 The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-2024-25/T02_G01/tree/Prototype%5D-Sprint_0)
-
-## Technologies
-
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
-
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
 
 ## Development guide
 
