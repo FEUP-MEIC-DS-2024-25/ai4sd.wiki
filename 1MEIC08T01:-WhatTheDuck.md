@@ -30,7 +30,7 @@ Therefore, we can conclude that none of these implements precisely the same aspe
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+![DS Architecutre-Page-2 drawio (2)](https://github.com/user-attachments/assets/f1b0fcb3-be2e-4328-87e4-770a0ebfc79d)
 
 ## Architecture and design
 
