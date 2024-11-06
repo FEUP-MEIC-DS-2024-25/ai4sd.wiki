@@ -67,9 +67,31 @@ The overall workflow and interaction between components are illustrated in *Figu
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.
+Our tool uses a modular architecture built upon the Django web framework, adhering to the Model-View-Controller (MVC) architectural pattern, specifically Django's Model-Template-View (MTV). This architecture ensures a clear separation of concerns, improving maintainability, scalability, and facilitating collaborative development.
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+The system is composed of three primary layers:
+
+- User Interface Layer - handles all interactions with the user through a web-based interface.
+
+- Application Logic Layer - serves as the core of the application, processing user requests and managing the workflow.
+
+- Data and AI Processing Layer - handles data storage, repository processing, and integration with AI services.
+
+| *Figure 2: Component Diagram
+* |
+| :----------:|
+|![component_diagram](https://github.com/user-attachments/assets/4695eacb-7325-4ffc-bca2-a2e3d52ef306)|
+
+In the future, it is antecipated that our tool will be be integrated as a microservice into a larger multi-tool application. To facilitate this integration, potential changes to our solution might include:
+
+- Separating the frontend from the backend logic to create a headless service, this way enabling integration with various clients.
+
+- Containerization of the application, aiming to assure consistency across different deployment environment.
+
+- Standardizing the data formats of our API calls.
+
+These future advancements might include new risks, like performance and scalability issues, as the tool might encounter performance bottlenecks from when interacting with other services, as well as possible data breaches when communicating with other tools.
+
 
 ## Technologies
 
