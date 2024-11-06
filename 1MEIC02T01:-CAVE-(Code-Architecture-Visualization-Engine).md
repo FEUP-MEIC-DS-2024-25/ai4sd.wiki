@@ -71,16 +71,15 @@ Our tool uses a modular architecture built upon the Django web framework, adheri
 
 The system is composed of three primary layers:
 
-- User Interface Layer - handles all interactions with the user through a web-based interface.
+- *User Interface Layer* - handles all interactions with the user through a web-based interface.
 
-- Application Logic Layer - serves as the core of the application, processing user requests and managing the workflow.
+- *Application Logic Layer* - serves as the core of the application, processing user requests and managing the workflow.
 
-- Data and AI Processing Layer - handles data storage, repository processing, and integration with AI services.
+- *Data and AI Processing Layer* - handles data storage, repository processing, and integration with AI services.
 
-| *Figure 2: Component Diagram
-* |
+| *Figure 2: Component Diagram* |
 | :----------:|
-|![component_diagram](https://github.com/user-attachments/assets/4695eacb-7325-4ffc-bca2-a2e3d52ef306)|
+| ![component_diagram](https://github.com/user-attachments/assets/4695eacb-7325-4ffc-bca2-a2e3d52ef306) |
 
 In the future, it is antecipated that our tool will be be integrated as a microservice into a larger multi-tool application. To facilitate this integration, potential changes to our solution might include:
 
