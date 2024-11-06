@@ -28,6 +28,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * [1MEIC02T2: SARA](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T02:-SARA)
   * [1MEIC02T4: Archy](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T04:-Archy)
   * [1MEIC06T2: Diagram Detective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T2:-Diagram-Detective)
+  * [1MEIC06T4: PatternPartner](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner)
 * AI for Coding and Refactoring, or something else related. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.  
   * [1MEIC05T1: WardenAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T1:-WardenAI)
   * [1MEIC05T2: GeraldAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T2:-GeraldAI)
