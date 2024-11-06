@@ -61,11 +61,8 @@ Then, you should be able to clone the project and get it up and running:
 
   ~~~shell
   git clone git@github.com:FEUP-MEIC-DS-2024-25/T08_G02.git
-  ~~~
-
-  ```bash
   cd spark
-  ```
+  ~~~
   ```bash
   pipenv install 
   ```
