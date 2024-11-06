@@ -30,6 +30,12 @@ Therefore, we can conclude that none of these implements precisely the same aspe
 
 ## Domain Analysis
 
+**High-level class diagram**
+
+![image](https://github.com/user-attachments/assets/295240cf-66e3-4108-ba8a-0a6a4996edec)
+
+**Activity diagram**
+
 ![DS Architecutre-Page-2 drawio (2)](https://github.com/user-attachments/assets/f1b0fcb3-be2e-4328-87e4-770a0ebfc79d)
 
 ## Architecture and design
