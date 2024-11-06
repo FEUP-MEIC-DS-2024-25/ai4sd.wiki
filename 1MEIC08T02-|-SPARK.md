@@ -57,18 +57,23 @@ but now this works best:
   sudo apt install pipenv
   ```
 
-Then, you should be able to clone the project and get it up and running:
+### Setting up the project
 
+- Clone the repository:
   ```bash
   git clone git@github.com:FEUP-MEIC-DS-2024-25/T08_G02.git
-  cd spark
+  cd T08_G02/spark
   ```
+
+- Install dependencies and activate the virtual environment:
   ```bash
   pipenv install 
   ```
   ```bash
   pipenv shell
   ```
+
+
   ```bash
   python3 manage.py runserver
   ```
