@@ -70,7 +70,7 @@ Then, you should be able to clone the project and get it up and running:
   ```bash
   pipenv shell
   ```
-  ``` python
+  ```console
   python3 manage.py runserver
   ```
 
