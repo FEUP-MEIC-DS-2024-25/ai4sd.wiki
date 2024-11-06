@@ -57,8 +57,14 @@ but now this works best:
   sudo apt install pipenv
   ```
 
-
-
+Then, you should be able to clone the project and get it up and running:
+  ```bash
+  git clone git@github.com:FEUP-MEIC-DS-2024-25/T08_G02.git
+  cd spark
+  pipenv install 
+  pipenv shell
+  python3 manage.py runserver
+  ```
 
 ## Security concerns
 XXXXXXXXX
