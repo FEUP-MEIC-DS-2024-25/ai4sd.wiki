@@ -22,7 +22,7 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 
-![Architecture and design](https://github.com/user-attachments/assets/e7a28a64-bb15-40a8-bbd1-d937fc9c5807)
+![Architecture and design](https://github.com/user-attachments/assets/2b876c02-cc51-4570-a972-c688d31e5094)
 
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
 
