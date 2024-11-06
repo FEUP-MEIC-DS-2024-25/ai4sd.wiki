@@ -44,9 +44,15 @@ This section provides a comprehensive guide to setting up, running, and working 
 
 ### Prerequisites
 
-- **Python**: Ensure Python 3.x is installed. Check your Python version by running:
+- **Python**: Make sure you have Python3 installed. Check your version by running:
   ```bash
   python --version
+  ```
+- **Pipenv** is used for dependency management. The old command to install it is:
+  ```bash
+  pip install pipenv
+  ```
+but now  ```bash sudo apt install pipenv ``` works best.
 
 
 ## Security concerns
