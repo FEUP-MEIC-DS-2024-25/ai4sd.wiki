@@ -32,7 +32,7 @@ Therefore, we can conclude that none of these implements precisely the same aspe
 
 **High-level class diagram**
 
-![image](https://github.com/user-attachments/assets/295240cf-66e3-4108-ba8a-0a6a4996edec)
+![image](https://github.com/user-attachments/assets/02bcdd67-9873-4a0b-b2d3-13a270325c24)
 
 **Activity diagram**
 
