@@ -36,7 +36,7 @@ Identify main risks and justify the most important choices to show the soundness
 
 - [Gemini Developer API](https://ai.google.dev) was our elected chatbot, due to the client's requirement of a free-to-use AI assistant.
 
-- [VSCode Plugin](https://code.visualstudio.com/api/get-started/your-first-extension)
+- [VSCode Extension](https://code.visualstudio.com/api/get-started/your-first-extension)
 
 - [Docker](https://docs.docker.com) to help with scalability, portability and consistency.
 
