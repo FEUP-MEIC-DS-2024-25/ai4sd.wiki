@@ -18,13 +18,10 @@ PatternPartner, although meant to be used mainly by developers, can also be used
 ![image](https://github.com/user-attachments/assets/af542873-6c13-4c58-b7b8-6617e88315fd)
 
 Our AI assistant is built based on a layered approach, where we have:
-* User: interacts with the assistant
-
-
-Our AI assistant is built based on a layered approach which divides the functionalities into 3 major fields:
-* Data Collection Layer: Accepts logs given by the users from multiple sources.
-* Analysis Layer: Powered by Google's Gemini LLM, this layer will be responsible for the detection of architectural patterns.
-* Output Layer: Formats the result into a Markdown file and presents them to the user.
+* User (actor): interacts with the assistant by providing logs, requesting analysis and viewing results.
+* Interaction Layer (frontend component): allows the user to upload their logs and communicates with the analysis layer, showing the results as a Markdown output on screen and allowing the user to store it locally.
+* Analysis Layer (backend component): powered by Google's Gemini LLM, this layer is responsible for the detection of architectural patterns.
+* Data Storage Layer (backend component): allows the user to get his previous record of Markdown outputs.
 
 # Technologies
 PatternPartner uses Node.js for the backend and React for the frontend, making it easier to integrate the LLM with a web application interface, enabling users to interact with the system through a modern, responsive UI. The main technology stack includes:
