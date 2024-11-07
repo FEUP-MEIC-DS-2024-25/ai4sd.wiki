@@ -88,13 +88,41 @@ These future advancements might include new risks, like performance and scalabil
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+The development of this tool involved several key technologies, with some general restrictions given by the client and others selected by our team to best meet project goals. The client’s main restrictions included that the tool should be a web application or a VS Code extension. After evaluating the options, we chose to build a web app, prioritizing accessibility and ease of use. We justified this choice by considering that a web app allows broader platform compatibility, easier deployment, and straightforward maintenance compared to a more integrated VS Code extension, which could limit usability outside of the VS Code environment. Additionally, as a team, we felt more comfortable working within the web application domain compared to developing a VS Code extension, which aligned better with our skills and experience.
 
-### **Sprint 0 Prototype**
+### Key Technologies, Languages, and Frameworks
 
-During Sprint 0, we implemented a base prototype that demonstrated the feasibility of generate UML diagrams with the assistance of OpenAI GPT-4-Turbo. We also explored the use of a vectorial database stored in SQLite to give the LLM some content about architectural patterns (not implemented in the prototype).
+1. **Django Framework (Python)**:
+   - **Choice**: Django was selected as the primary framework for the application’s backend. Django’s Model-Template-View (MTV) architecture closely aligns with the Model-View-Controller (MVC) pattern, ensuring separation of concerns and making the application more scalable and maintainable.
+   - **Justification**: Django’s strong built-in support for database management, user authentication, and routing simplifies development, especially for a data-driven application that processes and visualizes architectural information.
+
+2. **GenAI (GPT-4-Turbo)**:
+   - **Choice**: For now, we are using GPT-4-Turbo to analyze repository structure and generate UML code, but we are still evaluating other options to determine the best model for our needs.
+   - **Justification**: Using a large language model like GPT-4-Turbo enables the tool to transform unstructured architectural descriptions into structured UML diagrams, automating a typically manual process. The integration of AI allows us to create accurate diagrams faster and with minimal human input, distinguishing our product from traditional diagram tools. The flexibility of GenAI also means we can refine and adapt the AI component over time to improve performance and accuracy.
+
+3. **PlantUML**:
+   - **Choice**: PlantUML was selected for rendering UML diagrams from generated UML code.
+   - **Justification**: As an open-source and widely used tool, PlantUML provides straightforward text-based diagram creation that integrates seamlessly into our workflow, enabling fast and dynamic diagram generation.
+
+4. **Frontend Technologies**:
+   - **Choice**: The frontend technology is currently undefined, as we plan to coordinate with other project groups using the web app to agree on a unified frontend technology. This collaboration will ensure consistency and facilitate easier integration across projects.
+   - **Justification**: Selecting a shared frontend framework across teams will improve compatibility and collaboration, making the overall development process smoother as we integrate different parts of the application.
+
+5. **Database (SQLite)**:
+   - **Choice**: For now, SQLite is used as the database to store user data, project information, and generated UML code.
+   - **Justification**: SQLite’s lightweight and file-based structure makes it ideal for quick prototyping and development. It allows us to manage data efficiently during early stages, while keeping the option open to transition to a more scalable database like PostgreSQL if needed for production.
+
+6. **GitHub API**:
+   - **Choice**: The GitHub API is used to retrieve repository information selected by the user.
+   - **Justification**: Direct access to GitHub repositories allows the application to dynamically gather architectural data without manual input. This integration improves the user experience by streamlining repository selection and data acquisition.
+
+### Prototype and Sprint 0 Implementation
+
+In Sprint 0, our team created a prototype to validate the feasibility of automatically generating architectural diagrams from GitHub repositories. This prototype demonstrated the integration between the GenAI model (GPT-4-Turbo), PlantUML, and the Django framework, laying the groundwork for the full application. The prototype confirmed that our chosen architecture and technology stack could meet the project’s requirements, providing a base for expanding the functionality in subsequent sprints.
 
 The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-2024-25/T02_G01/tree/Prototype%5D-Sprint_0)
+
+We also explored the use of a vectorial database stored in SQLite to give the LLM some content about architectural patterns (not implemented in the prototype).
 
 ## Development guide
 
