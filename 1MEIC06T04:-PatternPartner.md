@@ -11,11 +11,15 @@ PatternPartner, although meant to be used mainly by developers, can also be used
 # Domain Analysis
 * Log Collector: Handles various log types (Network Packages, Docker Outputs, System Calls).
 * Pattern Detector: Runs the AI model for pattern detection based on input logs.
-* Pattern Catalog: Subdivision of the results according to categories established in literature (such as POSA4).
+* Pattern Catalog: Subdivision of the results according to categories established in literature (such as [POSA4](https://en.wikipedia.org/wiki/Pattern-Oriented_Software_Architecture)).
 * Report Generator: Prepares analysis results in Markdown format (both for direct visualization and download to keep this information stored).
 
 # Architecture & Design
 ![image](https://github.com/user-attachments/assets/af542873-6c13-4c58-b7b8-6617e88315fd)
+
+Our AI assistant is built based on a layered approach, where we have:
+* User: interacts with the assistant
+
 
 Our AI assistant is built based on a layered approach which divides the functionalities into 3 major fields:
 * Data Collection Layer: Accepts logs given by the users from multiple sources.
