@@ -20,7 +20,7 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 - **Code Translation**: The backend sends a request to the Gemini LLM so that it translates the code into PlantUML language.
 - **Diagram Generation**: The backend generates the diagram and makes it appear on the frontend.
 
-![high level class diagram](https://cdn.discordapp.com/attachments/1291081430008463493/1304138676078514247/image.png?ex=672e4d4a&is=672cfbca&hm=0ea0cda2d7c551c4448687230a7413da761c46a3d4b1dc4d881db8109f2c4e93&)
+![high level class diagram](https://imgur.com/HjGBDix)
  
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
