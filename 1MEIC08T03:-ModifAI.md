@@ -26,11 +26,19 @@ Cons:
 
 ## Domain Analysis
 
+### High-level Class Diagram
+
 ![UMLDiagram](https://github.com/user-attachments/assets/3b765a40-16c4-44fc-8c8f-2bbc45ba82c6)
+
+### Sequence Diagram
+
+![Sequence Diagram drawio](https://github.com/user-attachments/assets/ec303348-ca37-41ed-af22-2a87a0d1823c)
 
 ## Architecture and design
 
 The user, having VSCode and a code file opened and the ModifAI extension installed, will call the extension by clicking the badge available in the user interface's sidebar. After selecting (or not) the code the user wants to be refactored, and inputting a prompt, the extension will call Rest API to deliver that prompt to Gemini's API through the network, which in turn will return the answer to the prompt with the code and explanation, sending it back to the extension and will display it to the user.
+
+### Component Diagram
 
 ![ComponentDiagram](https://github.com/user-attachments/assets/b9d3dc73-5ee1-45cb-adce-9e405370c8dc)
 
