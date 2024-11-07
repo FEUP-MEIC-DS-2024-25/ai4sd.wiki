@@ -23,10 +23,8 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+![diagram-architecture-design](https://github.com/user-attachments/assets/c77c895e-541a-4d2a-8356-41238b1a17d0)
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
 ## Technologies
 
