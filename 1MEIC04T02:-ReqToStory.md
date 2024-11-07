@@ -26,6 +26,7 @@ Cons: It is not appropriate for use by individuals or small teams because it is 
 
 ### Aqua AI
 Pros: ​​By using artificial intelligence to analyse requirements and generate user stories and test cases automatically, Aqua AI speeds up and improves efficiency of the process. Additionally, it provides integration with other platforms and technologies, increasing its adaptability in diverse settings.
+
 Cons: Compared to ReqToStory, which is intended to be more user-friendly, Aqua AI might have a steeper learning curve for consumers due to its complexity. Furthermore, compared to ReqToStory's free option, Aqua AI's price strategy might not be as feasible for smaller teams or individual users.
 
 ReqToStory is distinct from the other projects because it is optimised for the particular task of converting requirements into user stories, which makes it both effective and user-friendly. In contrast to the other tools, which are expensive, technical, or require a lot of setting, ReqToStory provides a free, user-friendly solution that works for both individual and business users. This eliminates the need for complicated setup or extra plugins and makes it suitable for a variety of use scenarios.
