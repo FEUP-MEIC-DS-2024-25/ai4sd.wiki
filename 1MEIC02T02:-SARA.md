@@ -88,7 +88,7 @@ Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
 
-Sara is incorporated on GitHub Apps, as the user has to accept
+Sara is incorporated on GitHub Apps, as the user has to accept it on its GitHub account. With that in mind, it is notable to know that SARA will perform some actions on user's repository, although, that is configured to perform those actions under SARA's name. To note that it was important to grant SARA only the needed information for this project. We followed the principle of least privilege. 
 
 ## Quality assurance
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
