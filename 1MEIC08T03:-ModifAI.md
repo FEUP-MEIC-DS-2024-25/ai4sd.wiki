@@ -87,9 +87,11 @@ To assure the quality of this project, the group is thinking about using these t
 
 [//]: # (Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details, please add them to this wiki)
 
-**gifs and mockups**
+Head to the Extensions section in Virtual Studio Code. Search for `ModifAI` and click `Install`. The ModifAI badge should show on your environment's sidebar. Whilst having a code file opened, click it, write a prompt and wait for a response.
 
-Head to the Extensions section in Virtual Studio Code. Search for ModifAI and click Install. The ModifAI symbol should show on your environment's sidebar. Whilst having a code file opened, click it, write a prompt and wait for a response!
+### Mockup
+
+![ModifAI Mockup](https://github.com/FEUP-MEIC-DS-2024-25/T08_G03/blob/main/images/ModifAI_Mockup.gif)
 
 ## How to contribute
 
