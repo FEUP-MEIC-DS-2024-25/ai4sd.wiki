@@ -26,7 +26,7 @@ To refine SAM’s approach, we examined two well-established tools: **GitHub Cop
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
-![Sequence Diagram](https://github.com/user-attachments/assets/a7e31a3f-92b2-4904-be7e-23cf3fdb9ad8)
+![Sequence Diagram](https://github.com/user-attachments/assets/2c0fdc33-b5e7-453f-a663-070090a5be8a)
 
 ## Architecture and design
 
