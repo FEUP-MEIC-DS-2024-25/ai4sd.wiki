@@ -4,7 +4,13 @@ More details about the product should be found here below, including the product
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+The ADR Generator extension for Visual Studio Code transforms how teams approach architectural documentation. Leveraging a Large Language Model (LLM), it streamlines the process of creating Architectural Decision Records (ADRs) for repositories with pre-recognized architectural patterns. This eliminates much of the manual effort traditionally required and ensures accurate, consistent documentation directly within the developer's workflow.
+
+Our goal is to help software teams effortlessly document architectural decisions with accuracy and relevance. The ADR Generator automatically produces ADRs that reflect the context and reasoning behind design choices, promoting greater clarity, collaboration, and traceability across intricate projects. With context-aware insights from the LLM, architectural decisions are captured in a manner that highlights project-specific nuances, producing detailed, impactful records.
+
+This extension is crafted to integrate seamlessly with the VSCode interface, providing teams with tools to review, adjust, and personalize ADRs through flexible templates and contextual suggestions. As projects grow and adapt, the ADR Generator ensures that crucial architectural knowledge stays relevant, actionable, and in sync with project objectives, supporting informed decision-making and preserving architectural coherence.
+
+By incorporating LLM-driven functionality into the development environment, the ADR Generator strengthens software resilience, fosters shared architectural understanding, and drives innovation with efficient, intelligent documentation processes.
 
 ## Research
 
