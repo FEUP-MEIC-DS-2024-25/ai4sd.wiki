@@ -34,7 +34,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * [1MEIC05T1: WardenAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T1:-WardenAI)
   * [1MEIC05T2: GeraldAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T2:-GeraldAI)
   * [1MEIC05T3: LavraAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T3:-LavraAI)
-  * [1MEIC05T4: SAM](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T4-%E2%80%90-SAM)
+  * [1MEIC05T4: SAM](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC05T4:-SAM)
   * [1MEIC08T1: WhatTheDuck](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T01:-WhatTheDuck)
   * [1MEIC08T2: SPARK](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T02-%7C-SPARK)
   * [1MEIC08T3: ModifAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T03:-ModifAI)
