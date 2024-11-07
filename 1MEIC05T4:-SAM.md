@@ -53,7 +53,8 @@ Document any APIs, formats and protocols needed for development (but don't forge
 Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+
+At this stage, we have not identified any security vulnerabilities, as the project is still in its early development phase. Nevertheless, we remain vigilant and will document any such issues here should they come up in the future.
 
 ## Quality assurance
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
@@ -64,9 +65,7 @@ Explain how to use your tool from an user standpoint. This can include short vid
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+We’re grateful for your interest in joining the development of SAM! This page has already provided you with an overview of the main aspects of our project. To get started, please connect with our Scrum Master, who will guide you through the process and help identify the areas where your skills can make the most impact, as there are several ways you can contribute. These may include designing new refactoring processes, enhancing existing options, and expanding our capabilities to support additional programming languages.
 
 ## Contributions
 
