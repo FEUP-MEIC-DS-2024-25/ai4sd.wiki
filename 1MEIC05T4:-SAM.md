@@ -52,22 +52,82 @@ For the **back-end**, we selected **Go** due to its simplicity, high performance
 In **Sprint 0**, we implemented a prototype that focused on setting up both a simple front-end to test that we can actually create interactive interfaces in VSCode and a simple Go back-end to test that we can in fact fetch the issue list from a GitHub repository and provide it to the Gemini agent, together with the code for context, and verify that it solves the problem in natural language. In the future we need to integrate all the services together and solve the problems that may arise from that.
 
 ##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+To contribute to SAM, you’ll need to set up both the front-end (VSCode extension) and back-end (Go server) locally. You can follow these steps to get everything running in a development environment.
 
-Describe coding conventions and other guidelines adopted by the team(s).
+#### Prerequisites
+
+1. **Install Node.js and npm** - Required to build and run the front-end.
+2. **Install Go** - Required to build and run the back-end.
+3. **Docker** - To containerize and test the back-end, if desired.
+
+#### Front-end (VSCode Extension)
+
+```bash
+cd frontend
+npm install
+```
+
+After this you need to open the entire project folder in **VSCode**. Inside VSCode, press **F5** (or go to **Run and Debug > Start Debugging**) to start the front-end as an extension in a new VSCode window. This will open a separate instance of VSCode where SAM’s extension will be active, allowing you to interact with it as a user would.
+
+#### Back-end (Go Server)
+```bash
+cd backend
+go mod tidy
+go run cmd/server/main.go
+```
+
+#### Dockerizing the Back-end
+
+In the `backend` directory, use Docker to build the back-end service:
+```bash
+docker build -t sam-backend .
+```
+
+To start the back-end server in a Docker container:
+```bash
+docker run -p 8080:8080 sam-backend
+```
+
+The API documentation for the back-end, coding conventions and general guidelines will be added soon.
 
 ## Security concerns
 
 At this stage, we have not identified any security vulnerabilities, as the project is still in its early development phase. Nevertheless, we remain vigilant and will document any such issues here should they come up in the future.
 
 ## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+
+In this prototyping phase we still do not have meaningful tests nor test metrics to show, but these will be added soon.
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+So what is SAM and how to use this AI companion? SAM is designed to provide AI-assisted guidance directly within VSCode, helping you with issue tracking and development tasks in your GitHub projects.
+
+#### Getting Started
+
+1. **Install the Extension**:
+   - First, ensure you have SAM installed in your VSCode. You can find the extension in the VSCode Marketplace by searching for "SAM" and clicking **Install**.
+
+2. **Sign In with GitHub**:
+   - After installing, sign in with your GitHub account. SAM requires access to your repositories to fetch and display issues.
+   - Once you are signed in, SAM will automatically connect to your GitHub account and retrieve information from your open folder’s GitHub repository.
+
+3. **Open a Git Repository**:
+   - Make sure the project folder you have open in VSCode is a Git repository with a linked GitHub remote. This lets SAM access the issues associated with your project.
+
+#### Using SAM
+
+1. **Fetching Issues**:
+   - SAM will connect to your GitHub remote and automatically fetch the list of issues associated with your repository.
+   - The issues will appear in a sidebar in VSCode, allowing you to browse through them quickly.
+
+2. **Selecting and Requesting Help on an Issue**:
+   - Click on any issue in the sidebar to open it. You’ll see details of the issue and an option to **Ask for Help**.
+   - When you request help, SAM will generate a guided response with suggested steps to tackle the issue.
+
+3. **Interactive Chat for Additional Questions**:
+   - If you need further clarification or have additional questions, a chat interface will open within VSCode.
+   - SAM is designed to answer follow-up questions, provide more details, and help you understand the issue in depth while avoiding giving you the solution immediately, encouraging you to learn and implement solutions yourself.
 
 ## How to contribute
 
