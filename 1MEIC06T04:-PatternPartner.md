@@ -55,7 +55,7 @@ Identify potential security vulnerabilities classes and explain what the team ha
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
 
 # How to use
-PatternPartner is an app designed with simplicity and usability in mind, making it accessible for developers, students, and tech enthusiasts to understand the architectural patterns within a software system. We’ve prepared a few steps for the user to follow:
+PatternPartner is an assistant designed with simplicity and usability in mind, making it accessible for developers, students, and tech enthusiasts to understand the architectural patterns within a software system. We’ve prepared a few steps for the user to follow:
 
 Step 1: Access PatternPartner
 1.	Open PatternPartner in Visual Studio Code as an Extension.
