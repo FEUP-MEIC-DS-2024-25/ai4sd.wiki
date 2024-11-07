@@ -142,4 +142,4 @@ Link to the factsheets of each team and of each team-member. For example:
    * [Miguel Garrido](https://github.com/sirkotal)
    * [João Coutinho](https://github.com/joaoprcoutinho)
    * [Duarte Gonçalves](https://github.com/duartegonc) (SM)
-   * [Inês Almeida](https://github.com/duartegonc)
+   * [Inês Almeida](https://github.com/inesalm)
