@@ -20,7 +20,7 @@ With SPARK we aim to bring together the best of both worlds, AI and sprint plann
 
 
 ## Domain Analysis
-![image](https://github.com/user-attachments/assets/ce95ccc7-6d72-4754-bb69-c8eec83cb76a)
+![image](https://github.com/user-attachments/assets/31407e86-d9a1-4cc2-b757-a205182f5ec4)
 
 ## Architecture and Design
 ![image](https://github.com/user-attachments/assets/07067c8a-5147-44fd-abff-70ec58050b63)
