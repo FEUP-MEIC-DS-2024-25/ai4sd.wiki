@@ -25,6 +25,10 @@ Cons:
 
 ![UMLDiagram](https://github.com/user-attachments/assets/3b765a40-16c4-44fc-8c8f-2bbc45ba82c6)
 
+**Sequence Diagram**
+
+![Sequence Diagram drawio](https://github.com/user-attachments/assets/ec303348-ca37-41ed-af22-2a87a0d1823c)
+
 ## Architecture and design
 
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
