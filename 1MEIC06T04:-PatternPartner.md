@@ -52,6 +52,21 @@ Explain what a new developer to the project should know in order to develop the 
 Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 Describe coding conventions and other guidelines adopted by the team(s).
 
+### Tools:
+Node.js and React are the foundation of this project. 
+
+* Node.js is a well-stablished open-source software that is recognized for its asynchronous architecture and for being event driven. By being single-thread, Node.js only uses one thread that is responsible for executing the JavaScript code. Everything related to the backend will be developed using Node.js
+
+* The frontend will be supported by React, a free and open-source JavaScript library for building user interfaces.
+
+### API:
+We will be using Google's Gemini API since it's free and capable of processing large chuncks of data (logs) at once.
+
+* Gemini is a family of multimodal large language models developed by Google DeepMind.
+
+### Formats:
+Our app will receive log files as inputs and after processing all data and acknowledging patterns it will generate an output text on all the patterns recognized during the analysis as well as a description about all of them. The User can also download a Markdown file that contains the output report.
+
 # Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
