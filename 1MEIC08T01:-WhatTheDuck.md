@@ -9,7 +9,7 @@
 
 Have you ever felt the urge to get an answer back from your Rubber Duck after you shower him with all your questions and thoughts? Well, now, thanks to **WhatTheDuck**, you can!
 
-It will lend you the friendly wing you need when your code is in desperate need of refactoring. By preserving functionality and adhering to coding conventions, **WhatTheDuck** promises a revolutionary way of refactoring with AI integration.
+It will lend you the friendly wing you need when your Java code is in desperate need of refactoring. By preserving functionality and adhering to coding conventions, **WhatTheDuck** promises a revolutionary way of refactoring with AI integration.
 
 Our main goals can be summarized in three simple statements:
  - Improve the overall readibility of the code
@@ -39,6 +39,14 @@ Therefore, we can conclude that none of these implements precisely the same aspe
 ![DS Architecutre-Page-2 drawio (2)](https://github.com/user-attachments/assets/f1b0fcb3-be2e-4328-87e4-770a0ebfc79d)
 
 ## Architecture and design
+
+Below, we present the architecture and design of our system, with the corresponding module explanations:
+
+- Gemini AI (Software System): This module represents the AI platform, utilising the Gemini API from Google AI Studio.
+
+- REST API (Container: ExpressJS with TypeScript): Serves as the intermediary service that facilitates interaction between external components and the AI system.
+
+- VSCode Extension (Container: JavaScript): This module enables user interaction with the AI model directly within the Visual Studio Code environment.
 
 ![DS Architecutre drawio](https://github.com/user-attachments/assets/11e5d034-2869-485a-bc12-5e189aedfbad)
 
