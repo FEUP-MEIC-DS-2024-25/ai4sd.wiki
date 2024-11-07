@@ -103,11 +103,16 @@ The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-20
 **Usage**
 
 > Install the requirements:
-> ```pip install -r requirements.txt```
+
+> ```
+> pip install -r requirements.txt
+> ```
 
 > If you have the database already, just run for testing a prompt using retrieval-augmented generation (RAG) to give contextually rich and accurate responses based on the data stored in your Chroma database.
 
-> ```` python prompt.py ```
+> ```
+> python prompt.py
+> ```
 
 > You can change the prompt if you want, the default is *"How can development teams exploit the capabilities provided by containers?"* that is related to *Container Build Pipeline*.
 
@@ -115,15 +120,17 @@ The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-20
 
 > To run the interface you need to have django installed and java on your machine to run `plantuml.jar` compiler, run this command to start the server:
 
-> ```python manage.py runserver```
+> ```
+> python manage.py runserver
+> ```
 
 > and it will be available on `http://127.0.0.1:8000/`. You can try the following paths:
 
 > ```
->     'create/' - create a diagram
->     '/<int:project_id>/' - view a project
->     '<int:project_id>/edit/' - edit a diagram (it is not working for now).
->     '/admin'
+> 'create/' - create a diagram
+> '<int:project_id>/' - view a project
+> '<int:project_id>/edit/' - edit a diagram (it is not working for now).
+> 'admin'
 > ```
 
 > Since the database is a *sqlite* file for now, I push it that to the repository, so if you want to see a entry for a project (model created to store the diagrams), you can put this id `12` in the url. If you create diagrams, dont push the static folder to the github, becuase it contains the project code associated with each entry.
@@ -133,7 +140,6 @@ The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-20
 **Tests**
 
 > You have some tests in the tests folder. The `testdb.py` check if you are getting a result from the database related to *CQRS*.
-
 
 **Info about the scripts**
 
