@@ -41,9 +41,15 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+**Technologies**
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+SAM uses several key technologies, with a mix of client-imposed and team-driven choices. The **client-restricted technology** is **Docker**, as the back-end service must be portable and easily integrable with other services via REST APIs. This ensures that SAM’s back-end can be reliably deployed and scaled across different environments. 
+
+For the **front-end**, we chose **React with TypeScript** for its excellent developer experience and flexibility in creating a responsive, maintainable UI within VSCode. This combination allows for fast development and easy integration with VSCode's extension architecture. 
+
+For the **back-end**, we selected **Go** due to its simplicity, high performance, and strong support for concurrency, making it an ideal choice for handling API requests. Additionally, **Go** integrates well with the **Gemini API** through the **`github.com/google/generative-ai-go/genai`** package, allowing us to seamlessly provide AI-generated guidance.
+
+In **Sprint 0**, we implemented a prototype that focused on setting up both a simple front-end to test that we can actually create interactive interfaces in VSCode and a simple Go back-end to test that we can in fact fetch the issue list from a GitHub repository and provide it to the Gemini agent, together with the code for context, and verify that it solves the problem in natural language. In the future we need to integrate all the services together and solve the problems that may arise from that.
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
