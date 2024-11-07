@@ -39,6 +39,7 @@ One possible disadvantage is that ReqToStory lacks the broader project managemen
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
 ## Architecture and design
+![Architecture](https://github.com/user-attachments/assets/3b8e58c3-66e8-440f-bf1f-40b5c287c5a8)
 
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
 
