@@ -74,8 +74,6 @@ This section provides a comprehensive guide to setting up, running, and working 
   python3 manage.py runserver
   ```
 
-
-
 ## Security concerns
 XXXXXXXXX
 
