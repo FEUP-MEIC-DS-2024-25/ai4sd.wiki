@@ -90,6 +90,8 @@ These future advancements might include new risks, like performance and scalabil
 
 The development of this tool involved several key technologies, with some general restrictions given by the client and others selected by our team to best meet project goals. The client’s main restrictions included that the tool should be a web application or a VS Code extension. After evaluating the options, we chose to build a web app, prioritizing accessibility and ease of use. We justified this choice by considering that a web app allows broader platform compatibility, easier deployment, and straightforward maintenance compared to a more integrated VS Code extension, which could limit usability outside of the VS Code environment. Additionally, as a team, we felt more comfortable working within the web application domain compared to developing a VS Code extension, which aligned better with our skills and experience.
 
+From the user's perspective, a web app provides several advantages: it can be accessed from any device with an internet connection, regardless of operating system, and does not require installing or configuring additional tools like a VS Code extension. The web app also facilitates easier updates, ensuring that users always have access to the latest features and improvements without needing to manually update or configure anything.
+
 ### Key Technologies, Languages, and Frameworks
 
 1. **Django Framework (Python)**:
@@ -98,7 +100,7 @@ The development of this tool involved several key technologies, with some genera
 
 2. **GenAI (GPT-4-Turbo)**:
    - **Choice**: For now, we are using GPT-4-Turbo to analyze repository structure and generate UML code, but we are still evaluating other options to determine the best model for our needs.
-   - **Justification**: Using a large language model like GPT-4-Turbo enables the tool to transform unstructured architectural descriptions into structured UML diagrams, automating a typically manual process. The integration of AI allows us to create accurate diagrams faster and with minimal human input, distinguishing our product from traditional diagram tools. The flexibility of GenAI also means we can refine and adapt the AI component over time to improve performance and accuracy.
+   - **Justification**: When comparing Gemini with GPT-4-Turbo, we observed a significant difference in results, with GPT-4 being clearly superior. GPT-4-Turbo is more capable of generate structured UML diagrams for a specific GitHub repository with greater accuracy, outperforming Gemini in this regard. Using a large language model like GPT-4-Turbo allows us to automate a typically manual process, generating accurate diagrams faster and with minimal human input. Additionally, the flexibility of GenAI enables us to continually refine and adapt the AI component to improve performance and accuracy.
 
 3. **PlantUML**:
    - **Choice**: PlantUML was selected for rendering UML diagrams from generated UML code.
@@ -112,7 +114,11 @@ The development of this tool involved several key technologies, with some genera
    - **Choice**: For now, SQLite is used as the database to store user data, project information, and generated UML code.
    - **Justification**: SQLite’s lightweight and file-based structure makes it ideal for quick prototyping and development. It allows us to manage data efficiently during early stages, while keeping the option open to transition to a more scalable database like PostgreSQL if needed for production.
 
-6. **GitHub API**:
+6. **ChromaDB**:
+   - **Choice**: ChromaDB was selected as the database solution for storing and retrieving vector embeddings related to repository and UML data.
+   - **Justification**: We decided to use ChromaDB to avoid using credits on VertexAI and to have greater control over our data management. ChromaDB is optimized for handling vector search and similarity queries, which is essential for our AI-driven processes. By using ChromaDB, we can efficiently manage large amounts of high-dimensional data while maintaining full control over storage and retrieval. This choice also enables us to fine-tune the system for better performance, speed, and scalability, without depending on external cloud services.
+
+7. **GitHub API**:
    - **Choice**: The GitHub API is used to retrieve repository information selected by the user.
    - **Justification**: Direct access to GitHub repositories allows the application to dynamically gather architectural data without manual input. This integration improves the user experience by streamlining repository selection and data acquisition.
 
