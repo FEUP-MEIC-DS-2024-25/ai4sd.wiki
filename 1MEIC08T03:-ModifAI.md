@@ -10,11 +10,14 @@ ModifAI is more than just a tool — it's a collaborative assistant that acts as
 
 ## Research
 
-This project is based on [LiveRef](https://github.com/saracouto1318/LiveRef).
+This project's idea originated from [LiveRef](https://github.com/saracouto1318/LiveRef). LiveRef is a live code refactoring extension for IntelliJ IDEA that analyzes refactoring options in real-time utilizing heuristics.
+
+[Refact](https://github.com/smallcloudai/refact) is an open-source extension for multiple IDEs that is very similar to our project vision but requires users to type certain commands to instruct the AI assistant on how to proceed. 
 
 Pros:
 
 - As our project is a VSCode plugin, it will be available to use for all languages, while IntelliJ is primarily focused on Java.
+- Our project will allow users to have a more intuitive interaction with the AI by typing custom prompts without needing to memorize the extension's commands.
 
 Cons:
 
