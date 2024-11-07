@@ -16,6 +16,12 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 ## Domain Analysis
 
+- Code Selection: The user selects a block of code via the frontend and chooses the type of diagram he wishes to view.
+- Code Translation: The backend sends a request to the Gemini LLM so that it translates the code into PlantUML language.
+- Diagram Generation: The backend generates the diagram and makes it appear on the frontend.
+
+ 
+
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
 ## Architecture and design
