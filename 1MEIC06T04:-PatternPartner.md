@@ -64,9 +64,9 @@ Step 1: Access PatternPartner
 Step 2: Input Logs
 1.	Find the Uploaded Files section.
 2.	Choose the log files you wish to analyze. PatternPartner supports various types, including:
-> Network Packages (e.g., traffic logs)
-> Docker Outputs (e.g., container logs)
-> System Calls (e.g., process execution logs)
+* Network Packages (e.g., traffic logs)
+* Docker Outputs (e.g., container logs)
+* System Calls (e.g., process execution logs)
 3.	Upload your logs by selecting a file from your system via the Add button.
 4.	Once uploaded, confirm the log details and ensure they’re ready for analysis.
 
