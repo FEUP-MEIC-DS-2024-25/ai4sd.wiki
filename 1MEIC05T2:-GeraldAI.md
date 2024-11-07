@@ -47,4 +47,36 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+
+### Installation 
+
+#### Prerequisites
+
+- [`Docker`](https://www.docker.com)
+- [`Docker Compose`](https://www.docker.com)
+
+#### Installing Docker
+
+The best approach to install `docker` is to follow the offical guide [here](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-repository). 
+
+Please follow the steps in `Install using the repository` section.
+
+Next, follow [these](https://docs.docker.com/install/linux/linux-postinstall/) steps to configure docker access with non sudo permissions in the `Manage Docker as a non-root user` section.
+
+#### Installing Docker Compose
+
+The best approach to install `docker-compose` is to follow the offical guide [here](https://docs.docker.com/compose/install/#install-compose). 
+
+### Usage
+
+#### Development
+
+Firstly you must build a dev server. 
+
+```bash
+docker compose build
+```
+If you have already built the images/containers before you can simply run:
+```bash
+docker compose up
+```
