@@ -80,10 +80,10 @@ Defer technical details to the technical documentation below, which should inclu
 
 ## Contributions
 
- * [Team 1](factsheets/team1.md)
-   * [Diogo Viana](factsheets/diogo_viana.md) (PO)
-   * [Gonçalo Martins](factsheets/goncalo_martins.md)
-   * [Sofia Minnemann](factsheets/sofia_minnemann.md) (SM)
-   * [João Silva](factsheets/joao_silva.md)
-   * [Bernardo Pinto](factsheets/bernardo_pinto.md)
-   * [Bruno Machado](factsheets/bruno_machado.md)
+ * [Team 3](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic08t3)
+   * [Diogo Silveira Viana](https://github.com/DSV8) (PO)
+   * [Gonçalo Martins](https://github.com/gcsam11)
+   * [Sofia Minnemann](https://github.com/Lauranea) (SM)
+   * [João Silva](https://github.com/jpvds1)
+   * [Bernardo Pinto](https://github.com/bernardoup31)
+   * [Bruno Machado](https://github.com/brunomac3)
