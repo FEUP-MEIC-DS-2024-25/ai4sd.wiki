@@ -25,16 +25,13 @@ Cons:
 
 ![UMLDiagram](https://github.com/user-attachments/assets/3b765a40-16c4-44fc-8c8f-2bbc45ba82c6)
 
-**Sequence Diagram**
-
-![Sequence Diagram drawio](https://github.com/user-attachments/assets/ec303348-ca37-41ed-af22-2a87a0d1823c)
-
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+The user, having VSCode and a code file opened and the ModifAI extension installed, will call the extension by clicking the badge available in the user interface's sidebar. After selecting (or not) the code the user wants to be refactored, and inputting a prompt, the extension will call Rest API to deliver that prompt to Gemini's API through the network, which in turn will return the answer to the prompt with the code and explanation, sending it back to the extension and will display it to the user.
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+![ComponentDiagram](https://github.com/user-attachments/assets/b9d3dc73-5ee1-45cb-adce-9e405370c8dc)
+
+[//]: # (Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.)
 
 ## Technologies
 
@@ -48,16 +45,21 @@ So far, we've done a very basic integration of the plugin to VSCode, allowing th
 
 ##  Development guide
 
-For now, we do not have a development guide. 
-If you want to help us develop this project, contact the Scrum Master (SM).
+For now, we do not have a development guide.
 
-Describe coding conventions and other guidelines adopted by the team(s).
+The team is adopting the following code conventions:
+
+- camelCase for methods and variables (snake_case for Python)
+- PascalCase for classes
+- ALL_CAPS for constants
+- Consistent Identation (1 tab)
+- `const` and `let` instead of `var` in JavaScript/TypeScript
 
 ## Security concerns
 As the project is still in an early phase, we have not identified any security concerns yet.
 
 ## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+[//]: # (Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.)
 
 To assure the quality of this project, the group is thinking about using these tools for testing in the future:
 
@@ -69,18 +71,21 @@ To assure the quality of this project, the group is thinking about using these t
 
 - [Jenkins](https://www.jenkins.io/doc/book/) allows you to automate deployment and testing processes
 
-
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+[//]: # (Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki)).
 
 **gifs and mockups**
 
+Head to the Extensions section in Virtual Studio Code. Search for ModifAI and click Install. The ModifAI symbol should show on your environment's sidebar. Whilst having a code file opened, click it, write a prompt and wait for a response!
+
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
+[//]: # (Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
 
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.) 
+
+If you want to help us develop this project, contact the Scrum Master (SM).
 
 ## Contributions
 
