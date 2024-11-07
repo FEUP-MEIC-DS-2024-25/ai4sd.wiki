@@ -88,3 +88,4 @@ Link to the factsheets of each team and of each team-member. For example:
    * [João Mota](factsheets/joao_mota.md)
    * [Pedro Oliveira](factsheets/pedro_oliveira.md)
    * [Ricardo Vieira](factsheets/ricardo_vieira.md)
+   * [David Castro](factsheets/david_castro.md)
