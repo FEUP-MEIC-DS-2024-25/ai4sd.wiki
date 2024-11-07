@@ -25,7 +25,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * [1MEIC03T01: FeatureCraft](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC03T01:-FeatureCraft)
   * ...
 * AI for Architecture and Design. Supervised by Carlos Duarte. Classes 1MEIC02 and 1MEIC06.
-  * [1MEIC02T1: Architectural Diagram Generator](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T1:-Architectural-Diagram-Generator)
+  * [1MEIC02T1: CAVE (Code Architecture Visualization Engine](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T01:-CAVE-(Code-Architecture-Visualization-Engine))
   * [1MEIC02T2: SARA](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T02:-SARA)
   * [1MEIC02T4: Archy](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T04:-Archy)
   * [1MEIC06T2: Diagram Detective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T2:-Diagram-Detective)
