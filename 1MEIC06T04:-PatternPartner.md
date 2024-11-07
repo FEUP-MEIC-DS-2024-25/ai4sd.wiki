@@ -56,9 +56,11 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 # How to use
 PatternPartner is an app designed with simplicity and usability in mind, making it accessible for developers, students, and tech enthusiasts to understand the architectural patterns within a software system. We’ve prepared a few steps for the user to follow:
+
 Step 1: Access PatternPartner
 1.	Open PatternPartner in Visual Studio Code as an Extension.
 2.	Once you’ve opened the extension, you will arrive at the main dashboard, where you can input log files for analysis.
+
 Step 2: Input Logs
 1.	Find the Uploaded Files section.
 2.	Choose the log files you wish to analyze. PatternPartner supports various types, including:
@@ -67,17 +69,21 @@ o	Docker Outputs (e.g., container logs)
 o	System Calls (e.g., process execution logs)
 3.	Upload your logs by selecting a file from your system via the Add button.
 4.	Once uploaded, confirm the log details and ensure they’re ready for analysis.
+
 Step 3: Initiate the Analysis
 1.	Click the Start button to begin the process. PatternPartner will use Google’s Gemini API to detect and analyze patterns within the logs.
 2.	During analysis, you may see a Loading Indicator showing that the app is still processing the request.
+
 Step 4: View and Download Results
 1.	Once analysis is complete, PatternPartner generates a Markdown report that categorizes detected patterns and includes a description for each.
 2.	You can review the report directly within the application or download it to keep a record of the analysis.
 3.	Use the Download Report button to save the Markdown file locally, allowing you to revisit the insights whenever needed.
 4.	If desired, view the Graphs section to check the model's confidence level in the detected patterns.
+
 Step 5: Interpret Results and Plan Next Steps
 1.	Review the report’s architectural breakdown to assess your system’s alignment with established best practices.
 2.	Leverage the categorized insights to identify areas for potential optimization, improvement, or redesign.
+
 Additional Tips
 •	Iterate: Regularly run PatternPartner as your system evolves to maintain a current understanding of your architectural patterns.
 •	Explore Different Log Types: Upload logs from various sources (network, Docker, system calls) to gain a comprehensive view of your system’s architecture.
