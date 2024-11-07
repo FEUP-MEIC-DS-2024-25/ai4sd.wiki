@@ -26,6 +26,8 @@ To refine SAM’s approach, we examined two well-established tools: **GitHub Cop
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
+![Sequence Diagram](https://github.com/user-attachments/assets/a7e31a3f-92b2-4904-be7e-23cf3fdb9ad8)
+
 ## Architecture and design
 
 SAM is built with a client-server architecture, consisting of a **front-end VSCode extension** and a **back-end Go server**. The **front-end** uses **React with TypeScript**, providing an interactive interface within VSCode where users can view GitHub issues and access AI-generated guidance. This UI is responsive and integrated directly into the editor, ensuring smooth user interactions.
