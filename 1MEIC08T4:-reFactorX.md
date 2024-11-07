@@ -6,7 +6,7 @@ Our product leverages AI to provide intelligent refactoring suggestions. By inte
 
 ## Vision
 
-Ever felt like your code could use a tune-up but aren’t sure where to start? **reFactorX** is here to lend a guiding hand, running right within IntelliJ to sniff out code smells and suggest smarter refactorings. No more endless guessing or trial and error—just clear, informed decisions that make your code better.
+Ever felt like your code could use a tune-up but aren’t sure where to start? **reFactorX** is here to lend a guiding hand, running right within VS Code to sniff out code smells and suggest smarter refactorings. No more endless guessing or trial and error—just clear, informed decisions that make your code better.
 
 **reFactorX** doesn’t just show you what could change; it walks you through the *why*. With every suggestion, you’ll see the impact on key metrics like time and space complexity, so you can know not just *how* the code improves, but also *why it matters*.
 
@@ -28,10 +28,10 @@ It’s like having a refactoring mentor built right into your editor.
 - Focuses on enhancing readability, reducing duplication, and simplifying complex logic.
 - Provides side-by-side previews and explanations for suggested changes, but emphasizes readability over performance metrics.
 
-### Refactor.io (IntelliJ Plugin)
-- Uses machine learning to identify refactoring opportunities based on patterns from popular repositories.
-- Specializes in structural improvements, such as method extraction and variable renaming, for cleaner, more maintainable code.
-- Offers a preview of refactored code, though complexity metrics and deeper performance insights are limited.
+### Metabob (VS Code)
+- Uses **AI with Graph Neural Networks (GNNs)** to detect complex logical issues and vulnerabilities in code.
+- Supports **Python, JavaScript, TypeScript, C, C++, and Java**.
+- Provides **explanations** and **actionable recommendations** for detected issues.
 
 ### Code Inspector (IntelliJ & VS Code)
 - Analyzes code for maintainability and code smells using metaheuristic algorithms.
