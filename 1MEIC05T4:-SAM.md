@@ -1,21 +1,38 @@
-**SAM** (**_Super Ademar Model_**) -> explain here in one or two sentences what is the goal of your product/assistant. 
+# SAM
 
-More details about the product should be found here below, including the product vision, market research and domain analysis.
+Sam is your personal AI assistant for code generation that empowers yourself. The goal of SAM is to support developers in building better coding practices by providing structured, AI-generated guidance for implementing GitHub issues, helping users engage in the coding process while avoiding reliance on automated code completion. SAM promotes responsible AI use and skill development, making it an educational tool embedded directly within the VSCode environment.
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+SAM is a VSCode extension that connects to the user’s GitHub account, retrieves user stories and issues, and presents them in a convenient sidebar. Users can select an issue to receive AI-generated, natural-language guidance that outlines structured steps for implementing the solution. **SAM’s primary focus** is on enhancing learning and promoting responsible AI use by guiding users through the development process without doing all the work for them, while also promoting good software engineering practices.
+
+**Audience and Vision:** SAM is designed for students and developers looking to grow their skills responsibly by engaging with AI as a supportive assistant, not a shortcut. The tool provides actionable guidance that encourages the adoption of **good software engineering practices** while reinforcing core skills. SAM is positioned as an educational tool that prioritizes mastery over quick wins, helping users build a sustainable foundation of development knowledge.
+
+**Key Benefits:** SAM fosters skill-building by guiding users in practical steps aligned with sound development practices. The AI is an **assistant, not an automator**, encouraging active learning and accountability. By integrating seamlessly with GitHub and VSCode, SAM fits naturally into developers’ existing workflows and provides an intuitive and educational AI experience.
+
+Ultimately, SAM’s goal is to enhance coding skills through structured AI guidance, balancing productivity with learning, and supporting developers as they grow in their coding journey.
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+To refine SAM’s approach, we examined two well-established tools: **GitHub Copilot** and **ChatGPT**, both popular for their AI-assisted coding capabilities yet limited in fostering active learning and engagement. GitHub Copilot stands out for its in-line code completion, providing quick solutions to coding tasks. However, many users report that they end up accepting suggestions automatically, pressing "Tab" repeatedly without fully engaging in the problem-solving process. Because Copilot directly inserts code, it can act as a “spoiler,” revealing answers that limit its utility for those looking to genuinely learn.
 
+**ChatGPT**, on the other hand, provides rich, detailed guidance in natural language, making it an effective assistant for learning. However, the experience is hindered by the need to switch between ChatGPT’s interface and the coding environment, often requiring users to copy and paste content across windows, which can be disruptive to the coding flow. 
+
+**SAM** bridges these gaps by combining the strengths of both tools: it integrates seamlessly within the editor, eliminating workflow interruptions, and offers thoughtful, step-by-step guidance in response to selected issues. Rather than providing direct code completions, SAM’s structured assistance keeps users engaged in the coding process, empowering them to learn and build confidently while making responsible use of AI.
 
 ## Domain Analysis
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
 ## Architecture and design
+
+SAM is built with a client-server architecture, consisting of a **front-end VSCode extension** and a **back-end Go server**. The **front-end** uses **React with TypeScript**, providing an interactive interface within VSCode where users can view GitHub issues and access AI-generated guidance. This UI is responsive and integrated directly into the editor, ensuring smooth user interactions.
+
+The **back-end** Go server manages API communications:
+1. It interacts with the **GitHub API** to fetch user stories and issues, keeping the displayed information current.
+2. It connects to the **Gemini API** for AI-generated, step-by-step guidance aligned with software engineering practices.
+
+For portability, the back-end runs inside a **Docker container**, making it easy to deploy across different environments. This architecture supports a modular design where the front-end provides an intuitive experience and the back-end efficiently handles data processing, enabling SAM to deliver contextual AI guidance within the editor.
 
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
 
