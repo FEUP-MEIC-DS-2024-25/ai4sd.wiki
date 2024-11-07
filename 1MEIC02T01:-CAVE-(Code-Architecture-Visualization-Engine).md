@@ -56,7 +56,7 @@ This high-level overview illustrates the GenAI process, from initial repository 
 
 | *Figure 1: Domain Model* |
 | :----------:|
-| ![image](https://github.com/user-attachments/assets/42183f2e-3125-40ec-be66-52175c27aff4) |
+| ![image](https://github.com/user-attachments/assets/acd2be61-109a-4674-aed1-d0fdb5a481b4) |
 
 
 ## Architecture and design
