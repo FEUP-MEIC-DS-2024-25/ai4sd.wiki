@@ -137,9 +137,9 @@ We’re grateful for your interest in joining the development of SAM! This page 
 
 Link to the factsheets of each team and of each team-member. For example:
 
- * [Team 4](factsheets/team1.md)
-   * [Marco Vilas Boas](factsheets/john_doe.md) (PO)
-   * [Miguel Garrido](factsheets/jane_doe.md)
-   * [João Coutinho](factsheets/richard_doe.md)
-   * [Duarte Gonçalves](factsheets/richard_doe.md) (SM)
-   * [Inês Almeida](factsheets/jane_doe.md)
+ * [Team 4](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic05t4)
+   * [Marco Vilas Boas](https://github.com/marco-vb) (PO)
+   * [Miguel Garrido](https://github.com/sirkotal)
+   * [João Coutinho](https://github.com/joaoprcoutinho)
+   * [Duarte Gonçalves](https://github.com/duartegonc) (SM)
+   * [Inês Almeida](https://github.com/duartegonc)
