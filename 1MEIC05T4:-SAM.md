@@ -6,15 +6,17 @@ Sam is your personal AI assistant for code generation that empowers yourself. Th
 
 SAM is a VSCode extension that connects to the user’s GitHub account, retrieves user stories and issues, and presents them in a convenient sidebar. Users can select an issue to receive AI-generated, natural-language guidance that outlines structured steps for implementing the solution. **SAM’s primary focus** is on enhancing learning and promoting responsible AI use by guiding users through the development process without doing all the work for them, while also promoting good software engineering practices.
 
-**Audience and Vision:** SAM is designed for students and developers looking to grow their skills responsibly by engaging with AI as a supportive assistant, not a shortcut. The tool provides actionable guidance that encourages the adoption of **good software engineering practices** while reinforcing core skills. SAM is positioned as an educational tool that prioritizes mastery over quick wins, helping users build a sustainable foundation of development knowledge.
+SAM's **main audience** are students and developers looking to grow their skills responsibly by engaging with AI as a supportive assistant, not a shortcut. The tool provides actionable guidance that encourages the adoption of **good software engineering practices** while reinforcing core skills. SAM is positioned as an educational tool that prioritizes mastery over quick wins, helping users build a sustainable foundation of development knowledge.
 
-**Key Benefits:** SAM fosters skill-building by guiding users in practical steps aligned with sound development practices. The AI is an **assistant, not an automator**, encouraging active learning and accountability. By integrating seamlessly with GitHub and VSCode, SAM fits naturally into developers’ existing workflows and provides an intuitive and educational AI experience.
+**The key advantages** of using SAM fosters skill-building by guiding users in practical steps aligned with sound development practices. The AI is an **assistant, not an automator**, encouraging active learning and accountability. By integrating seamlessly with GitHub and VSCode, SAM fits naturally into developers’ existing workflows and provides an intuitive and educational AI experience.
 
 Ultimately, SAM’s goal is to enhance coding skills through structured AI guidance, balancing productivity with learning, and supporting developers as they grow in their coding journey.
 
 ## Research
 
-To refine SAM’s approach, we examined two well-established tools: **GitHub Copilot** and **ChatGPT**, both popular for their AI-assisted coding capabilities yet limited in fostering active learning and engagement. GitHub Copilot stands out for its in-line code completion, providing quick solutions to coding tasks. However, many users report that they end up accepting suggestions automatically, pressing "Tab" repeatedly without fully engaging in the problem-solving process. Because Copilot directly inserts code, it can act as a “spoiler,” revealing answers that limit its utility for those looking to genuinely learn.
+To refine SAM’s approach, we examined two well-established tools: **GitHub Copilot** and **ChatGPT**, both popular for their AI-assisted coding capabilities yet limited in fostering active learning and engagement. 
+
+**GitHub Copilot** stands out for its in-line code completion, providing quick solutions to coding tasks. However, many users report that they end up accepting suggestions automatically, pressing "Tab" repeatedly without fully engaging in the problem-solving process. Because Copilot directly inserts code, it can act as a “spoiler,” revealing answers that limit its utility for those looking to genuinely learn.
 
 **ChatGPT**, on the other hand, provides rich, detailed guidance in natural language, making it an effective assistant for learning. However, the experience is hindered by the need to switch between ChatGPT’s interface and the coding environment, often requiring users to copy and paste content across windows, which can be disruptive to the coding flow. 
 
