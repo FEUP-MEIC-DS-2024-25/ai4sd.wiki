@@ -65,7 +65,7 @@ Explain how to use your tool from an user standpoint. This can include short vid
 
 ## How to contribute
 
-We’re grateful for your interest in joining the development of SAM! This page has already provided you with an overview of the main aspects of our project. To get started, please connect with our Scrum Master, who will guide you through the process and help identify the areas where your skills can make the most impact, as there are several ways you can contribute. These may include designing new refactoring processes, enhancing existing options, and expanding our capabilities to support additional programming languages.
+We’re grateful for your interest in joining the development of SAM! This page has already provided you with an overview of the main aspects of our project. To get started, please connect with our Scrum Master, who will guide you through the process and help identify the areas where your skills can make the most impact, as there are several ways you can contribute. These may include enhancing existing options and expanding our capabilities to support additional programming languages.
 
 ## Contributions
 
