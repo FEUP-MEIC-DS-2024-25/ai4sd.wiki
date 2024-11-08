@@ -1,10 +1,14 @@
 # WardenAI
 
-Using WardenAI, with just a click you can check for vulnerabilities in your code.
+Using WardenAI, you can check for vulnerabilities in your code.
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+In an era of rapidly evolving cyber-threats, secure software development is more critical than ever. Vulnerabilities in code can lead to serious consequences, from data breaches and financial losses to reputational damage. For developers, ensuring code security can be complex, requiring specialized knowledge and extensive effort. WardenAI a VS Code extension powered by artificial intelligence to detect security vulnerabilities in a programmer's code, helping developers identify and mitigate potential vulnerabilities.
+
+The aim of the tool is to point out vulnerabilities induced by the user's code. Our approach centers on usability and accessibility for developers of all skill levels. The extension provides alerts and remediation guidance tailored to the detected issues, offering specific insights that help developers resolve vulnerabilities.
+
+In essence, this VS Code extension aims to help developers address security risks early in the software development process. Being the team's aim that the tool provides real-time feedback on potential vulnerabilities, it serves as a proactive assistant for writing secure code, supporting developers in creating resilient software with security built-in from the start.
 
 ## Research
 
@@ -23,29 +27,25 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
-#### Python
-
-Lorem ipsum dolor sit amet.
-
-#### Docker
-
-Lorem ipsum dolor sit amet.
-
-#### Gemini
-
-Lorem ipsum dolor sit amet.
-
-#### Ollama
-
-Lorem ipsum dolor sit amet.
-
 ### Prototype (Sprint 0)
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+The prototype released as a result of Sprint 0 was developed using the following technologies:
+| Technology | Choice | Description |
+| ---------- | ------ | ----------- |
+| **Python** | Own | Programming language: all team members are extremely familiar with the language |
+| **Docker** | Client | Taking into account that WardenAI is to be integrated in a large set of many other AI4SD tools, the Client expressed interest that the tool was at some point be available as a Docker service |
+| **Ollama** | Own | LLM library that can be executed locally in any machine, serving as a starting point for the use of AI in the tool and enabling the tool's Offline analysis mode (further described in this document) |
+| **Gemini** | Own | Google's chatbot offers a free trial option that fulfills the needs for the product, enabling the tool's Online analysis mode ((further described in this document)) |
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+The prototype released as a result of Sprint 0 offers the user the ability to check the code of one file via a terminal session (the prototype does not analyze the code in real-time, i.e., as the user writes it using VS Code). The user can choose between two modes of analysis:
+
+- Offline, supported by **Ollama**: using a pre-downloaded (when building the Docker image) Ollama model, a less thorough analysis can identify the most common and simple security issues in the provided code.
+- Online, supported by **Gemini**: relying on a connection with Google's Gemini chatbot, a more complete and thorough analysis is possible with the prototype.
+
+It is worth highlighting that the prototype is containerized, which already contributes to the aforementioned requisite that the tool is made available as a Docker image/service, estabilishing a relevant base for further development.
 
 ##  Development guide
+
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
 Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
