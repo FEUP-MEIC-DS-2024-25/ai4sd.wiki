@@ -35,7 +35,29 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 #### Component Diagram
 
-![component diagram](https://i.imgur.com/zNBgnRi.png)
+![component diagram](https://i.imgur.com/C2zz3YL.png)
+
+#### Frontend
+
+- **User**: This is the component on which the user of the program can interact with. It includes the code of the program and all the interactions he can do with our system, such as selecting the code, right clicking and previewing various diagram types.
+- **LavraAIExtension**: This is the component on which the LavraAI extension is located. It makes a request to the gemini API, using the code that was selected and an engineered prompt as input, it writes the output onto a text file and calls the PlantUML extension to display the diagram.
+- **PlantUMLExtension**: This is the component of the PlantUMLExtension which handles the mapping of the language of PlantUML into a visible diagram.
+
+#### Backend
+
+- **GeminiAPI**: This is the component of the GeminiAPI, that receives an input of code and provides an output of a translated version of that code into PlantUML code.
+
+#### Future Architecture
+
+A future architecture example could attempt to remove certain components, or parts of components that are not required or that are inconvenient for the User. Components such as PlantUMLExtension may be removed in a later future if found a more convenient alternative for the user that doesn't require having this extension downloaded as well. In terms of parts of components that could be removed or improved, there is a case to improve the usability of the extension, such as being able to reload the diagram without creating a new one, generating a diagram as you type, querying the diagram in order for it to improve the current diagram. All of these measures are certainly things to consider in the near future.
+
+#### Main Risks and Important Choices
+
+- **Main Risks**: The reliance on Gemini tokens and the PlantUML extension can be risky due to the fact that we don't have much control over these components. Another problem might be the scalability of the extension, due to the limited gemini tokens that are currently available and lack of better concurrency of requests by different users to the Gemini api.
+
+- **Important Choices**: The choice of providing different types of diagram for the user to pick is a very important feature that improves the variety and helpfulness of the extension. Also choosing for usability features, such as being able to query the diagram can be very important for the user to understand the coding problem in a more natural form.
+
+
 
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
 
@@ -43,6 +65,21 @@ Be clear about what is the current architecture/design and what is the one you e
 Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
 ## Technologies
+
+#### Our Choices
+
+- **Typescript**: For the creation of the extension, the use of typescript is mostly standardized. The other option we considered was javascript, but eventually settled on typescript due to it being generally less prone to errors.
+- **PlantUML**: To create the diagrams, we fine tuned the Gemini to be able to translate into PlantUML language, due to the fact that the PlantUML extension requires this.
+
+#### Client's Choices
+
+- **Gemini**: The use of the Gemini API as the LLM for the translation of code into PlantUML was the client's suggestion, due to the fact that each member of the group has access to a certain amount of gemini tokens, making it financially viable to maintain the extension until the end of the project's date.
+
+#### Prototype
+
+For Sprint 0, developments have been made in both the frontend and the backend. In the front end the user can already interact with the extension and send a block of selected code, as well as choosing the type of diagram that he wishes to visualize. LavraAI extension also alreeady is able to display diagrams calling the PlantUML extension. However the PlantUML extension requires PlantUML code in order to generate the diagrams, so in the backend we were able to fine tune a Gemini LLM so that in the frontend we connect and request it to translate the user selected code into PlantUML language. 
+
+These implementations have informed us of the challenges that are yet to come. How do we increase the usability of the user? How do we maintain the performance and consistency of results of the GeminiAPI? How do we increase the features of the extension in a way that makes sense? How do we deal with errors? How do we deal with repository commits of the diagrams? All of these questions have surged after the development of Sprint 0 and hopefully will be resolved in future iterations.
 
 Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
 
