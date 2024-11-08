@@ -33,6 +33,10 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 
+#### Component Diagram
+
+![component diagram](https://i.imgur.com/zNBgnRi.png)
+
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
 
 Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
