@@ -89,7 +89,8 @@ Explain the prototype or base implementation that you have implemented in Sprint
 
 #### Prerequisites
 
-- **Typescript**: Typescript can be downloaded globally
+- **Typescript**: Typescript can be downloaded globally ([typescript website](https://www.typescriptlang.org/))
+
 ``` npm install -g typescript```
 
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
