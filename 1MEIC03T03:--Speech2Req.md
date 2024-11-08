@@ -36,9 +36,19 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+### Backend
+- **Express**: Used to create a RESTful API due to its simplicity and middleware support.
+- **Axios**: Chosen for easy HTTP requests, keeping API calls modular and readable.
+- **CORS**: Enables Cross-Origin Resource Sharing, necessary for external API access.
+- **Google Generative AI**: Integrated for advanced AI features, enhancing user experience.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+### Client Restrictions
+The client imposed **no restrictions** on technology choices; all selections were made to best suit the project needs.
+
+### Sprint 0 Implementation and Impact
+
+In Sprint 0, a **basic API prototype** was built with core routes and middleware. This initial setup established a scalable backend structure and validated Google AI integration, giving a clear path for future development.
+
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including how to build, run and test it in a development environment. 
