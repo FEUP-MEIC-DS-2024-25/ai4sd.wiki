@@ -74,8 +74,8 @@ Describe which tools are used for quality assurance and link to relevant resourc
 PatternPartner is an assistant designed with simplicity and usability in mind, making it accessible for developers, students, and tech enthusiasts to understand the architectural patterns within a software system. We’ve prepared a few steps for the user to follow:
 
 Step 1: Access PatternPartner
-1.	Open PatternPartner in Visual Studio Code as an Extension.
-2.	Once you’ve opened the extension, you will arrive at the main dashboard, where you can input log files for analysis.
+1.	Open PatternPartner tab on the main web app interface.
+2.	Once you’ve opened it, you will arrive at the main dashboard, where you can input log files for analysis.
 
 Step 2: Input Logs
 1.	Find the Uploaded Files section.
