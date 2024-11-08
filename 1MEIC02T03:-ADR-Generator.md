@@ -28,9 +28,9 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+We chose Python as the main language for the backend, mostly due to its simplicity, flexibility and compatibility with most APIs. Gemini was chosen as our LLM to provide ADR Generator's AI capabilities. We will use the Visual Studio Code (VSCode) extension to serve as UI, allowing developers to access and adjust ADR records without leaving VSCode.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+In Sprint 0, we developed a basic prototype of the extension for VSCode, capable of sending prompts to LLM (Gemini) through a Python integration.  This initial implementation was essential to validate the integration with Gemini, confirming that the LLM API meets the needs for generating ADRs.
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
