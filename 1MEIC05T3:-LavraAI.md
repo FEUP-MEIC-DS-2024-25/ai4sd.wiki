@@ -89,9 +89,22 @@ Explain the prototype or base implementation that you have implemented in Sprint
 
 #### Prerequisites
 
-- **Typescript**: Typescript can be downloaded globally ([typescript website](https://www.typescriptlang.org/))
+- [Npm](https://www.npmjs.com/): Requires installation of npm, since the project uses typescript it naturally requires npm. First the download of the npm packages are required by use of the installer found in the website. To get the latest version run:
+
+```npm install -g npm```
+
+- [Typescript](https://www.typescriptlang.org/): Typescript can be downloaded globally using the following command: 
 
 ``` npm install -g typescript```
+
+
+The project also requires download of other extensions from visual studio code in order for it to run. The extensions to download can all be found in the README.md of the project as well as the necessary steps to take afterwards.
+
+#### Coding Conventions
+
+For coding conventions, an approach of pair or sometimes triple programming was made, so that everyone is familiarized with the same coding convention. The scrum master reviews the code of each commit and makes sure that the conventions are the same throughout. Same name conventions, function names, error handling methods,...
+
+
 
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
@@ -100,9 +113,16 @@ Document any APIs, formats and protocols needed for development (but don't forge
 Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
+
+Throughout the development of the extension during the Sprint, it was found a notable security issue. The use of the Key for the Gemini API endpoint is situated in the frontend extension code, This may not be the best approach since the client can now have access to the key and use it himself, and possibly even sabotaging the Gemini API that we are using. Further measures to make this key to become unattainable by the user is yet to be implemented, however prototyping of what the architecture of the program should be in order to hide this key has started and is currently in progress.
+
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
 ## Quality assurance
+
+For Quality Assurance, for now it has been thought of creating Unit Tests to verify certain functionalities of the extension. More particularly, testing of individual sectors of code inside of the extension frontend, and also a verification of PlantUML code results provided by the GeminiAPI. 
+
+
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
 
 ## How to use
@@ -124,4 +144,5 @@ Link to the factsheets of each team and of each team-member. For example:
    * [João](factsheets/john_doe.md) (PO)
    * [HaoChang Fu](factsheets/jane_doe.md)
    * [Tiago Ribeiro](factsheets/richard_doe.md) (SM)
+   * [João Cardoso](factsheets/richard_doe.md)
 ->
