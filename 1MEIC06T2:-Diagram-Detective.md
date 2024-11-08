@@ -12,9 +12,6 @@ The goal of our product is to analyze architecture diagrams in repositories like
 
 This will allow users to quickly identify architectural examples in their diagrams, facilitating understanding and communication of best practices. Students will be able to learn about software architectures and patterns through interaction with the plugin, providing a practical approach to theoretical knowledge. Finally, those without technical experience learn even with artificial intelligence users can quickly and easily access information about software architecture.
 
-
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
-
 ## Research
 
 Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
@@ -22,7 +19,17 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+In the domain diagram below, we identify the main entities that are part of our system and their relationships.
+
+[Domain diagram](https://postimg.cc/GTdhX0tp)
+
+* User: Represents the person who interacts with the tool, submitting images or repositories for analysis.
+* Repository: A software repository that contains images and other relevant visual information for analysis.
+* Chat: A communication channel between the user and the language model for conversations and inquiries about results.
+* Large Language Model (LLM): The language model that analyses repositories and images, inferring architectural patterns and answering questions.
+* Pattern: Represents architectural patterns inferred by the LLM, with associations to practical examples.
+* Image: Images that the user can submit directly or that are contained in a repository for analysis.
+
 
 ## Architecture and design
 
