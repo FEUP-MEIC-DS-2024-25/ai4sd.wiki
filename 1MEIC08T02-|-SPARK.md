@@ -24,6 +24,7 @@ With SPARK we aim to bring together the best of both worlds, AI and sprint plann
 
 ## Architecture and Design
 ![image](https://github.com/user-attachments/assets/45c6482f-187e-4b6e-a2db-9d375b6de396)
+![image](https://github.com/user-attachments/assets/7dfe0612-fc06-4da4-9e4c-f7b925e877e3)
 
 ## Technologies
 
