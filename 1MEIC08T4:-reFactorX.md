@@ -82,10 +82,10 @@ Defer technical details to the technical documentation below, which should inclu
 
 Link to the factsheets of each team and of each team-member. For example:
 
- * [Team 4](factsheets/team4.md)
-   * [João Coelho](factsheets/joao_coelho.md) (PO)
-   * [Vasco Oliveira](factsheets/vasco_oliveira.md) (SM)
-   * [João Mota](factsheets/joao_mota.md)
-   * [Pedro Oliveira](factsheets/pedro_oliveira.md)
-   * [Ricardo Vieira](factsheets/ricardo_vieira.md)
-   * [David Castro](factsheets/david_castro.md)
+ * [Team 4](https://github.com/FEUP-MEIC-DS-2024-25/T08_G04)
+   * [João Coelho](https://github.com/Jcoelho13) (PO)
+   * [Vasco Oliveira](https://github.com/up202108881) (SM)
+   * [João Mota](https://github.com/Joao-Mota)
+   * [Pedro Oliveira](https://github.com/PedroOliveira021)
+   * [Ricardo Vieira](https://github.com/sxneca44)
+   * [David Castro]()
