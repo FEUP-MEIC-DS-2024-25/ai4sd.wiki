@@ -51,10 +51,18 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
 
 Since software development is a very broad topic, we will focus on supporting Agile Software Development (from user stories to acceptance tests and continuous delivery), eventually for a specific kind of applications and using a custom technological stack, still to be defined.
 
-## Architecture
+## AI4SD Architecture
 
 All teams will collaborate to architect, design, build, deploy and operate the overall system.
-The details of the AI4SD architecture are documented in the [respective wiki page](Architecture).
+
+The overall system architecture follows a Retrieval Augmented Generation (RAG) style. The chosen technological stack is from Google Cloud Platform.
+Details about the AI4SD architecture are documented [here](Architecture).
+
+## Development Process
+
+The development process is based on Scrum and LeSS Huge, fine-tuned for the context of the Large Scale Development course of MEIC at FEUP.
+
+Details about the process can be found [here](Process).
 
 ## Development Conventions
 
