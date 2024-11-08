@@ -1,27 +1,27 @@
-Our goal with *projectname* is to help the process of Requirements Elicitation, the practice of researching and discovering the requirements of a system from users, customers, and other stakeholders, with a simple AI tool that can translate non-technical speech into technical requirements that developers can work with.
+Our goal with Speech2Req is to help the process of Requirements Elicitation, the practice of researching and discovering the requirements of a system from users, customers, and other stakeholders, with a simple AI tool that can translate non-technical speech into technical requirements that developers can work with.
 
 ## Vision
 
-Non-technical speech recognition and its processing into technical requirements are *projectname's* key features. Thus, *productname* would be used by an engineering project's Product Owners and Stakeholders to allow for a more streamlined Requirements Elicitation process.
+Non-technical speech recognition and its processing into technical requirements are Speech2Req's key features. Thus, Speech2Req would be used by an engineering project's Product Owners and Stakeholders to allow for a more streamlined Requirements Elicitation process.
 
-*projectname* addresses the need for clear communication, ensuring all team members understand project goals. It streamlines the process, reducing errors, misinterpretations, and delays while boosting collaboration between technical and non-technical teams.
+Speech2Req addresses the need for clear communication, ensuring all team members understand project goals. It streamlines the process, reducing errors, misinterpretations, and delays while boosting collaboration between technical and non-technical teams.
 
-*projectname* differentiates itself in the market by addressing a common pain point: the communication gap between business stakeholders and development teams. This leads to increased customer satisfaction, as clients see faster project timelines and reduced rework due to misinterpretations. 
+Speech2Req differentiates itself in the market by addressing a common pain point: the communication gap between business stakeholders and development teams. This leads to increased customer satisfaction, as clients see faster project timelines and reduced rework due to misinterpretations. 
 
-Over time, it is possible to gather valuable data on common stakeholder-to-engineer communication patterns, potentially enhancing *projectname's* AI/algorithm to better serve future clients, driving long-term innovation and competitiveness.
+Over time, it is possible to gather valuable data on common stakeholder-to-engineer communication patterns, potentially enhancing Speech2Req's AI/algorithm to better serve future clients, driving long-term innovation and competitiveness.
 
 ## Research
 
 Listed here below are some similar tools and projects that we found during our research. We plan on using them as inspiration and to fix some of their issues.
 
 - IBM Engineering Requirements Management DOORS Next
-> This is a widely-used tool that helps capture, trace, and manage requirements throughout the project lifecycle using AI to analyze requirements, ensuring consistency and helping prevent conflicts. It facilitates collaboration among stakeholders and helps with traceability and impact analysis, however, the tool's setup is very complex. *projectname*, in contrast, aims for a more simple approach that will facilitate this process.
+> This is a widely-used tool that helps capture, trace, and manage requirements throughout the project lifecycle using AI to analyze requirements, ensuring consistency and helping prevent conflicts. It facilitates collaboration among stakeholders and helps with traceability and impact analysis, however, the tool's setup is very complex. Speech2Req, in contrast, aims for a more simple approach that will facilitate this process.
 
 - Jama Connect
-> Modern requirements management tool that leverages AI for better traceability and requirements analysis. It helps teams to capture, manage, and validate requirements, and provides traceability across the development lifecycle, offering strong traceability features, it's a good choice for complex projects. However, similarly to DOORS Next it has a steep learning curve, and is more adequate for larger scale projects, whereas *projectname* will be usable for smaller projects too.
+> Modern requirements management tool that leverages AI for better traceability and requirements analysis. It helps teams to capture, manage, and validate requirements, and provides traceability across the development lifecycle, offering strong traceability features, it's a good choice for complex projects. However, similarly to DOORS Next it has a steep learning curve, and is more adequate for larger scale projects, whereas Speech2Req will be usable for smaller projects too.
 
 - Requirements Assistant by RequirementsAI
-> A real AI-based tool that helps automate requirements analysis. It uses NLP to extract and structure requirements from documents and stakeholder communications. It offers strong pros such as the automation of requirements gathering from text and support of documentation processing. On the other hand, NLP models might struggle with complex or ambiguous language. While *projectname* can't simply ignore the limitations of NLP, we have in mind different strategies to work around this. For instance, the mode, upon detection of ambiguous language, could prompt the stakeholder to confirm their intent.
+> A real AI-based tool that helps automate requirements analysis. It uses NLP to extract and structure requirements from documents and stakeholder communications. It offers strong pros such as the automation of requirements gathering from text and support of documentation processing. On the other hand, NLP models might struggle with complex or ambiguous language. While Speech2Req can't simply ignore the limitations of NLP, we have in mind different strategies to work around this. For instance, the mode, upon detection of ambiguous language, could prompt the stakeholder to confirm their intent.
 
 ## Domain Analysis
 
