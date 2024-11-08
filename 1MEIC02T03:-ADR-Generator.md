@@ -48,7 +48,14 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+We start with the extension on the left-hand side as in the image
+![extension-closed](https://github.com/user-attachments/assets/e67c1b1d-51a2-4816-8ded-a436d053bccf)
+
+When we click on it, the extension opens and looks like this 
+![extension-opened](https://github.com/user-attachments/assets/01c52f7a-44c8-4276-989b-9810db3f3352)
+
+Enter the url and the architectural patterns as in the following image. The result is what ADR shows on the right.
+![extension-result](https://github.com/user-attachments/assets/938f2aaf-0631-4e93-8526-b1b803ebd823)
 
 ## How to contribute
 
@@ -60,9 +67,9 @@ Defer technical details to the technical documentation below, which should inclu
 
 Link to the factsheets of each team and of each team-member.
 
- * [Team 3](factsheets/team1.md)
-   * [José Caríbe](factsheets/john_doe.md) (PO)
-   * [Francisco Sousa](factsheets/richard_doe.md) (SM)
-   * [Ana Carolina Brandão](factsheets/jane_doe.md)
-   * [Elton Tamele](factsheets/richard_doe.md)
-   * [Antonio Augusto](factsheets/richard_doe.md)
+ * [Team 3]()
+   * [José Caríbe](https://github.com/ZLCaribe) (PO)
+   * [Francisco Sousa](https://github.com/Xicofrancio) (SM)
+   * [Ana Carolina Brandão](https://github.com/CarolBrandak)
+   * [Elton Tamele](https://github.com/tamelee)
+   * [Antonio Augusto](https://github.com/AAugustoBS)
