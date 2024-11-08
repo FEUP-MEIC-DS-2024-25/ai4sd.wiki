@@ -21,7 +21,7 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 In the domain diagram below, we identify the main entities that are part of our system and their relationships.
 
-[Domain diagram](https://postimg.cc/GTdhX0tp)
+![Domain diagram](https://postimg.cc/GTdhX0tp)
 
 * User: Represents the person who interacts with the tool, submitting images or repositories for analysis.
 * Repository: A software repository that contains images and other relevant visual information for analysis.
