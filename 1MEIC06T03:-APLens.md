@@ -16,19 +16,21 @@ Architectural patterns on the cloud engineering context.
 
 # Domain Analysis
 
-🔧 
+## Class Diagram 
 
-# Activity Diagram
+![image](https://github.com/user-attachments/assets/621ff979-a266-48e3-9749-0aa5691501d2) 
 
-🔧
+## Activity Diagram
 
-# Sequence Diagram
+![image](https://github.com/user-attachments/assets/802621ba-532d-4e1c-88fd-d94af358bdba)
 
-🔧
+## Sequence Diagram
 
-# Architecture and design
+![image](https://github.com/user-attachments/assets/2110cf2f-c6fe-44a9-ba0a-9b470ff174dd)
 
-🔧
+## Architecture and design
+
+![image](https://github.com/user-attachments/assets/fce7fd0b-bbb6-40f1-a821-ad4cfebbe097)
 
 # Technologies
 
