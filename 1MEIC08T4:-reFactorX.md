@@ -42,6 +42,9 @@ It’s like having a refactoring mentor built right into your editor.
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
+![image](https://github.com/user-attachments/assets/8c78a693-1757-4eae-8e45-fca06a86a2af)
+
+
 ## Architecture and design
 
 ![image](https://github.com/user-attachments/assets/aff4ebbe-bb7d-44e3-a453-6dedbb483e63)
