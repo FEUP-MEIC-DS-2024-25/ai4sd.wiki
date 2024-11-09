@@ -94,7 +94,11 @@ As the project grows, we could improve it by using cloud-based services (e.g. Go
 
 * Refer to [**Gemini API**](https://ai.google.dev/gemini-api/docs) for detailed instructions on authentication, endpoints, and request/response formats.
 
-Describe coding conventions and other guidelines adopted by the team(s).
+### Coding Conventions and Guidelines
+
+* **Code Style:** Follow PEP8 guidelines for Python code to maintain consistency.
+
+* **Version Control:** Use Git for version control. Commit messages are but descriptive.
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
