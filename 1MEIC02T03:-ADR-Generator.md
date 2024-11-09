@@ -33,12 +33,31 @@ We chose Python as the main language for the backend, mostly due to its simplici
 
 In Sprint 0, we developed a basic prototype of the extension for VSCode, capable of sending prompts to LLM (Gemini) through a Python integration.  This initial implementation was essential to validate the integration with Gemini, confirming that the LLM API meets the needs for generating ADRs.
 
-##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
+## Development Guide
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+### Building, Running, and Testing the System
 
-Describe coding conventions and other guidelines adopted by the team(s).
+#### Prerequisites
+- **Python 3.8+**: Ensure Python is installed for running the backend script.
+- **Gemini API Access**: You’ll need access credentials for the Gemini API, which should be stored securely.
+- **VSCode**: Required to test the extension integration.
+- **Git**: For version control and repository management.
+
+#### Setup
+1. **Clone the Repository**: Clone the project from GitHub and navigate to the project directory.
+2. **Environment Setup**:
+   - Set up a virtual environment:
+     ```bash
+     python3 -m venv env
+     source env/bin/activate  # For Windows, use 'env\Scripts\activate'
+     ```
+   - Install dependencies:
+     ```bash
+     pip install -r requirements.txt
+     ```
+3. **Configure API Key**: Store the Gemini API key in a secure location, such as an environment variable:
+   ```bash
+   export GEMINI_API_KEY="your_api_key_here"  # Or use .env file
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
