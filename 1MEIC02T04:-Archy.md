@@ -26,8 +26,6 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 ### Activity diagram
 ![Activity diagram](https://github.com/user-attachments/assets/2fd3fcbc-d4b7-4258-abe4-c07cb0f18d3e)
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
-
 ## Architecture and design
 
 ![Architecture and design](https://github.com/user-attachments/assets/2b876c02-cc51-4570-a972-c688d31e5094)
