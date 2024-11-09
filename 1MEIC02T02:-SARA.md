@@ -1,24 +1,24 @@
-Our Software Architectural Repository Analyser (SARA) will be responsible for analysing text-based artifacts (source-code, etc.) in software repositories and automatically detecting architectural patterns.
+Our Software Architecture Repository Analyser (SARA) analyses text-based artifacts (source code, etc.) in software repositories and automatically detects architectural patterns.
 
-More details about the product should can be found here below, including the product vision, market research and domain analysis.
+Below are more details about the SARA, including the product vision, market research and domain analysis.
 
 ## Vision
 
-In a world where software projects are being created/developed in an immeasurable way, it is important to keep in mind, when creating a new project/developing on an already solid project: What architecture should I be using to address this problem? / What architecture am I working on?
+In a world where software projects are being developed at an unprecedented scale, it is important to ask foundational questions when creating a new project or expanding on an existing one: _What architecture best addresses this problem?_ or _What architectural patterns am I working with?_
 
-This task can be quite challenging, especially in a context when the developer does not have a perfect context for the problem.
+This task can be quite challenging, especially when developers do not have complete context for the problem.
 
-In the past few years, to address this issue, developers tend to use AIs to interpret their projects, as it saves some time and can give a nice, although not always precise and correct, as those AIs (normally LLMs) are not perfect, starting point to the path a team should go on that issue. But, on the contrary, it can be quite a pain to jump from software to software to just get those answers, adding the fact that it may not be the most specialized one AIs to address this question.
+In recent years, to address this issue, software engineers have increasingly turned to AI to help interpret their projects, as it saves time and can provide a helpful, though not always precise or correct, starting point for the team. However, it can be a hassle to switch between different tools just to get these answers, especially when they may not be the most specialized AIs for addressing this question.
 
-With those problems in mind, we have SARA, a Software Architectural Repository Analyser, available by a VSCode Extension, which, with the help of a GenAI (Generative Artificial Intelligence, such as GPT, Gemini, etc...), gets all of your code from your remote repository and retrieves a report on the existing architecture.
+With these problems in mind, we’ve developed SARA, the Software Architectural Repository Analyzer. Available as a VSCode extension, SARA uses Generative AI (such as GPT, Gemini, etc.) to analyze your code directly from your remote repository and deliver a report on the existing architecture.
 
-SARA focuses on his access, directly from your code environment, which for us, developers, is always a welcome accessibility feature. As your product vision says:
+SARA focuses on accessibility by integrating directly into your code environment, a valuable feature for us developers. Our product vision states:
 
-"To be used as a "quick on the go" tool, easy access, that can quickly help you understand architectural patterns of your code."
+> A quick, on-the-go tool with easy access, helping you understand the architectural patterns in your code.
 
 ## Research
 
-During the project planning of SARA, keeping in mind our idea and proposal, we researched several tools, already in the market, that can help us understand the offering and the lack of products in the market.
+During the planning phase of SARA, keeping in mind our idea and proposal, we researched several existing tools to better understand the current market offerings and identify gaps where our product could provide value.
 
 1. Structure101
 
@@ -28,39 +28,39 @@ During the project planning of SARA, keeping in mind our idea and proposal, we r
 
     Cons:
 
-        - Requires a separate interface, and lacks in the easy access.
+        - Requires a separate interface, lacking easy access;
 
-        - Focuses on a direct approach, which the flexibility of SARA can sometimes be more suitable.
+        - Focuses on a direct approach, while the flexibility of SARA can sometimes be more suitable.
 
 
 2. SonarQube
 
     Pros:
 
-        - Can give good coverage on code quality and security, alongside the architecture.
+        - Can give good coverage on code quality and security, alongside architecture analysis;
 
-        - Can support multiple languages.
+        - Supports multiple languages.
 
     Cons:
 
-        - It is not focused on architecture.
+        - Not specifically focused on architecture;
 
-        - Requires a separate server, also lacks easy access.
+        - Requires a separate server, lacking easy access.
 
 
 3. Lattix Architect
 
     Pros:
 
-        - It is more suitable for large-scale systems, with dependency mapping and modelling.
+        - Suitable for large-scale systems, with dependency mapping and modeling.
 
     Cons:
 
-        - Requires a complex setup and different environment, lacks in the easy access too.
+        - Requires a complex setup and different environment, lacking easy access;
 
         - Not flexible, focusing on a direct approach.
 
-As it can be seen, most common tools, although very rich in features and different approaches to the same code, lack the flexibility, which a Generative AI can offer and also in accessibility, requiring other interfaces, servers and setups.
+As can be seen, most common tools, although offering rich features and different approaches to analyzing code, generally lack the flexibility that Generative AI can provide, as well as ease of access, often requiring additional interfaces, servers, or setups.
 
 ## Domain Analysis
 
@@ -88,7 +88,7 @@ Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
 
-Sara is incorporated on GitHub Apps, as the user has to accept it on its GitHub account. With that in mind, it is notable to know that SARA will perform some actions on user's repository, although, that is configured to perform those actions under SARA's name. To note that it was important to grant SARA only the needed information for this project. We followed the principle of least privilege. 
+SARA is integrated with GitHub Apps, requiring users to grant access through their GitHub accounts. Note that SARA will perform actions on the user's repository, but these actions will be done under SARA's name. We made sure to request only the permissions needed for this project, following the principle of least privilege.
 
 ## Quality assurance
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
