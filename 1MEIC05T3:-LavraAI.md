@@ -116,6 +116,8 @@ Describe coding conventions and other guidelines adopted by the team(s).
 
 Throughout the development of the extension during the Sprint, it was found a notable security issue. The use of the Key for the Gemini API endpoint is situated in the frontend extension code, This may not be the best approach since the client can now have access to the key and use it himself, and possibly even sabotaging the Gemini API that we are using. Further measures to make this key to become unattainable by the user is yet to be implemented, however prototyping of what the architecture of the program should be in order to hide this key has started and is currently in progress.
 
+Another problem might be of a user trying to confuse the system by making the code that he selected be a AI command or instruction that makes the Gemini LLM respond in a negative way, potentially dangerous. Since the Gemini is tasked to translate the code, it shouldn't take the user input as an instruction, but as a block of code, however it could be somehow possible and if so a big security problem could arise if no action is taken. 
+
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
 ## Quality assurance
