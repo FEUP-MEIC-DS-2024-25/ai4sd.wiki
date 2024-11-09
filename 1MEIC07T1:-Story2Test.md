@@ -101,14 +101,22 @@ google-generativeai==0.8.3
 * **Version Control:** Use Git for version control. Commit messages are but descriptive.
 
 ## Security concerns
+
+Because we are only on this initial stage of the Story2Test project, the prototype does not yet include robust security features.
+
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
 ## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+
+As the project is in the prototype phase, quality assurance has not yet been fully implemented. Below are the current quality assurance practices:
+
+Testing: Even though there are no tests currently implemented, the system is being manually tested and verified for basic functionality
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+Below is a example of how to use the tool (simple prompt of a User Story and its respective response with the Acceptance Test and Scenarios)
+
+https://github.com/FEUP-MEIC-DS-2024-25/T07_G01/blob/main/video/DEMO.mp4
 
 ## How to contribute
 
