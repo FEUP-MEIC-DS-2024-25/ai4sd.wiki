@@ -70,9 +70,29 @@ As the project grows, we could improve it by using cloud-based services (e.g. Go
 **Prototype Implementation (Sprint 0):** During this sprint, we built a simplified version in order to validate the core transformation process. We used Django and Gemini to be able to send a request and receive the corresponding response, that majorly aligns with the requirements.
 
 ##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+**Setup**:
+1. Clone the repository and navigate to the `story2test` folder.
+2. Dependencies:
+
+`Django==5.1.2`
+
+`djangorestframework==3.15.2`
+
+`google-generativeai==0.8.3`
+  
+3. Run the project with:
+`python manage.py runserver`
+
+**Testing** (we don't have any tests yet):
+- Run tests using:
+`python manage.py test`
+
+### Gemini API
+
+* Obtain an API key and include it in all requests.
+
+* Refer to [**Gemini API**](https://ai.google.dev/gemini-api/docs) for detailed instructions on authentication, endpoints, and request/response formats.
 
 Describe coding conventions and other guidelines adopted by the team(s).
 
