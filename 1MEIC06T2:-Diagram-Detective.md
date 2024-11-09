@@ -32,6 +32,10 @@ Several tools assist in visualising and documenting software architecture. While
 * Allows dependency analysis and generates detailed reports on system design.
 * Supports the identification of architectural patterns such as MVC, service layer, and other well-known design patterns.
 
+**Cons**:
+* Does not use AI or LLMs to generate detailed or interactive explanations of diagrams or architectural patterns.
+* Architectural pattern analysis is limited to those predefined in the system, with no robust capability to infer new patterns from unstructured data.
+* Lacks native support for analysing visual diagrams that are not UML-based, such as 3D architectural diagrams or unstructured images.
 
 ## Domain Analysis
 
