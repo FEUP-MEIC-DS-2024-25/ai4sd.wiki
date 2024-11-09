@@ -2,12 +2,27 @@ The main goal of the product is to analyse GitHub data to access the likelihood 
 
 ## Vision
 
-Explain in few paragraphs what is the product vision that will guide the development of your product. Keep within ~1500 characters and user as reference the _Vision_ pattern in [The Scrum Book](http://scrumbook.org/).
+**ArchiDetect** empowers developers to swiftly uncover and analyze architectural patterns within their GitHub repositories, effortlessly integrating with their Visual Studio workflow. By integrating seamlessly with Visual Studio, we’re transforming architecture analysis from a complex, time-consuming process into a seamless part of the developer’s day-to-day.
+
+With this tool, developers and stakeholders gain instant visibility into architectural trends and potential design challenges, allowing teams to align on a clear, data-backed understanding of a project’s needs. This means smarter, faster decisions that prevent issues before they escalate and help ensure every project is built on a solid architectural foundation.
+
+For our team, this product represents a game-changing solution in a space currently underserved by existing tools. By automating architecture pattern detection and providing actionable insights, we’re helping development teams everywhere build stronger, more sustainable software—driving quality and innovation forward with every release.
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+We found some projects that share similar purposes with ArchiDetect, namely:
 
+> **CodeMaat**, an open-source command-line tool, this product uses version control logs to produce data on coupling, complexity and module ownership.
+>  * **Pros**: It analyses author contributions, modules that change together (logical coupling) and change rate (churn), and other aspects of development to then offer helpful insight into code quality issues.
+>  * **Cons**: It doesn’t detect architectural patterns specifically.
+
+> **CodeCharta**, 
+>  * **Pros**: 
+>  * **Cons**: 
+
+> **SonarQube**, 
+>  * **Pros**: 
+>  * **Cons**: 
 
 ## Domain Analysis
 
