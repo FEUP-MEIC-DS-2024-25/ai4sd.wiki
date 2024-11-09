@@ -30,7 +30,17 @@ We found some projects that share similar purposes with ArchiDetect, namely:
 
 ### Physical Diagram
 
+![Physical Diagram](https://github.com/user-attachments/assets/42d6f101-79d1-4f72-9fa5-7b345089d73f)
+
+After sprint 0, Nexus was introduced as a component of the AI4SD architecture, which is a source of repositories data. So, the application will retrieve the repository data from Nexus in order to avoid relying on the Github API:
+
+![Physical Diagram 2](https://github.com/user-attachments/assets/7d7f5d77-3418-417b-bafd-8685444d8b6f)
+
+
 ### Sequence Diagram
+
+![Sequence Diagram](https://github.com/user-attachments/assets/76d09087-0ab7-4115-9d20-b06323bdbe32)
+
 
 ## Architecture and design
 
