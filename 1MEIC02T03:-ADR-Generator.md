@@ -72,6 +72,75 @@ In Sprint 0, we developed a basic prototype of the extension for VSCode, capable
    ```
 3. **When prompted, provide the GitHub URL and architectural patterns to generate an ADR.**
 
+### APIs, Formats, and Protocols
+
+### Gemini API
+
+- **Endpoint**: The Gemini API endpoint processes text-based requests to generate content. It is accessed using the `google.generativeai` package.
+  
+- **Configuration**: The `generation_config` dictionary in the script customizes model behavior, including:
+  - `temperature`: Controls the randomness of the output (0.0 to 1.0).
+  - `top_p`: Controls the nucleus sampling (0.0 to 1.0).
+  - `top_k`: Limits the number of highest probability tokens considered for each step.
+  - `max_output_tokens`: Specifies the maximum number of tokens to generate in the output.
+  - `response_mime_type`: Specifies the desired output format, set to `text/plain` in the script.
+
+- **Safety Settings**: The `safety_settings` list defines thresholds for different harmful content categories to ensure safe output from the API. Categories include:
+  - `HARM_CATEGORY_HARASSMENT`
+  - `HARM_CATEGORY_HATE_SPEECH`
+  - `HARM_CATEGORY_SEXUALLY_EXPLICIT`
+  - `HARM_CATEGORY_DANGEROUS_CONTENT`
+  
+  These safety settings help prevent the generation of harmful content.
+
+- **Model**: The script uses the `gemini-1.5-pro` model from the Gemini API, which is configured with the `generation_config` and `safety_settings`.
+
+- **Request Format**: The prompt, including the GitHub URL and architectural patterns, is dynamically generated and sent to the API. The template instructs the model to generate an ADR in markdown format.
+
+- **Response Format**: The API responds with the generated ADR in markdown format, which is then saved to a file named `ADR.md` in the project directory.
+
+---
+
+## Coding Conventions and Guidelines
+
+### Code Structure
+
+- **Modularity**: The script is divided into distinct sections:
+  - **Configuration**: The setup of the `generation_config`, `safety_settings`, and API model.
+  - **Input Handling**: Code that prompts the user for input (GitHub URL and architectural patterns).
+  - **API Request**: The creation of the prompt and sending it to the Gemini API.
+  - **File Handling**: Saving the ADR to a file (`ADR.md`).
+  
+- **Error Handling**: The script uses a `try-except` block around the API call to catch and log errors. This ensures the script doesn't crash unexpectedly and can provide useful error messages to the user.
+  
+- **Documentation**: Each function or section of the code should have docstrings to describe its purpose and behavior. For example, if functions were to be added in the future, each would have a docstring following PEP 257 guidelines.
+
+### Naming Conventions
+
+- **Variables and Functions**: Use **snake_case** for variables and functions. Example: `generation_config`, `safety_settings`.
+- **Classes**: Currently, no classes are defined, but if added, use **PascalCase** for class names.
+- **Constants**: No constants are defined in this script, but if added, use **UPPERCASE**.
+
+### Code Review and Version Control
+
+- **Version Control**: Use Git for version control. Ensure that changes are committed regularly and that branches are used for new features or bug fixes.
+- **Code Reviews**: Code should be reviewed before merging into the main branch to ensure quality and consistency.
+
+### Commit Message Guidelines
+
+- **Clear and Descriptive**: Commit messages should be descriptive of the changes made. Example commit messages:
+  - `feat: Add ADR generation functionality`
+  - `fix: Handle API response errors more gracefully`
+  
+- **Imperative Mood**: Commit messages should use the imperative mood, e.g., "Add", "Fix", "Update".
+
+### Security Considerations
+
+- **API Credentials**: The API key is configured directly in the script via `genai.configure(api_key="YOUR_API_KEY")`. It's recommended to store API keys securely, such as in environment variables, to avoid exposing sensitive data in version control.
+  
+- **Rate Limiting**: The script does not currently handle rate limiting, but this could be added to prevent exceeding the API’s rate limit, especially for bulk operations.
+  
+- **Input Validation**: The script requests user input for the GitHub URL and architectural patterns. It's essential to validate these inputs to ensure they are properly formatted and prevent malicious input or errors from the API.
 
 
 ## Security concerns
