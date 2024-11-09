@@ -13,16 +13,16 @@ For our team, this product represents a game-changing solution in a space curren
 We found some projects that share similar purposes with ArchiDetect, namely:
 
 > **CodeMaat**, an open-source command-line tool, this product uses version control logs to produce data on coupling, complexity and module ownership.
->  * **Pros**: It analyses author contributions, modules that change together (logical coupling) and change rate (churn), and other aspects of development to then offer helpful insight into code quality issues.
->  * **Cons**: It doesn’t detect architectural patterns specifically.
+>  * **Pros**: Analyses author contributions, modules that change together (logical coupling) and change rate (churn), and other aspects of development to then offer helpful insight into code quality issues.
+>  * **Cons**: Doesn’t detect architectural patterns specifically.
 
-> **CodeCharta**, 
->  * **Pros**: 
->  * **Cons**: 
+> **CodeCharta**,  another open-source tool, this time focused on converting software metrics into interactive maps, offers a visualization of the codebase in a 3D cityscape format.
+>  * **Pros**: Helps with code maintainability and highlights large or complex areas that may be candidates for refactoring.
+>  * **Cons**: Doesn’t detect architectural patterns specifically.
 
-> **SonarQube**, 
->  * **Pros**: 
->  * **Cons**: 
+> **SonarQube** flags code issues, such as bugs, vulnerabilities, code smells, and it’s vastly used for continuous code quality and security analysis.
+>  * **Pros**: Supports architectural rule definitions and dependencies, helping to maintain structural quality.
+>  * **Cons**: Focuses only on static analysis of code and rule-based architectural checks, rather than identifying architectural patterns through repository activity and story points like ArchiDetect proposes to do.
 
 ## Domain Analysis
 
