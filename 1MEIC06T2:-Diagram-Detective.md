@@ -12,7 +12,9 @@ This will allow users to quickly identify architectural examples in their diagra
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+Several tools assist in visualising and documenting software architecture. While none fully integrate AI or LLMs for automatic pattern inference, they offer valuable features. The third tool, Enterprise Architect, is the closest to aligning with our project’s goals.
+
+### Structure101 
 
 
 ## Domain Analysis
