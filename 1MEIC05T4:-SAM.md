@@ -141,8 +141,6 @@ We’re grateful for your interest in joining the development of SAM! This page 
 
 ## Contributions
 
-Link to the factsheets of each team and of each team-member. For example:
-
  * [Team 4](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic05t4)
    * [Marco Vilas Boas](https://github.com/marco-vb) (PO)
    * [Miguel Garrido](https://github.com/sirkotal)
