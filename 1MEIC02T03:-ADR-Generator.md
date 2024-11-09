@@ -121,13 +121,9 @@ In Sprint 0, we developed a basic prototype of the extension for VSCode, capable
 
 - **API Credentials**: The API key is currently configured directly in the script via `genai.configure(api_key="YOUR_API_KEY")`. To enhance security, it is recommended to store API keys securely, such as in environment variables, to avoid exposing sensitive data in version control.
 
-- **Rate Limiting**: The script now includes basic rate limiting to prevent exceeding the API’s rate limit, especially during bulk operations. The rate limiting logic ensures that requests are spaced out appropriately, with a maximum of 60 requests per minute (configurable).
+- **Rate Limiting**: The script includes basic rate limiting to prevent exceeding the API’s rate limit, especially during bulk operations. The rate limiting logic ensures that requests are spaced out appropriately, with a maximum of 60 requests per minute (configurable).
 
 - **Input Validation**: The script validates user input for the GitHub URL and architectural patterns to ensure that the inputs are properly formatted. This helps to prevent errors from malformed input and mitigates potential security risks, such as malicious code injection.
-
-
-
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
 ## Quality assurance
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
