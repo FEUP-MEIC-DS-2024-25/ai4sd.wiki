@@ -58,6 +58,21 @@ In Sprint 0, we developed a basic prototype of the extension for VSCode, capable
 3. **Configure API Key**: Store the Gemini API key in a secure location, such as an environment variable:
    ```bash
    export GEMINI_API_KEY="your_api_key_here"  
+   ```
+## Running the Script
+
+1. **Activate the virtual environment:**
+
+   ```bash
+   source env/bin/activate
+   ```
+2. **Run the script**
+   ```bash
+   python script.py
+   ```
+3. **When prompted, provide the GitHub URL and architectural patterns to generate an ADR.**
+
+
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
