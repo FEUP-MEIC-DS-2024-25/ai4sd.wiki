@@ -111,37 +111,22 @@ In Sprint 0, we developed a basic prototype of the extension for VSCode, capable
   
 - **Error Handling**: The script uses a `try-except` block around the API call to catch and log errors. This ensures the script doesn't crash unexpectedly and can provide useful error messages to the user.
   
-- **Documentation**: Each function or section of the code should have docstrings to describe its purpose and behavior. For example, if functions were to be added in the future, each would have a docstring following PEP 257 guidelines.
+- **Documentation**: Each function or section of the code has comments to describe its purpose and behavior.
 
 ### Naming Conventions
 
 - **Variables and Functions**: Use **snake_case** for variables and functions. Example: `generation_config`, `safety_settings`.
-- **Classes**: Currently, no classes are defined, but if added, use **PascalCase** for class names.
-- **Constants**: No constants are defined in this script, but if added, use **UPPERCASE**.
-
-### Code Review and Version Control
-
-- **Version Control**: Use Git for version control. Ensure that changes are committed regularly and that branches are used for new features or bug fixes.
-- **Code Reviews**: Code should be reviewed before merging into the main branch to ensure quality and consistency.
-
-### Commit Message Guidelines
-
-- **Clear and Descriptive**: Commit messages should be descriptive of the changes made. Example commit messages:
-  - `feat: Add ADR generation functionality`
-  - `fix: Handle API response errors more gracefully`
-  
-- **Imperative Mood**: Commit messages should use the imperative mood, e.g., "Add", "Fix", "Update".
-
-### Security Considerations
-
-- **API Credentials**: The API key is configured directly in the script via `genai.configure(api_key="YOUR_API_KEY")`. It's recommended to store API keys securely, such as in environment variables, to avoid exposing sensitive data in version control.
-  
-- **Rate Limiting**: The script does not currently handle rate limiting, but this could be added to prevent exceeding the API’s rate limit, especially for bulk operations.
-  
-- **Input Validation**: The script requests user input for the GitHub URL and architectural patterns. It's essential to validate these inputs to ensure they are properly formatted and prevent malicious input or errors from the API.
-
 
 ## Security concerns
+
+- **API Credentials**: The API key is currently configured directly in the script via `genai.configure(api_key="YOUR_API_KEY")`. To enhance security, it is recommended to store API keys securely, such as in environment variables, to avoid exposing sensitive data in version control.
+
+- **Rate Limiting**: The script now includes basic rate limiting to prevent exceeding the API’s rate limit, especially during bulk operations. The rate limiting logic ensures that requests are spaced out appropriately, with a maximum of 60 requests per minute (configurable).
+
+- **Input Validation**: The script validates user input for the GitHub URL and architectural patterns to ensure that the inputs are properly formatted. This helps to prevent errors from malformed input and mitigates potential security risks, such as malicious code injection.
+
+
+
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
 ## Quality assurance
