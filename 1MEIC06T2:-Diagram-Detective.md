@@ -39,7 +39,7 @@ Several tools assist in visualising and documenting software architecture. While
 
 ## Domain Analysis
 
-In the domain diagram below, we identify the main entities that are part of our system and their relationships.
+In the **domain diagram** below, we identify the main entities that are part of our system and their relationships.
 
 ![Domain diagram](https://github.com/user-attachments/assets/3fe8955a-2603-439d-bec8-967319e5d96e)
 
@@ -50,7 +50,7 @@ In the domain diagram below, we identify the main entities that are part of our 
 * **Pattern**: Represents architectural patterns inferred by the LLM, with associations to practical examples.  
 * **Image**: Images that the user can submit directly or that are contained in a repository for analysis.
 
-The sequence diagram of the main functionality of our system is presented below: detecting architectural patterns from diagram images. In this case, the user provides a repository for the system.
+The **sequence diagram** of the main functionality of our system is presented below: detecting architectural patterns from diagram images. In this case, the user provides a repository for the system.
 
 ![Sequence diagram](https://github.com/user-attachments/assets/8938617c-a815-4c22-a023-0968df201ff4)
 
