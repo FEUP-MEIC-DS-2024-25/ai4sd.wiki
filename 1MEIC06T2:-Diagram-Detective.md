@@ -26,7 +26,11 @@ Several tools assist in visualising and documenting software architecture. While
 
 ### Enterprise Architect
 
-* Pros: * Offers a wide range of features for UML modelling, including class diagrams, sequence diagrams, component diagrams, and other architectural diagrams. 
+**Pros**: 
+* Offers a wide range of features for UML modelling, including class diagrams, sequence diagrams, component diagrams, and other architectural diagrams. 
+* Has good capabilities for generating automatic documentation from diagrams.
+* Allows dependency analysis and generates detailed reports on system design.
+* Supports the identification of architectural patterns such as MVC, service layer, and other well-known design patterns.
 
 
 ## Domain Analysis
