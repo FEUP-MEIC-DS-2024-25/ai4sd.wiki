@@ -61,13 +61,13 @@ As the project grows, we could improve it by using cloud-based services (e.g. Go
 
 ![Architecture](https://github.com/user-attachments/assets/c7479044-1245-4746-834f-e5b4e1b97998)
 
-<!---
-
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+* **Django** for web development, chosen for its robust framework and easy handling.
+* **Gemini API** for interpreting User Stories, providing NLP processing for our project.
+* **RAG** to enhance tests with knowledge retrieval, and improve the accuracy of the acceptance tests generated, making sure that they align with the user requirements.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+**Prototype Implementation (Sprint 0):** During this sprint, we built a simplified version in order to validate the core transformation process. We used Django and Gemini to be able to send a request and receive the corresponding response, that majorly aligns with the requirements.
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
@@ -91,8 +91,6 @@ Explain how to use your tool from an user standpoint. This can include short vid
 Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
 
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
-
--->
 
 ## Contributions
 
