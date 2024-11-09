@@ -62,6 +62,20 @@ Describe the architecture and design of the tool. Use component/deployment diagr
 Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
 Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
+![DS_diagrama](https://github.com/user-attachments/assets/ee37af7f-1d55-4910-b654-0d7ce79e143b)
+
+* **Frontend**: This container is responsible for providing a client interface, handling user interactions, communicating the backend API and is composed of 4 components: 
+    * **ChatPage.js**: Chat page initializes and is composed by Chat.js and Input.js
+    * **Chat.js**: Chat component is responsible for rendering user and server responses
+    * **Input.js**: Input component is responsible for rendering input box and sending user inputs to the backend
+    * **Home.js**: Home page component contains informations regarding our AI assistant
+* **Backend**: This container is responsible for business logic, data management and handling integrations with third-party services like Gemini or other microservices. It is composed of 4 components:
+    * **models.py**: This component is responsible for defining the data models.
+    * **model_setup.py**: This component is reponsible for providing gemini with the necessary prompts to prepare it to provide the best possible responses.
+    * **urls.py**: This component is responsible for routing the urls to the correct views.
+    * **views.py**: This component contains the logic and handles requests and responses.
+* **DB**: This container is responsible for storing Chats.
+
 
 ## Technologies
 
