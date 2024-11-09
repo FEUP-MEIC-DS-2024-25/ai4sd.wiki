@@ -30,6 +30,10 @@ In the domain diagram below, we identify the main entities that are part of our 
 **Pattern**: Represents architectural patterns inferred by the LLM, with associations to practical examples.  
 **Image**: Images that the user can submit directly or that are contained in a repository for analysis.
 
+The sequence diagram of the main functionality of our system is presented below: detecting architectural patterns from diagram images. In this case, the user provides a repository for the system.
+
+![Sequence diagram](https://github.com/user-attachments/assets/8938617c-a815-4c22-a023-0968df201ff4)
+
 
 ## Architecture and design
 
