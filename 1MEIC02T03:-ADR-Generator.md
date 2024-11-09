@@ -72,7 +72,7 @@ In Sprint 0, we developed a basic prototype of the extension for VSCode, capable
    ```
 3. **When prompted, provide the GitHub URL and architectural patterns to generate an ADR.**
 
-### APIs, Formats, and Protocols
+## APIs, Formats, and Protocols
 
 ### Gemini API
 
