@@ -99,8 +99,6 @@ In Sprint 0, we developed a basic prototype of the extension for VSCode, capable
 
 - **Response Format**: The API responds with the generated ADR in markdown format, which is then saved to a file named `ADR.md` in the project directory.
 
----
-
 ### Coding Conventions and Guidelines
 
 ### Code Structure
