@@ -99,6 +99,16 @@ The language chosen for the frontend was **TypeScript**, for multiple reasons:
 * It is easier to maintain and scale when compared to other common frontend languages;
 * With a large community in frontend development, TypeScript offers ample resources to assist in development.
 
+## Prototype Overview
+
+In Sprint 0, we implemented a **fully functional transversal prototype** that not only validated our technology choices but also highlighted potential challenges for the future and the level of effort required to address them, such as the complexities of accessing private GitHub repositories and the effort required for handling authentication and permissions. 
+
+The prototype **automatically detects** the repository the user has open in VSCode, fetches the **Python files from the remote** main branch, and sends them to Gemini for analysis. This functionality is exposed via an API, which is called by the frontend when the user requests it through the **command palette**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
+
+# TODO: GIF
+
+The code for our [frontend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_FrontEnd) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) are available on FEUP-MEIC-DS-2024-25 repositories.
+
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
