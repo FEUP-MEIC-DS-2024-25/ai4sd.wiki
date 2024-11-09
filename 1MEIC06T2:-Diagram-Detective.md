@@ -16,6 +16,20 @@ Several tools assist in visualising and documenting software architecture. While
 
 ### Structure101 
 
+* **Pros:** Focused on visualising code dependencies and architectural structure, allowing teams to have a clear view of dependencies and potential areas for refactoring.
+* **Cons:** Does not offer analysis or automatic inference of architectural patterns and does not integrate LLMs for detailed or interactive explanations. Lacks support for images or architectural diagrams.
+
+### PlantUML
+
+* **Pros:** Allows the creation of UML diagrams from text, assisting in the development of architectural and software structure diagrams.
+* **Cons:** Does not perform inferences or analyses on the created diagrams. It is purely a visualisation tool without AI integration for interpreting or explaining patterns.
+
+### Enterprise Architect
+
+* Pros:
+1. Offers a wide range of features for UML modelling, including class diagrams, sequence diagrams, component diagrams, and other architectural diagrams.
+2. 
+
 
 ## Domain Analysis
 
