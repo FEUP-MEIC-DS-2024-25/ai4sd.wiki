@@ -26,7 +26,11 @@ We found some projects that share similar purposes with ArchiDetect, namely:
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+> Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+
+* Physical Diagram
+
+* Sequence Diagram
 
 ## Architecture and design
 
