@@ -32,10 +32,7 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ![Architecture and design](https://github.com/user-attachments/assets/2b876c02-cc51-4570-a972-c688d31e5094)
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
-
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+To create the prototype as fast as possible, we developed it with the backend logic glued with the VSCode extension user interface. Still, we intend to change it to be separated in order to adapt to a microservices format.
 
 ## Technologies
 
