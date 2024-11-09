@@ -43,12 +43,12 @@ In the domain diagram below, we identify the main entities that are part of our 
 
 ![Domain diagram](https://github.com/user-attachments/assets/3fe8955a-2603-439d-bec8-967319e5d96e)
 
-**User**: Represents the person who interacts with the tool, submitting images or repositories for analysis.  
-**Repository**: A software repository that contains images and other relevant visual information for analysis.  
-**Chat**: A communication channel between the user and the language model for conversations and inquiries about results.  
-**Large Language Model**: The language model that analyses repositories and images, inferring architectural patterns and answering questions.  
-**Pattern**: Represents architectural patterns inferred by the LLM, with associations to practical examples.  
-**Image**: Images that the user can submit directly or that are contained in a repository for analysis.
+* **User**: Represents the person who interacts with the tool, submitting images or repositories for analysis.  
+* **Repository**: A software repository that contains images and other relevant visual information for analysis.  
+* **Chat**: A communication channel between the user and the language model for conversations and inquiries about results.  
+* **Large Language Model**: The language model that analyses repositories and images, inferring architectural patterns and answering questions.  
+* **Pattern**: Represents architectural patterns inferred by the LLM, with associations to practical examples.  
+* **Image**: Images that the user can submit directly or that are contained in a repository for analysis.
 
 The sequence diagram of the main functionality of our system is presented below: detecting architectural patterns from diagram images. In this case, the user provides a repository for the system.
 
