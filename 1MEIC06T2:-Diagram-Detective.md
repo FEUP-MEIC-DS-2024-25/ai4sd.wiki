@@ -62,6 +62,7 @@ Describe the architecture and design of the tool. Use component/deployment diagr
 Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
 Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
+
 ## Technologies
 
 Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
@@ -72,6 +73,8 @@ Explain the prototype or base implementation that you have implemented in Sprint
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
 Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+
+![DS_diagrama](https://github.com/user-attachments/assets/ee37af7f-1d55-4910-b654-0d7ce79e143b)
 
 Describe coding conventions and other guidelines adopted by the team(s).
 
