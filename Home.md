@@ -28,6 +28,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * [1MEIC02T1: CAVE (Code Architecture Visualization Engine](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T01:-CAVE-(Code-Architecture-Visualization-Engine))
   * [1MEIC02T2: SARA](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T02:-SARA)
   * [1MEIC02T4: Archy](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC02T04:-Archy)
+  * [1MEIC06T1: ArchiDetect](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T1:-ArchiDetect)
   * [1MEIC06T2: Diagram Detective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T2:-Diagram-Detective)
   * [1MEIC06T4: PatternPartner](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner)
 * AI for Coding and Refactoring, or something else related. Supervised by Ademar Aguiar. Classes 1MEIC05 and 1MEIC08.  
