@@ -75,11 +75,11 @@ As the project grows, we could improve it by using cloud-based services (e.g. Go
 1. Clone the repository and navigate to the `story2test` folder.
 2. Dependencies:
 
-`Django==5.1.2`
-
-`djangorestframework==3.15.2`
-
-`google-generativeai==0.8.3`
+```
+Django==5.1.2
+djangorestframework==3.15.2
+google-generativeai==0.8.3
+```
   
 3. Run the project with:
 `python manage.py runserver`
@@ -112,9 +112,11 @@ Explain how to use your tool from an user standpoint. This can include short vid
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
+To contribute to **Story2Test**, developers should have a basic knowledge in Django, Python and API handling.
 
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+Create a branch for version control and commit your changes with clear messages.
+
+After that, create a Pull Request in order to merge your changes to the project and help us grow.
 
 ## Contributions
 
