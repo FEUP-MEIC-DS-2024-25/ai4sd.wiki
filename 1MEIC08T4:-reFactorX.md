@@ -122,20 +122,18 @@ Once everything is set up, open this project in VS Code and install dependencies
 npm install
 ```
 
-Now, start the extension in development mode by pressing `F5` or running the command **Start Debugging**. This will open a new VS Code window with the extension loaded.
+Now run the extension by pressing `F5` or by running the command `Start Debugging`.
 
-To set up your Gemini API key:
+It should open a new vscode window with the extension running.
 
-1. Open the command palette with `Ctrl+Shift+P`.
-2. Type **Preferences: Open Settings (UI)** and open the settings.
-3. Search for **Gemini: Api Key** and enter your API key.
+Open the command palette by pressing `Ctrl+Shift+P` and type `Preferences: Open Settings (UI)`. In the settings window, search for `Gemini: Api Key` and set your Gemini API key there.
 
-You can test the extension by opening the command palette, typing **reFactorX:**, and running any of the available commands.
+Now test the extension by opening the command palette and typing `reFactorX:` and run one of the commands.
 
-**Note**: If an `out` folder is not created when you start the extension, you may need to compile the TypeScript files manually by running:
-```bash
-tsc
-```
+Note: If a `out` folder is not created when you run the extension, you might need to run the command `tsc` in the terminal to compile the typescript files before running it.
+
+### Coding Conventions
+**Constants**: Constants are defined with `const` and in uppercase (e.g., `CODE_LABEL`, `REVIEW_LABEL`), which aligns with best practices.
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
@@ -145,13 +143,11 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+The extension is not currently published, so the only way to use it is by cloning and building it.
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+Simply clone the repository, take a look at the issues in the scrum board and follow the documentation in this wiki to familiarize yourself.
 
 ## Contributions
 
