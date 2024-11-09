@@ -75,9 +75,29 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+For the development of SARA, we made several key technology choices to ensure a streamlined, user-friendly, and scalable solution for analyzing architectural patterns in software repositories.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+### GitHub API Integration
+
+We used the **GitHub API** to fetch repository Python files by developing SARA as a **GitHub App**. This approach offers fine-tuned access control over repositories, allowing us to make API requests attributed to the app, rather than requiring users to share private access tokens. By authenticating as an app installation, SARA can access resources owned by the user or organization where it's installed. This makes it ideal for automation workflows, like ours, that don’t require user input.
+
+### Gemini API for Architecture Analysis
+
+The **Gemini API** was used to analyse the contents of Python files and generate a detailed description of the architectural patterns detected in each code section. Although we had multiple AI models to choose from, such as OpenAI and VertexAI, we decided on Gemini due to its comprehensive and easy-to-understand documentation, which simplified the integration process. Additionally, Gemini's higher prompt token limit allowed us to upload larger code files without hitting rate limits. We also took into consideration the free plans available and the client recommendation, making Gemini the adequate choice for the magnitude of this initial prototype. In the future we might add OpenAI and let the users choose which LLM to use.
+
+### Backend with Flask
+
+For the backend, we considered several technologies, including Flask, FastAPI, and Django. Since this is a small project and only requires a functional API to support the VSCode extension, Django was ruled out due to its complexity, which would be excessive for the project’s needs. This left us with two remaining options: Flask and FastAPI. While FastAPI is designed for high-concurrency tasks and generally offers better performance, we chose **Flask** because it has a lower learning curve, is easier to use, and our project has low concurrency requirements.
+
+### Frontend with VSCode Extension
+
+For the frontend, we chose to develop SARA as a **VSCode extension**. This decision was driven by two main factors: ease of accessibility for users, who can get architectural insights directly in their workplace without switching to external applications, and easier access to code within VSCode. By embedding the app inside VSCode, we can access both the user’s GitHub repository and the code they’re actively working on.
+
+The language chosen for the frontend was **TypeScript**, for multiple reasons:
+* The VSCode API itself is written in TypeScript, ensuring smoother integration;
+* TypeScript catches type-related errors before compilation, unlike JavaScript, while still granting access to its vast library;
+* It is easier to maintain and scale when compared to other common frontend languages;
+* With a large community in frontend development, TypeScript offers ample resources to assist in development.
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
