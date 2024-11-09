@@ -40,35 +40,102 @@ It’s like having a refactoring mentor built right into your editor.
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
-
+### high-level class diagram
 ![image](https://github.com/user-attachments/assets/727b7653-b1a0-4593-ad4e-76a7cfa79f0c)
 
-
+### Activity Diagram
 ![image](https://github.com/user-attachments/assets/8c78a693-1757-4eae-8e45-fca06a86a2af)
-
 
 ## Architecture and design
 
 ![image](https://github.com/user-attachments/assets/aff4ebbe-bb7d-44e3-a453-6dedbb483e63)
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+### Current Architecture
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+The tool is built around a three-component architecture, as illustrated in the diagram:
+
+1. **VS Code Extension (JavaScript)**:
+   - **Role**: This component serves as the user-facing part of the tool. It allows the user to interact directly with the functionality through commands within VS Code. When a user selects code to analyze, the extension captures this input and sends it to the backend for processing.
+   - **Communication**: The VS Code Extension sends commands to the backend via HTTP requests.
+
+2. **reFactorX Backend (TypeScript)**:
+   - **Role**: This TypeScript-based backend is responsible for preparing and formatting the code selections for the AI system. It collects code snippets, constructs prompts, and manages API calls to the Gemini AI system. Additionally, it handles API keys, error processing, and prompt adjustments to ensure high-quality outputs from the AI.
+   - **Communication**: The backend receives commands from the VS Code Extension and, using HTTP with a private API key, sends requests to the Gemini AI API.
+
+3. **Gemini API (Software System)**:
+   - **Role**: This is an external AI service hosted by Google, responsible for generating code reviews, comments, and metrics based on the prompts. It takes a processed prompt from the backend and returns relevant outputs for code analysis and improvement.
+   - **Communication**: The backend calls the Gemini API via HTTP and processes the AI’s responses to pass them back to the VS Code Extension for display to the user.
+
+### Design Justifications
+
+The design is set up in a modular way, splitting user interaction, backend processing, and AI generation. This keeps things flexible and scalable. The TypeScript backend acts as a central hub, making it easy to add support for other APIs down the line, so the tool can grow as needed. Plus, the VS Code Extension has a simple, lightweight interface that makes it easy for users, while the backend handles all the heavy lifting.
+
+Overall, the architecture supports current needs effectively while laying the groundwork for potential future enhancements, making it robust and well-suited for scaling.
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+### Main Technologies, Languages, and Frameworks Used
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+1. **VS Code Extension API** (JavaScript)
+   - **Description**: This is used to create the VS Code extension, allowing users to interact directly within the editor to generate code comments and reviews.
+   - **Client Restriction**: Yes. The client required the solution to integrate directly with VS Code to streamline the developer workflow.
+   - **Justification**: Using the VS Code API is essential for building commands that can be triggered within the editor. This allows seamless interaction for code review and commenting, directly improving the user experience.
+
+2. **TypeScript (Backend Processing in reFactorX)** 
+   - **Description**: TypeScript is used for building the backend logic that processes code selections, builds prompts, and interacts with the Gemini AI API.
+   - **Client Restriction**: No. TypeScript was chosen for its type safety and improved maintainability.
+   - **Justification**: TypeScript ensures more robust code by reducing runtime errors through static type-checking. It also improves developer productivity with features like autocompletion and better error detection, which are essential for backend logic that handles API responses and data transformation.
+
+3. **Google Gemini API** 
+   - **Description**: Google’s Gemini API, accessed via the Google Generative AI SDK, provides the AI-powered text generation capabilities for creating code comments and reviews.
+   - **Client Restriction**: Yes. The client specified the use of Gemini API for its advanced generative capabilities and integration with Google AI Studio.
+   - **Justification**: Gemini API provides state-of-the-art generative text processing, which is critical for generating meaningful and contextually accurate code comments and reviews. It simplifies the implementation of AI-driven features by offering pre-trained models suitable for code understanding and improvement tasks.
+
+### Prototype Implementation (Sprint 0)
+
+In Sprint 0, the main focus was to develop a proof-of-concept to demonstrate the workflow of code review and comment generation within VS Code. The prototype involved setting up the core functionality of the extension, including:
+
+- Basic VS Code command setup to capture selected code.
+- Backend prompt-building logic for the Gemini API.
+- Initial integration with Gemini API to fetch generative responses.
+
+This prototype proved the feasibility of the integration and clarified the requirements for handling API responses, error handling, and user interaction. It also highlighted the need for further refinement of prompt-building and response formatting. This early stage helped shape subsequent sprints, establishing a foundation for a more robust backend and user-friendly experience.
 
 ##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+This guide provides an overview for new developers on setting up, running, and contributing to the project. Follow these steps to get the development environment up and running, understand the coding conventions, and get familiar with the APIs and tools used.
 
-Describe coding conventions and other guidelines adopted by the team(s).
+### Running the Project
+
+To get started, make sure you have the following installed:
+
+- [Node.js](https://nodejs.org/pt)
+- [VS Code](https://code.visualstudio.com/)
+
+You may also need TypeScript. To install it, run:
+```bash
+npm install -g typescript
+```
+
+Once everything is set up, open this project in VS Code and install dependencies:
+```bash
+npm install
+```
+
+Now, start the extension in development mode by pressing `F5` or running the command **Start Debugging**. This will open a new VS Code window with the extension loaded.
+
+To set up your Gemini API key:
+
+1. Open the command palette with `Ctrl+Shift+P`.
+2. Type **Preferences: Open Settings (UI)** and open the settings.
+3. Search for **Gemini: Api Key** and enter your API key.
+
+You can test the extension by opening the command palette, typing **reFactorX:**, and running any of the available commands.
+
+**Note**: If an `out` folder is not created when you start the extension, you may need to compile the TypeScript files manually by running:
+```bash
+tsc
+```
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
@@ -87,8 +154,6 @@ Explain what a new developer should know in order to develop the tool, including
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
 ## Contributions
-
-Link to the factsheets of each team and of each team-member. For example:
 
  * [Team 4](https://github.com/FEUP-MEIC-DS-2024-25/T08_G04)
    * [João Coelho](https://github.com/Jcoelho13) (PO)
