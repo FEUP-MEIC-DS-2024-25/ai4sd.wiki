@@ -59,7 +59,7 @@ In Sprint 0, we developed a basic prototype of the extension for VSCode, capable
    ```bash
    export GEMINI_API_KEY="your_api_key_here"  
    ```
-## Running the Script
+### Running the Script
 
 1. **Activate the virtual environment:**
 
