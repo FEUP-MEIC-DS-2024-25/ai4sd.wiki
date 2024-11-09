@@ -88,8 +88,6 @@ Explain what a new developer to the project should know in order to develop the 
 
 Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 
-![DS_diagrama](https://github.com/user-attachments/assets/ee37af7f-1d55-4910-b654-0d7ce79e143b)
-
 Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
