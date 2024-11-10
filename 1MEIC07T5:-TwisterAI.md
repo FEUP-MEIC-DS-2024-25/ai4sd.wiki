@@ -36,7 +36,7 @@ There are several existing tools used for mutation testing, some of the most not
 
 ### Class Diagram
 
-![TwisterAI UML class](https://github.com/user-attachments/assets/ab7dd6d0-a720-4469-aec7-7e73d2c6a8d2)
+![TwisterAI UML class](https://github.com/user-attachments/assets/91552947-da7f-479b-b227-9c5502ddddef)
 
 ### Sequence Diagram
 
@@ -44,10 +44,15 @@ There are several existing tools used for mutation testing, some of the most not
 
 ## Architecture and design
 
-*Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.*
+![TwisterAI Component Diagram](https://github.com/user-attachments/assets/9188d283-a39d-452f-aa11-d3f72c491898)
 
-*Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.*
+This tool is built around three components: **WebApp**, which is the front-end, **Mutation testing tool**, which (for now) is one of Mutmut (for Python) and Stryker (for JavaScript), and **Gemini** which is an AI that will be used to choose the most pertinent mutation tests.
+
+### Risks and choices
+
+- **Risks**: Using external tools like Gemini poses a risk, since we are relying on the reliability and up-time of other services.
+
+- **Key Choices**: We chose Python and JavaScript as the first languages to implement, since they are widely used and it felt easy enough to make a prototype from them and prove our concept.
 
 ## Technologies
 
@@ -59,7 +64,11 @@ We used NodeJs as our environment in JavaScript and Stryker was the tool chosen 
 
 To ensure a good understanding of our product, we designed mockups using Figma, since this is a complete and easy to use tool that also allows us to make prototypes to navigate between different pages.
 
-*Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.*
+### Prototype from Sprint 0
+
+Sprint 0 served as a proof-of-concept phase, and we were able to generate mutation tests for Python and JavaScript. We did mockups for the frontend, allowing us to think about the user interaction with the product and how everything will fit together.
+
+![image](https://github.com/user-attachments/assets/6cc136c5-e3c8-4ab8-bb7d-fd7a29a2a8be)
 
 ##  Development guide
 *Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.*
@@ -76,7 +85,7 @@ Some people may be working on confidential code, so it's important to make sure 
 
 ## How to use
 
-*Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).*
+Since we don't have an implementation for the frontend yet, you can't use our product yet.
 
 ## How to contribute
 
