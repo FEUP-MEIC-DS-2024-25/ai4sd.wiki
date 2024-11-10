@@ -12,7 +12,7 @@ In recent years, to address this issue, software engineers have increasingly tur
 
 With these problems in mind, we’ve developed SARA, the Software Architectural Repository Analyzer. Available as a VSCode extension, SARA uses Generative AI (such as GPT, Gemini, etc.) to analyze your code directly from your remote repository and deliver a report on the existing architecture.
 
-SARA focuses on accessibility by integrating directly into your code environment, a valuable feature for us developers. Our product vision states:
+SARA focuses on accessibility by integrating directly into your code environment, which is a valuable feature for us developers. Our product vision states:
 
 > A quick, on-the-go tool with easy access, helping you understand the architectural patterns in your code.
 
@@ -64,7 +64,7 @@ As can be seen, most common tools, although offering rich features and different
 
 ## Domain Analysis
 
-This domain analysis aims to provide a clear understanding of the system's core concepts and their interactions within SARA's final product. Further details on the current project state are outlined in the next section. In this context, _Nexus_ refers to a database that collects GitHub repositories, and _Ultron_ refers to the LLM chosen by the user in the front end.
+This domain analysis aims to provide a clear understanding of the system's core concepts and their interactions within SARA's final product. Further details on the current project state are outlined in the next section. In this context, _Nexus_ refers to a database that collects GitHub repositories, and _Ultron_ refers to the LLM chosen by the user in the front end. For the cases where _Ultron_ is not referred, the LLMs the user may choose are for now assumed to be only two, ChatGPT and Gemini.
 
 ### Domain Model
 
