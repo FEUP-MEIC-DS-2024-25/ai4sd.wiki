@@ -10,7 +10,7 @@ This task can be quite challenging, especially when developers do not have compl
 
 In recent years, to address this issue, software engineers have increasingly turned to AI to help interpret their projects, as it saves time and can provide a helpful, though not always precise or correct, starting point for the team. However, it can be a hassle to switch between different tools just to get these answers, especially when they may not be the most specialized AIs for addressing this question.
 
-With these problems in mind, we’ve developed SARA, the Software Architectural Repository Analyzer. Available as a VSCode extension, SARA uses Generative AI (such as GPT, Gemini, etc.) to analyze your code directly from your remote repository and deliver a report on the existing architecture.
+With these problems in mind, we’ve developed SARA, the Software Architecture Repository Analyzer. Available as a VSCode extension, SARA uses Generative AI (such as GPT, Gemini, etc.) to analyze your code directly from your remote repository and deliver a report on the existing architecture.
 
 SARA focuses on accessibility by integrating directly into your code environment, which is a valuable feature for us developers. Our product vision states:
 
@@ -162,10 +162,10 @@ To run the frontend, open the frontend project in a new VSCode window and press 
 
 Link to the factsheets of each team and of each team-member. For example:
 
- * [Team 2](factsheets/team2.md)
-   * [João Fernandes](factsheets/john_doe.md) (PO)
-   * [Igor Andrade](factsheets/jane_doe.md)
-   * [Mª Rita Lopes](factsheets/richard_doe.md) (SM)
-   * [João Sequeira](factsheets/jane_doe.md)
-   * [Henrique Silva](factsheets/jane_doe.md)
+ * [Team 2](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic02t2)
+   * [João Fernandes](https://github.com/JocaFerna) (PO)
+   * [Igor Andrade](https://github.com/IgorAndrade10)
+   * [Mª Rita Lopes](https://github.com/MRita443) (SM)
+   * [João Sequeira](https://github.com/SequeiraJay)
+   * [Henrique Silva](https://github.com/hfuturo)
 
