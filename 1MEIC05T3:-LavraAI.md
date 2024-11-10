@@ -131,12 +131,6 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
 
-## How to contribute
-
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
-
 <!--
 ## Contributions
 
