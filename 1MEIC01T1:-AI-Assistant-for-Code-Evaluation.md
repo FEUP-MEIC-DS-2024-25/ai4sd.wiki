@@ -39,7 +39,7 @@ Enforced by the Stakeholders as the AI platform they wanted because this it is m
 ### Prototype
 In Sprint 0, our prototype can request an evaluation of a code submitted using Python to make a request to the Gemini component which responds with the evaluation.
 This setup was a proof of concept for the actual process of submitting the code, sending the evaluation request to the AI which in turn sends the responses.
-The desired frontend was designed with [Figma](https://www.figma.com/design/ohElEcxnGY8rNo1kXovZz2/DS-Design-Guidelines?node-id=0-1&t=Ub9Oj4lMrga5junc-1). 
+The desired frontend was designed with [Figma](https://www.figma.com/design/ojyqfgpIt4AnG2ooFhVhZR/Untitled?node-id=0-1&t=1bORrtfybL3r3Nte-1). 
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
