@@ -38,8 +38,9 @@ Identify potential security vulnerabilities classes and explain what the team ha
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
 
 # How to use
-[THIS WILL BE DONE BEFORE THE PRESENTATION]
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+![Evaluations](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot1.gif)
+![Suggestions](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot2.gif)
+![Chatting](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot3.gif)
 
 # How to contribute
 Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment.
