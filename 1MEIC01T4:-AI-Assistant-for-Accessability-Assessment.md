@@ -1,4 +1,4 @@
-The goal of the project is to create an AI-powered assistant that ensures web applications are accessible and user-friendly for people with various impairments, following best practices for accessibility and usability. 
+This project aims to develop an AI-powered assistant designed to ensure that software is accessible, inclusive and user-friendly for individuals with several disabilities. By following the best practices for accessibility and usability, the assistant will guide developers in ensuring that applications meet the needs of users with visual, hearing, motor, and cognitive impairments, among others.
 
 ## Vision
 
