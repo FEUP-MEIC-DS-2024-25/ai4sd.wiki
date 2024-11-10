@@ -20,10 +20,26 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+The prototype is able to generate a vulnerabilities report on one file with code in any language.
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+To use the prototype, the user uploads the file via the command line and then chooses if it wants to run the analysis offline, which is more secure and free but slower, or online, which is faster. After that it receives a report in markdown.
+
+The system runs inside a docker container, where:
+ - there is the Prompt Engine, that receives the file, ask the user for online or offline analysis and sends the code to the appropriate subsystem.
+ - Ollama is used, a program that makes it easier to run large language models locally, and the llama3.1 model, for offline analysis.
+Also the Prompt Engine communicates with the Gemini API, for online analysis.
+
+This can be viewed in the following diagrams:
+
+![Component Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T05_G01/raw/master/diagrams/component.svg)
+
+The most difficult decision the team made, was to decide which AI systems/models would be used. By now it uses 2 different models for the same task, but they bring different advantages and are targeted at different types of users.
+
+The main disadvantages of the current system are:
+ - the only way to interact with it is through the command line
+ - it doesn't use the GPU to run the LLM locally, which makes the offline analysis really slow.
+
+This system needs an easier integration with external systems. To solve that an API will be created, so, in the future, the architecture must reflect that.
 
 ## Technologies
 
