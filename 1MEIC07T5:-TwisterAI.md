@@ -68,6 +68,7 @@ To ensure a good understanding of our product, we designed mockups using Figma, 
 
 Sprint 0 served as a proof-of-concept phase, and we were able to generate mutation tests for Python and JavaScript. We did mockups for the frontend, allowing us to think about the user interaction with the product and how everything will fit together.
 
+The following image is one of our mockups:<br>
 ![image](https://github.com/user-attachments/assets/6cc136c5-e3c8-4ab8-bb7d-fd7a29a2a8be)
 
 ##  Development guide
