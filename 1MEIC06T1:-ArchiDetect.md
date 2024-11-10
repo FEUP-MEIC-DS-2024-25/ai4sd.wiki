@@ -26,8 +26,6 @@ We found some projects that share similar purposes with ArchiDetect, namely:
 
 ## Domain Analysis
 
-> Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
-
 ### Physical Diagram
 
 ![Physical Diagram](https://github.com/user-attachments/assets/42d6f101-79d1-4f72-9fa5-7b345089d73f)
