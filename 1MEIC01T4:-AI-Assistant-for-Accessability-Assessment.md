@@ -26,6 +26,16 @@ When planning the development of the AI-powered accessibility assistant, we iden
 
 For this project, we chose TypeScript for its type safety and improved tooling, paired with Node.js as the runtime environment. We’re building the VSCode extension using the VSCode API and managing it with VSCE for easy publishing. Git is used for version control, ensuring smooth collaboration, and Docker helps maintain consistent development environments. Finally, Gemini is used for visual testing to catch any UI issues early.
 
+## Prototype Overview
+
+In Sprint 0, we developed two prototypes that show the main features we plan to implement. Both prototypes include a chat interface and a colorblind-friendly palette generator.
+
+The first prototype provides a complete accessibility evaluation, assessing the software's usability across multiple impairments, including colorblindness, blindness, deafness, and reduced mobility.
+
+The second prototype shows an interactive chat box, where developers can ask accessibility-related questions, such as whether their software includes captions for audio content.
+
+Additionally, both prototypes feature a colorblind-friendly palette generator, designed to assist developers in creating accessible color schemes. A developer can specify the number of colors, the type of colorblindness to customize the palette for, and input brand colors. The tool then generates a customized palette that ensures better accessibility for users with color vision deficiencies.
+
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
