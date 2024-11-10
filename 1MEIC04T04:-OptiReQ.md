@@ -33,13 +33,10 @@ DOORS Next is a widely-used tool for managing requirements, enabling teams to ca
  
 ## Architecture and design
 
-### Theme, Epics, etc...
-[AI Assistant Documentation - Opti Req](https://docs.google.com/document/d/1IFn9727xc2GZtxbQSV1H5NyTaCZg2iPnVn36GkB6FWk/edit?usp=sharing)
-
 <img src="https://github.com/user-attachments/assets/d183f76c-bac3-4e5c-81ee-2286f6864ba0" alt="diagram" width="500"/>
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different.  
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement. 
+### Theme, Epics, etc...
+[AI Assistant Documentation - Opti Req](https://docs.google.com/document/d/1IFn9727xc2GZtxbQSV1H5NyTaCZg2iPnVn36GkB6FWk/edit?usp=sharing)
  
 ## Technologies 
  
