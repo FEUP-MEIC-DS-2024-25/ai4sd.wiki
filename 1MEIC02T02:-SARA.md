@@ -68,6 +68,10 @@ This domain analysis aims to provide a clear understanding of the system's core 
 
 ### Domain Model
 
+![image](https://github.com/user-attachments/assets/366f49fb-39d6-47a4-9390-45ec5294631d)
+
+This diagram outlines SARA's core components: the frontend VS Code extension, the backend API, and various backend services including a Small Language Model, a file retrieval system, and integration with external APIs.
+
 ### Sequence Diagram
 
 ![image](https://github.com/user-attachments/assets/5c813e76-d486-4cc3-9d18-ba6ea2fcf43f)
