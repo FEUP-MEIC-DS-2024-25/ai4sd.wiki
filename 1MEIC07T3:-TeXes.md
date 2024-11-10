@@ -28,7 +28,11 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ### Activity Diagram
 
+![ActivityDiagram](https://github.com/user-attachments/assets/cb44d654-c80a-4876-9349-4ffcaa6e5ae0)
+
 ### Sequence Diagram
+
+![SequenceDiagram](https://github.com/user-attachments/assets/610b9bea-c3ea-4723-a3c3-c0e3d8f0043c)
 
 ## Architecture and design
 
