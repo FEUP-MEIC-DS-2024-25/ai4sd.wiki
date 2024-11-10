@@ -47,7 +47,7 @@ The back-end was built in Python, more precisely, Django. A powerful and pragmat
 
 # Security concerns
 
-
+🔧
 
 # Quality assurance
 
