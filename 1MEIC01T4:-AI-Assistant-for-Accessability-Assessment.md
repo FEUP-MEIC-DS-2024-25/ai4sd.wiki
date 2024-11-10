@@ -2,11 +2,11 @@ This project aims to develop an AI-powered assistant designed to ensure that sof
 
 ## Vision
 
-Our product vision for the AI-powered accessibility assistant is to create an inclusive digital space where everyone, regardless of their abilities, can easily interact with web applications. We believe technology should break down barriers rather than create them. Our tool will use AI to automatically identify accessibility issues, suggest fixes, and help developers understand the best practices.
+Our product vision for the AI-powered accessibility assistant is to create an inclusive digital space where everyone can easily interact with web applications, regardless of their abilities. We believe technology should break down barriers rather than create them. Our tool will be able to bring AI into automatically identifying the various accessibility issues, suggesting fixes, and guiding a developer on best practices.
 
-We want this assistant to be easy to use, allowing developers to add accessibility features without needing extensive training. By providing clear recommendations, we will ensure all users have equal access to information and services.
+The aim is that this assistant should be user-friendly, where developers can easily implement various features of accessibility without any extra training. Clear recommendations will be granted to assure equal access to information and services for all users.
 
-Ultimately, we want to make accessibility a key part of the user experience, helping to create a digital world that is welcoming for everyone.
+Ultimately, we would like to make accessibility an integral part of user experience, contributing to the creation of a digital world where everyone feels welcome.
 
 ## Research
 
