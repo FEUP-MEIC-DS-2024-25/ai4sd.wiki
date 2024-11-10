@@ -13,8 +13,14 @@ Archy offers a unique opportunity to tap into the developer tools market with a 
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+During the development of the product we didn't find any specific tool that manages to do what we are aiming to perform. Most of the applications help in the construction of documentation in a more standard way by providing templates, analyze only multiple types of documentation or can only infer the architecture from existing code.
+Such tools found were:
 
+* GitHub analytics and GitHub insights - Helps analyze commit logs and provides metrics about cycles of development and activity but doesn't give insight in architectural patterns
+
+* docAnalyzer.ai - This is a broader tool, that applies to all types of documents and provides an AI-powered analyzes. While our tool focus only on the software architecture and can provide a more focused querys to the AI agent. 
+
+* MAXQDA - This tool excels in pattern recognition, statistical analysis and visual data representations. Since it lacks the direct use of an AI assistance that allows the automation of the process.
 
 ## Domain Analysis
 ### Class Diagram
