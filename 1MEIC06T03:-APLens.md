@@ -18,11 +18,11 @@ Architectural patterns on the cloud engineering context.
 
 ## Class Diagram 
 
-![image](https://github.com/user-attachments/assets/621ff979-a266-48e3-9749-0aa5691501d2) 
+![image](https://github.com/user-attachments/assets/a705bed8-ff14-453c-925c-f6254291b419)
 
 ## Activity Diagram
 
-![image](https://github.com/user-attachments/assets/802621ba-532d-4e1c-88fd-d94af358bdba)
+![image](https://github.com/user-attachments/assets/fb7c98fe-7ae1-4f1c-808e-b0b4e8652062)
 
 ## Sequence Diagram
 
@@ -36,13 +36,10 @@ Architectural patterns on the cloud engineering context.
 
 ## Frontend
 
-### Reactjs
-
-### Tailwind
+For the implementation of the front-end **ReactJS** was the clear choice. It offers a component based architecture that helps isolating each components logic and, therefore, development. It's fast and scalable. For style, we picked **Tailwind** as it easily adapts to the ReactJS development process.
 
 ## Backend
-
-### Django
+The back-end was built in Python, more precisely, Django. A powerful and pragmatic framework that combines the ease of use of Python and many buil-in operations ideal for creating a simple server.  
 
 # Development guide
 
@@ -50,7 +47,7 @@ Architectural patterns on the cloud engineering context.
 
 # Security concerns
 
-🔧
+
 
 # Quality assurance
 
