@@ -105,7 +105,7 @@ In Sprint 0, we implemented a **fully functional transversal prototype** that no
 
 The prototype **automatically detects** the repository the user has open in VSCode, fetches the **Python files from the remote** main branch, and sends them to Gemini for analysis. This functionality is exposed via an API, which is called by the frontend when the user requests it through the **command palette**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
 
-# TODO: GIF
+![DEMO GIF](https://i.imgur.com/fSyPofM.gif)
 
 The code for our [frontend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_FrontEnd) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) are available on FEUP-MEIC-DS-2024-25 repositories.
 
