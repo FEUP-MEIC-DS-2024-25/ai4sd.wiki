@@ -40,7 +40,7 @@ There are several existing tools used for mutation testing, some of the most not
 
 ### Sequence Diagram
 
-![TwisterAI Sequence diagram](https://github.com/user-attachments/assets/14e1f96a-7593-4098-8c2f-49e9565e1ba8)
+![TwisterAI Sequence diagram](https://github.com/user-attachments/assets/bdc82853-c83e-4bd6-8265-7f634eaa95f9)
 
 ## Architecture and design
 
