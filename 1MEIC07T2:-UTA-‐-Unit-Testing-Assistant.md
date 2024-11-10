@@ -38,8 +38,11 @@ Identify potential security vulnerabilities classes and explain what the team ha
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
 
 # How to use
+## Evaluations
 ![Evaluations](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot1.gif)
+## Suggestions
 ![Suggestions](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot2.gif)
+## Chatting
 ![Chatting](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot3.gif)
 
 # How to contribute
