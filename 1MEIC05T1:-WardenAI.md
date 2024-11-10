@@ -31,7 +31,7 @@ Also the Prompt Engine communicates with the Gemini API, for online analysis.
 
 This can be viewed in the following diagrams:
 
-<p style="text-align:center;">![Component Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T05_G01/raw/master/diagrams/component.svg "Component Diagram")</p>
+![Component Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T05_G01/raw/master/diagrams/component.svg "Component Diagram")
 
 <p style="text-align:center;">Component Diagram</p>
 
