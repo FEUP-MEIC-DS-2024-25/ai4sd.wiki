@@ -64,34 +64,47 @@ As can be seen, most common tools, although offering rich features and different
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+This domain analysis aims to provide a clear understanding of the system's core concepts and their interactions within SARA's final product. Further details on the current project state are outlined in the next section. In this context, _Nexus_ refers to a database that collects GitHub repositories, and _Ultron_ refers to the LLM chosen by the user in the front end.
+
+### Domain Model
+
+### Sequence Diagram
+
+![image](https://github.com/user-attachments/assets/5c813e76-d486-4cc3-9d18-ba6ea2fcf43f)
+
+The diagram illustrates the step-by-step interaction between components in the SARA platform as it processes code repositories. It shows how the user initiates the process, the system authenticates with GitHub, fetches files, processes them using LLM or SLM depending on internet connectivity, and finally displays the results to the user.
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+The component diagram below details the envisioned architecture for SARA's final product. Currently, the components _User Options_, _Local SLM_ and _Nexus_ are not yet implemented or integrated, while the remaining architecture is already operational. 
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+# TODO: Component Diagram
+
+This architecture was chosen to ensure that the frontend is only dependent on the SARA API, which increases reliability by isolating the frontend’s role to user interaction and fetching local data from the workspace. In the backend, the modules are organized based on their responsibilities, with their interactions coordinated through the SARA API request handler.
 
 ## Technologies
 
 For the development of SARA, we made several key technology choices to ensure a streamlined, user-friendly, and scalable solution for analyzing architectural patterns in software repositories.
 
+### Backend with Python
+
+**Python** was used in the backend of SARA due to its simplicity, readability, and easy integration capabilities with external APIs. Additionally, Python's widespread use in AI and machine learning makes it easy to integrate with AI models, important for the potential integration of a Small Language Model (SLM) locally within SARA.
+
 ### GitHub API Integration
 
-We used the **GitHub API** to fetch repository Python files by developing SARA as a **GitHub App**. This approach offers fine-tuned access control over repositories, allowing us to make API requests attributed to the app, rather than requiring users to share private access tokens. By authenticating as an app installation, SARA can access resources owned by the user or organization where it's installed. This makes it ideal for automation workflows, like ours, that don’t require user input.
+We used the **GitHub API** to fetch repository Python files by developing SARA as a **GitHub App**. This approach offers fine-tuned access control over repositories, allowing us to make API requests attributed to the app rather than requiring users to share private access tokens. By authenticating as an app installation, SARA can access resources owned by the user or organization where it's installed. This makes it ideal for automation workflows, like ours, that don’t require user input.
 
 ### Gemini API for Architecture Analysis
 
-The **Gemini API** was used to analyse the contents of Python files and generate a detailed description of the architectural patterns detected in each code section. Although we had multiple AI models to choose from, such as OpenAI and VertexAI, we decided on Gemini due to its comprehensive and easy-to-understand documentation, which simplified the integration process. Additionally, Gemini's higher prompt token limit allowed us to upload larger code files without hitting rate limits. We also took into consideration the free plans available and the client recommendation, making Gemini the adequate choice for the magnitude of this initial prototype. In the future we might add OpenAI and let the users choose which LLM to use.
+The **Gemini API** was used to analyze the contents of Python files and generate a detailed description of the architectural patterns detected in each code section. Although we had multiple AI models to choose from, such as OpenAI and VertexAI, we decided on Gemini due to its comprehensive and easy-to-understand documentation, which simplified the integration process. Additionally, Gemini's higher prompt token limit allowed us to upload larger code files without hitting rate limits. We also took into consideration the free plans available and the client's recommendation, making Gemini the adequate choice for the magnitude of this initial prototype. In the future, we might add OpenAI and let the users choose which LLM to use.
 
-### Backend with Flask
+### API with Flask
 
 For the backend, we considered several technologies, including Flask, FastAPI, and Django. Since this is a small project and only requires a functional API to support the VSCode extension, Django was ruled out due to its complexity, which would be excessive for the project’s needs. This left us with two remaining options: Flask and FastAPI. While FastAPI is designed for high-concurrency tasks and generally offers better performance, we chose **Flask** because it has a lower learning curve, is easier to use, and our project has low concurrency requirements.
 
 ### Frontend with VSCode Extension
 
-For the frontend, we chose to develop SARA as a **VSCode extension**. This decision was driven by two main factors: ease of accessibility for users, who can get architectural insights directly in their workplace without switching to external applications, and easier access to code within VSCode. By embedding the app inside VSCode, we can access both the user’s GitHub repository and the code they’re actively working on.
+For the front end, we chose to develop SARA as a **VSCode extension**. This decision was driven by two main factors: ease of accessibility for users, who can get architectural insights directly in their workplace without switching to external applications, and easier access to code within VSCode. By embedding the app inside VSCode, we can access both the user’s GitHub repository and the code they’re actively working on.
 
 The language chosen for the frontend was **TypeScript**, for multiple reasons:
 * The VSCode API itself is written in TypeScript, ensuring smoother integration;
@@ -103,7 +116,7 @@ The language chosen for the frontend was **TypeScript**, for multiple reasons:
 
 In Sprint 0, we implemented a **fully functional transversal prototype** that not only validated our technology choices but also highlighted potential challenges for the future and the level of effort required to address them, such as the complexities of accessing private GitHub repositories and the effort required for handling authentication and permissions. 
 
-The prototype **automatically detects** the repository the user has open in VSCode, fetches the **Python files from the remote** main branch, and sends them to Gemini for analysis. This functionality is exposed via an API, which is called by the frontend when the user requests it through the **command palette**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
+The prototype **automatically detects** the repository the user has opened in VSCode, fetches the **Python files from the remote** main branch and sends them to Gemini for analysis. This functionality is exposed via an API, which is called by the front end when the user requests it through the **command palette**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
 
 ![DEMO GIF](https://i.imgur.com/fSyPofM.gif)
 
