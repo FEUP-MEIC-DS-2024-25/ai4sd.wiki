@@ -1,0 +1,115 @@
+# T03_G02
+Our team aims to develop an AI tool - DiagramIt for requirements engineering that automates the creation of graphs and diagrams. This tool will use AI to streamline the visualization of complex system requirements.
+
+## Vision
+DiagramIt seeks to transform requirements engineering by offering a highly intuitive, AI-powered platform where users can convey their needs for diagrams and visual structures through natural language. Users will be able to specify the diagram type—such as flowcharts, sequence diagrams, class diagrams, or other UML formats—and the AI will instantly generate accurate, high-quality visualizations. These diagrams can be rendered as static images or interactive models, depending on user preferences.
+
+The platform will include intelligent feedback mechanisms, helping users refine diagram elements as requirements evolve. By automating the technical aspects of diagram creation, DiagramIt aims to simplify complex visual documentation, allowing users to concentrate on project logic and strategic planning. This approach will streamline development workflows, minimize errors related to manual diagramming, and foster real-time collaboration across teams, making system design and documentation faster, more accessible, and more accurate for both technical and non-technical stakeholders.
+
+Our vision is to make DiagramIt the go-to tool for seamless project planning and visual communication, empowering users of all technical levels to generate meaningful diagrams effortlessly, boosting productivity and clarity throughout the software development lifecycle.
+
+## Research
+Our research involved examining similar projects and platforms that offer diagram generation tools. We explored five key platforms:
+
+### Graphviz:
+Graphviz is an open-source tool for creating diagrams, such as flowcharts and graphs, using the DOT language—a text-based format that specifies relationships between elements. Widely used for automating diagrams in technical workflows, Graphviz is a versatile solution with an API for generating diagrams programmatically.
+
+Pros: 
+* Robust and flexible;
+* Extensive support for complex graphs;
+* Customizable through DOT scripting.
+
+Cons:
+* Requires knowledge of DOT language;
+* Limited visual styling options compared to GUI tools.
+
+### MermaidJS:
+MermaidJS is a JavaScript-based library that generates diagrams from plain text, making it highly popular in technical documentation for creating UML diagrams, Gantt charts, and flowcharts. It integrates seamlessly into web pages and documentation platforms, making it accessible for developers.
+
+Pros: 
+* Easy to integrate into web applications;
+* Supports various diagram types;
+* Ideal for live documentation.
+
+Cons:
+* Limited customization options;
+* Requires embedding into a web environment to run.
+
+### Lucidchart:
+Lucidchart is a web-based, commercial tool known for creating UML diagrams, flowcharts, and more. With real-time collaboration features and a RESTful API, it suits team projects needing interactive feedback and integration with other systems.
+
+Pros:
+* Highly user-friendly;
+* Offers a rich library of shapes and templates;
+* Strong collaboration features for teams.
+
+Cons:
+* Subscription-based pricing;
+* API access and some features are limited to premium tiers.
+
+### Diagrams.net (Draw.io):
+Diagrams.net, also known as Draw.io, is a free, web-based tool that supports UML diagrams, flowcharts, and wireframes. It integrates with Google Drive, GitHub, and other platforms, with an API allowing automation of diagram generation.
+
+Pros:
+* Free to use;
+* Seamless integration with cloud storage and repositories;
+* Intuitive interface.
+
+Cons:
+* Lacks advanced diagramming capabilities found in specialized tools;
+* Limited support for complex UML diagrams.
+
+### Nomnoml:
+Nomnoml is a lightweight JavaScript library focused on UML class diagrams, allowing developers to quickly generate diagrams from text for basic documentation purposes. It is known for its simplicity and ease of integration into JavaScript projects.
+
+Pros:
+* Simple and fast for basic UML class diagrams;
+* Easy to implement in JavaScript applications.
+
+Cons:
+* Limited to class diagrams;
+* Minimal customization options;
+* Lacks features for other UML types.
+
+  
+These platforms informed our approach to designing a solution for our simulator project.
+
+## Domain Analysis
+Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+
+## Architecture and design
+Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.
+
+Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+
+## Technologies
+
+
+## Development guide
+Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.
+
+Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+
+Describe coding conventions and other guidelines adopted by the team(s).
+
+## Security concerns
+Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+
+## Quality assurance
+Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+
+## How to use
+Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+
+## How to contribute
+Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment.
+
+Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+
+## Contributions
+Team 2
++ Hugo Hovhannessian 
++ Iva Nikolova (PO)
++ Maria Carlota Gomes Silva
++ Rodrigo de Oliveira Esteves (SM)
++ Saghi Virag
