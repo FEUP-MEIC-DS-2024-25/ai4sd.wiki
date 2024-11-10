@@ -228,7 +228,12 @@ The project's API currently looks like the following:
 - `/get_chat_history` : Retrieves the chat history from the database and shows it to the user.
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+Some of the potential security vulnerabilities that could affect this system are the following:
+* Sensitive information exposure : Since Diagram Detective is scanning repositories, it might store sensitive information like IP adresses and the exposure of possible confidential information like this should be avoided.
+* Denial of Service (DOS) : Excessive amount of queries can overload the model, and quickly go over the rate limit that the gemini API provides.
+* Injection attacks: Since the system receives user inputs like images and urls, injection attacks are a possibility that should be considerated.
+* Insecure API Access: The backend API should be equipped with solid authentication measures.
+
 
 ## Quality assurance
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
