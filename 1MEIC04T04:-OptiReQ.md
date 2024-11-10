@@ -29,7 +29,7 @@ DOORS Next is a widely-used tool for managing requirements, enabling teams to ca
  
 ## Domain Analysis 
  
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.). 
+![domain_analisys](https://github.com/user-attachments/assets/3bee2012-8f1a-4c31-bf28-27b4450f0f6b)
  
 ## Architecture and design
 
