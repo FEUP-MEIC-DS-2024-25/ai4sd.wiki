@@ -30,9 +30,13 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ![ActivityDiagram](https://github.com/user-attachments/assets/cb44d654-c80a-4876-9349-4ffcaa6e5ae0)
 
+The Activity Diagram represents the flow of workflow of the AI Chatbot System from the moment when the user submits a test right to getting feedback. It emphasizes major decision points, such as checking if a test is in history, and subsequent actions, such as generating feedback and returning it to the user. In this diagram, the process will clearly be viewed to ensure that each and every step is documented and understood.
+
 ### Sequence Diagram
 
 ![SequenceDiagram](https://github.com/user-attachments/assets/610b9bea-c3ea-4723-a3c3-c0e3d8f0043c)
+
+It provides insight into the interaction of the User with major components of the Chatbot, TestHistory, and Feedback within the system. This diagram represents how these will interact in the processing of a test, pulling up historical data, and generating feedback pertinent to said test. This diagram, in essence, helps one to understand the temporal flow of messages, showing the order of operations and how data flows through the system.
 
 ## Architecture and design
 
