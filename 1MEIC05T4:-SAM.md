@@ -40,10 +40,7 @@ The **back-end** Go server manages API communications:
 
 For portability, the back-end runs inside a **Docker container**, making it easy to deploy across different environments. This architecture supports a modular design where the front-end provides an intuitive experience and the back-end efficiently handles data processing, enabling SAM to deliver contextual AI guidance within the editor.
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
-
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+![Architecture Diagram](https://github.com/user-attachments/assets/fa96b418-a9ff-4da9-b579-ceccdaa2dade)
 
 ## Technologies
 
