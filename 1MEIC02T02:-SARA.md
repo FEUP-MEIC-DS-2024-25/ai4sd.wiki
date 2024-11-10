@@ -10,7 +10,7 @@ This task can be quite challenging, especially when developers do not have compl
 
 In recent years, to address this issue, software engineers have increasingly turned to AI to help interpret their projects, as it saves time and can provide a helpful, though not always precise or correct, starting point for the team. However, it can be a hassle to switch between different tools just to get these answers, especially when they may not be the most specialized AIs for addressing this question.
 
-With these problems in mind, we’ve developed SARA, the Software Architecture Repository Analyzer. Available as a VSCode extension, SARA uses Generative AI (such as GPT, Gemini, etc.) to analyze your code directly from your remote repository and deliver a report on the existing architecture.
+With these problems in mind, we’ve developed SARA, the Software Architecture Repository Analyser. Available as a VSCode extension, SARA uses Generative AI (such as GPT, Gemini, etc.) to analyse your code directly from your remote repository and deliver a report on the existing architecture.
 
 SARA focuses on accessibility by integrating directly into your code environment, which is a valuable feature for us developers. Our product vision states:
 
@@ -100,7 +100,7 @@ We used the **GitHub API** to fetch repository Python files by developing SARA a
 
 ### Gemini API for Architecture Analysis
 
-The **Gemini API** was used to analyze the contents of Python files and generate a detailed description of the architectural patterns detected in each code section. Although we had multiple AI models to choose from, such as OpenAI and VertexAI, we decided on Gemini due to its comprehensive and easy-to-understand documentation, which simplified the integration process. Additionally, Gemini's higher prompt token limit allowed us to upload larger code files without hitting rate limits. We also took into consideration the free plans available and the client's recommendation, making Gemini the adequate choice for the magnitude of this initial prototype. In the future, we might add OpenAI and let the users choose which LLM to use.
+The **Gemini API** was used to analyse the contents of Python files and generate a detailed description of the architectural patterns detected in each code section. Although we had multiple AI models to choose from, such as OpenAI and VertexAI, we decided on Gemini due to its comprehensive and easy-to-understand documentation, which simplified the integration process. Additionally, Gemini's higher prompt token limit allowed us to upload larger code files without hitting rate limits. We also took into consideration the free plans available and the client's recommendation, making Gemini the adequate choice for the magnitude of this initial prototype. In the future, we might add OpenAI and let the users choose which LLM to use.
 
 ### API with Flask
 
