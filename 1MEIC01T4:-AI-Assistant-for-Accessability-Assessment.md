@@ -58,5 +58,5 @@ Link to the factsheets of each team and of each team-member. For example:
    * [Hugo Castro](factsheets/hugo_castro.md)
    * [João Sobral](factsheets/joão_sobral.md)
    * [José Cunha](factsheets/josé_cunha.md) (PO)
-   * [vincente Lora](factsheets/vincente_lora.md) (SM)
+   * [Vincente Lora](factsheets/vincente_lora.md) (SM)
 
