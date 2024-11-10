@@ -129,7 +129,15 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+Upon selecting a portion of code, the user can right-click to check additional actions provided by the IDE, Visual Studio Code in this case. If the user has the LavraAI extension installed, one of the actions provided will be "Preview Control Flow". The shortcut for this action is `Ctrl + Alt + P`.
+
+![image](https://github.com/user-attachments/assets/c097f45b-9531-41a0-8849-edb6377f2d27)
+
+After this, the user will be prompted to choose between either an **Activity Diagram** or a **Sequence Diagram**
+
+![image](https://github.com/user-attachments/assets/9dffd1a1-f12a-41c5-8513-2c30780954a4)
+
+
 
 <!--
 ## Contributions
