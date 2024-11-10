@@ -62,7 +62,7 @@ Describe the architecture and design of the tool. Use component/deployment diagr
 Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
 Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
-![DS_diagrama](https://github.com/user-attachments/assets/ee37af7f-1d55-4910-b654-0d7ce79e143b)
+![DS_diagrama](https://github.com/user-attachments/assets/f58aa5d5-58aa-487f-8057-12be3e7574af)
 
 * **Frontend**: This container is responsible for providing a client interface, handling user interactions, communicating the backend API and is composed of 4 components: 
     * **ChatPage.js**: Chat page initializes and is composed by Chat.js and Input.js
