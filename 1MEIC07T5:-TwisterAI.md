@@ -34,7 +34,13 @@ There are several existing tools used for mutation testing, some of the most not
 
 ## Domain Analysis
 
-*Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).*
+### Class Diagram
+
+![TwisterAI UML class](https://github.com/user-attachments/assets/ab7dd6d0-a720-4469-aec7-7e73d2c6a8d2)
+
+### Sequence Diagram
+
+![TwisterAI Sequence diagram](https://github.com/user-attachments/assets/14e1f96a-7593-4098-8c2f-49e9565e1ba8)
 
 ## Architecture and design
 
