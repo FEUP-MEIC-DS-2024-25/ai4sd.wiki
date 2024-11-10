@@ -127,7 +127,8 @@ In Sprint 0, we developed a basic prototype of the extension for VSCode, capable
 - **Input Validation**: The script validates user input for the GitHub URL and architectural patterns to ensure that the inputs are properly formatted. This helps to prevent errors from malformed input and mitigates potential security risks, such as malicious code injection.
 
 ## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+
+For the project, considering that Python is the script running on the backend, the application can be tested with **Coverage.py**, a useful library for Code Coverage Analysis. Additionally, we can use **VS Code Testing Integration** to integrate tests directly within the editor for extension-specific tests.
 
 ## How to use
 
@@ -142,9 +143,8 @@ Enter the url and the architectural patterns as in the following image. The resu
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+To contribute to the project, you can [fork](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) our repository and then submit a pull request. You can also create an issue on GitHub (for potential errors or bugs) or request a feature that you think is necessary.
+For more information on how to start the application, as well as the required dependencies and libraries, refer to the setup topic on that GitHub. Additionally, we ask that you avoid leaving your credentials in the modified code and ensure proper documentation and comments.
 
 ## Contributions
 
