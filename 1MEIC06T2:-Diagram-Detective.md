@@ -79,9 +79,29 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+As of the conclusion of sprint 0, the following technologies have been integrated into our development process.
+### Python
+
+The team chose Python as the main development language as it was the language most of the team was proficient in, allows easy integration and API setup, and its versatility allows for ease in adjustments in a constantly ever-growing and ever-changing project.
+
+### Django
+
+The Django framework provides a fairly simple development environment that fits our full stack needs. Django provides the comprehensive range of features needed for both the backend and front-end development.
+
+### Gemini
+
+Google's Gemini API was the recommended generative AI API. Gemini is used to analyse architectural relevant images and infer architectural design patterns of a software product. Our app provides Gemini with the relevant Architectural Design literature so that it can more accurately analyse, infer and retrieve Architectural Knowledge from the given images.
+
+### Docker
+
+Docker was used to package entities of our project into containers to ensure consistency across development environments. Docker also provides a platform to develop and maintain the microservices architecture we aim for.
+
+
+### React
+
+As we reached the end of sprint 0, we chose to re-structure the project to implement a Microservices driven approach.  When dividing the project into microservices, we chose to implement a React application to replace the previously developed front-ent, which mainly used Django. This React application provides an interface for users to interact with Diagram Detective.
+
 
 ##  Development guide
 
