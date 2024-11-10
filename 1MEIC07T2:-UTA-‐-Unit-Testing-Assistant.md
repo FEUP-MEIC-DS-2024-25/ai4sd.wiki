@@ -15,9 +15,19 @@ When using similar products, the user often needs to have a good idea of what ty
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
 # Architecture and design
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.
+The client-server model serves as the foundation for the architecture:
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+- Client: An online interface that lets users put their code and initiate the creation of tests.
+
+- Server: A Flask application that responds to HTTP requests, interacts with the Gemini model, and provides the tests that have been generated.
+
+- AI integration: The backend and the Gemini model are linked by the google.generativeai library.
+
+## Class Diagram: Shows how the Flask server is organised and what parts make it up. (load image)
+
+## The flow from user input to AI reaction and result display is depicted in the sequence diagram. (load image)
+
+## Activity Diagram: Illustrates how unit tests are created, from getting the code to showing the outcomes. (load image)
 
 # Technologies
 Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
@@ -25,11 +35,12 @@ Identify the main technologies, languages and frameworks used. Clearly identify 
 # Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
 
 # Development guide
+
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.
 
-# Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 
-# Describe coding conventions and other guidelines adopted by the team(s).
+Describe coding conventions and other guidelines adopted by the team(s).
 
 # Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
