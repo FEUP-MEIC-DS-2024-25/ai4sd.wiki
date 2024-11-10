@@ -32,7 +32,7 @@ Cons:
 
 ### Sequence Diagram
 
-![Sequence Diagram drawio](https://github.com/user-attachments/assets/ec303348-ca37-41ed-af22-2a87a0d1823c)
+![Sequence Diagram drawio](https://github.com/user-attachments/assets/f7a5c8e5-999a-42df-be0e-ab5659cd35a6)
 
 ## Architecture and design
 
