@@ -33,7 +33,23 @@ This can be viewed in the following diagrams:
 
 ![Component Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T05_G01/raw/master/diagrams/component.svg "Component Diagram")
 
-<p style="text-align:center;">Component Diagram</p>
+Component Diagram
+
+![Deployment Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T05_G01/raw/master/diagrams/deployment.svg "Deployment Diagram")
+
+Deployment Diagram
+
+![Package Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T05_G01/raw/master/diagrams/package.svg "Package Diagram")
+
+Package Diagram
+
+![Activity Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T05_G01/raw/master/diagrams/activity.svg "Activity Diagram")
+
+Activity Diagram
+
+![Use Case Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T05_G01/raw/master/diagrams/use-case.svg "Use Case Diagram")
+
+Use Case Diagram
 
 The most difficult decision the team made, was to decide which AI systems/models would be used. By now it uses 2 different models for the same task, but they bring different advantages and are targeted at different types of users.
 
