@@ -42,10 +42,15 @@ After sprint 0, Nexus was introduced as a component of the AI4SD architecture, w
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+**ArchiDetect**, as described above, is a simple tool that follows a modular design. 
+- The frontend, where the input data is inserted and the output data displayed. 
+- The backend, responsible for gathering data on one's repository, communicating with *Nexus*, and building the prompts to send to the LLM.
+- *Nexus*, that scrapes data from one's repository
+- The LLMs, that will recognize architectural patterns from the backend's information on one's repository.
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+In the future, the app is expected to use several LLMs when recognizing architectural patterns, so it can cross-reference various results, making the conclusions more solid.
+
+Moreover, the user will also be able to select which data is to be fed to the LLM, allowing them to filter out "noisy" data (for example, bad commit messages), in case they recognize it is a problem in one's repository.
 
 ## Technologies
 
