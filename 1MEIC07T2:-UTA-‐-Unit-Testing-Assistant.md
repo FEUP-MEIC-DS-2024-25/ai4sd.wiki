@@ -1,4 +1,4 @@
-Our software aims to facilitate the process of unit testing with the help of an AI assistant.
+UTA is a software aims to facilitate the process of unit testing with the help of an AI assistant.
 
 # Vision
 Our software provides various ways to facilitate working on unit testing.
@@ -16,20 +16,18 @@ The following were the project's primary research areas:
 The team also discovered that, when using similar products, the user often needs to have a good idea of what types of unit tests they want to do or give a detailed explanation of the context. Our tool aims to hold the hand of user's who are a bit more lost in this process by providing constructive evaluations and brainstorming suggestions on where to get started in the testing. Moreover, when speaking to most AI chatbots, usually the user has to copy and paste the suggested changes on to their files, our product aims to cover that process, cutting down even more time.
 
 # Domain Analysis
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
-
-# Architecture and design
-The client-server model serves as the foundation for the architecture:
-- Client: An online interface that lets users put their code and initiate the creation of tests.
-- Server: A Flask application that responds to HTTP requests, interacts with the Gemini model, and provides the tests that have been generated.
-- AI integration: The backend and the Gemini model are linked by the google.generativeai library.
-
 ## Class Diagram
 ![Class Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/class_diagram.png)
 
 ## Activity Diagram
 
 ## Sequence Diagram
+
+# Architecture and design
+The client-server model serves as the foundation for the architecture:
+- Client: An online interface that lets users put their code and initiate the creation of tests.
+- Server: A Flask application that responds to HTTP requests, interacts with the Gemini model, and provides the tests that have been generated.
+- AI integration: The backend and the Gemini model are linked by the google.generativeai library.
 
 # Main Uses of Technologies
 - Routes and API interactions are managed by the Flask application.
