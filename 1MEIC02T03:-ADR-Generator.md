@@ -14,8 +14,9 @@ By incorporating LLM-driven functionality into the development environment, the 
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+Existing tools like [Workik](https://workik.com/ai-powered-architecture-decision-record-generator) generate ADRs based on user-provided context and requirements through a web interface, offering tailored ADR creation but lacking codebase analysis. This reliance on manual input limits automation and precision compared to the ADR Generator, which analyzes repository code directly to generate ADRs based on identified architectural patterns.
 
+LLM-based tools, like [ChatGPT](https://chatgpt.com) or [Gemini](https://gemini.google.com/app), can create ADRs from user prompts, offering flexibility and adaptability. However, their effectiveness depends on user-crafted prompts, and they often lack integration with development environments, disrupting workflows. In contrast, the ADR Generator integrates into VS Code, automating ADR creation via real-time code analysis to streamline developer operations.
 
 ## Domain Analysis
 
