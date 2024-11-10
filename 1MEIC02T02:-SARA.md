@@ -135,6 +135,25 @@ SARA is integrated with GitHub Apps, requiring users to grant access through the
 
 Firstly, install the [SARA GitHub App](https://github.com/apps/ds-sara) on your account. After that, clone both the [frontend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_FrontEnd) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) repositories. 
 
+To set up the default configurations, create the following `.env` files:
+
+#### Frontend `.env`:
+```
+API_BASE_URL="http://localhost:5432"
+API_ENDPOINT="remote"
+```
+
+#### Backend `.env`:
+```
+KEY_DIR='key'
+FILES_DIR='files'
+GITHUB_APP_ID='1031054'
+GITHUB_PRIVATE_KEY_FILENAME='ds-sara.private-key.pem'
+GEMINI_PRIVATE_KEY='XXXXXXXXXXXXX'
+```
+
+Make sure to **request the GitHub App private key file** (`ds-sara.private-key.pem`) from the developers to properly set the `GITHUB_PRIVATE_KEY_FILENAME` in the backend `.env` file. Additionally, add your **Gemini private key** to `GEMINI_PRIVATE_KEY`.
+
 To run the backend, navigate to the backend directory and execute `make run`. 
 
 To run the frontend, open the frontend project in a new VSCode window and press F5. This will launch a new window where the SARA VSCode extension will be active. In this window, open any GitHub remote repository with Python files. Then, press Ctrl+Shift+P, and search for the command `SARA: Check architectural patterns`. Select it and wait for the results to appear in a markdown file!
