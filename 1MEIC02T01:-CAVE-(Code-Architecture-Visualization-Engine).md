@@ -75,15 +75,15 @@ The system is composed of three primary layers:
 | :----------:|
 | ![component_diagram](https://github.com/user-attachments/assets/4695eacb-7325-4ffc-bca2-a2e3d52ef306) |
 
-In the future, it is antecipated that our tool will be be integrated as a microservice into a larger multi-tool application. To facilitate this integration, potential changes to our solution might include:
+In the future, it is anticipated that our tool will be integrated as a microservice into a larger multi-tool application. To facilitate this integration, potential changes to our solution might include:
 
 - Separating the frontend from the backend logic to create a headless service, this way enabling integration with various clients.
 
-- Containerization of the application, aiming to assure consistency across different deployment environment.
+- Containerization of the application, aiming to assure consistency across different deployment environments.
 
 - Standardizing the data formats of our API calls.
 
-These future advancements might include new risks, like performance and scalability issues, as the tool might encounter performance bottlenecks from when interacting with other services, as well as possible data breaches when communicating with other tools.
+These future advancements might include new risks, like performance and scalability issues, as the tool might encounter performance bottlenecks when interacting with other services, as well as possible data breaches when communicating with other tools.
 
 
 ## Technologies
@@ -95,12 +95,12 @@ From the user's perspective, a web app provides several advantages: it can be ac
 ### Key Technologies, Languages, and Frameworks
 
 1. **Django Framework (Python)**:
-   - **Choice**: Django was selected as the primary framework for the application’s backend. Django’s Model-Template-View (MTV) architecture closely aligns with the Model-View-Controller (MVC) pattern, ensuring separation of concerns and making the application more scalable and maintainable.
-   - **Justification**: Django’s strong built-in support for database management, user authentication, and routing simplifies development, especially for a data-driven application that processes and visualizes architectural information.
+   - **Choice**: Django was selected as the primary framework for the application’s backend. Django’s Model-Template-View (MTV) architecture closely aligns with the Model-View-Controller (MVC) pattern, ensuring the separation of concerns and making the application more scalable and maintainable.
+   - **Justification**: Django’s strong built-in support for database management and routing simplifies development.
 
 2. **GenAI (GPT-4-Turbo)**:
    - **Choice**: For now, we are using GPT-4-Turbo to analyze repository structure and generate UML code, but we are still evaluating other options to determine the best model for our needs.
-   - **Justification**: When comparing Gemini with GPT-4-Turbo, we observed a significant difference in results, with GPT-4 being clearly superior. GPT-4-Turbo is more capable of generate structured UML diagrams for a specific GitHub repository with greater accuracy, outperforming Gemini in this regard. Using a large language model like GPT-4-Turbo allows us to automate a typically manual process, generating accurate diagrams faster and with minimal human input. Additionally, the flexibility of GenAI enables us to continually refine and adapt the AI component to improve performance and accuracy.
+   - **Justification**: When comparing Gemini with GPT-4-Turbo, we observed a significant difference in results, with GPT-4 being clearly superior. GPT-4-Turbo is more capable of generating structured UML diagrams for a specific GitHub repository with greater accuracy, outperforming Gemini in this regard. Using a large language model like GPT-4-Turbo allows us to automate a typically manual process, generating accurate diagrams faster and with minimal human input.
 
 3. **PlantUML**:
    - **Choice**: PlantUML was selected for rendering UML diagrams from generated UML code.
@@ -112,15 +112,15 @@ From the user's perspective, a web app provides several advantages: it can be ac
 
 5. **Database (SQLite)**:
    - **Choice**: For now, SQLite is used as the database to store user data, project information, and generated UML code.
-   - **Justification**: SQLite’s lightweight and file-based structure makes it ideal for quick prototyping and development. It allows us to manage data efficiently during early stages, while keeping the option open to transition to a more scalable database like PostgreSQL if needed for production.
+   - **Justification**: SQLite’s lightweight and file-based structure makes it ideal for quick prototyping and development. It allows us to manage data efficiently during the early stages while keeping the option open to transition to a more scalable database like PostgreSQL if needed for production.
 
 6. **ChromaDB**:
    - **Choice**: ChromaDB was selected as the database solution for storing and retrieving vector embeddings related to repository and UML data.
    - **Justification**: We decided to use ChromaDB to avoid using credits on VertexAI and to have greater control over our data management. ChromaDB is optimized for handling vector search and similarity queries, which is essential for our AI-driven processes. By using ChromaDB, we can efficiently manage large amounts of high-dimensional data while maintaining full control over storage and retrieval. This choice also enables us to fine-tune the system for better performance, speed, and scalability, without depending on external cloud services.
 
-7. **GitHub API**:
-   - **Choice**: The GitHub API is used to retrieve repository information selected by the user.
-   - **Justification**: Direct access to GitHub repositories allows the application to dynamically gather architectural data without manual input. This integration improves the user experience by streamlining repository selection and data acquisition.
+7. **GitHub**:
+   - **Choice**: The GitHub is used to get a repository (selected by the user) for being analyzed.
+   - **Justification**: Direct access to GitHub repositories allows the application an easier way to gather the code that the diagram is being built of. This integration improves the user experience by not manually uploading the code.
 
 ### Prototype and Sprint 0 Implementation
 
@@ -131,11 +131,11 @@ The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-20
 We also explored the use of a vectorial database (chromaDB) to give the LLM some content about architectural patterns (not implemented in the prototype). The initial plan for the project during the development of the prototype, consisted in the following architecture:
 ![Screenshot from 2024-11-07 13-28-21](https://github.com/user-attachments/assets/7b26a1da-b44e-4033-9469-d446ac3b94f3)
 
-## Development guide
+## Development Guide
 
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.
+Explain what a new developer to the project should know in order to develop the system, including who to build, run, and test it in a development environment.
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+Document any APIs, formats, and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 
 Describe coding conventions and other guidelines adopted by the team(s).
 
@@ -149,13 +149,13 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+Explain how to use your tool from a user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment.
+Explain what a new developer should know in order to develop the tool, including how to build, run, and test it in a development environment.
 
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+Defer technical details to the technical documentation below, which should include information and decisions on architectural, design, and technical aspects of the tool.
 
 ## Contributions
 
