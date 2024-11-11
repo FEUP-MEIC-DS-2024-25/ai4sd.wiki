@@ -128,7 +128,7 @@ In Sprint 0, our team created a prototype to validate the feasibility of automat
 
 The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-2024-25/T02_G01/tree/Prototype%5D-Sprint_0)
 
-We also explored the use of a vectorial database (chromaDB) to give the LLM some content about architectural patterns (not implemented in the prototype). The initial plan for the project during the sprint 0, consists in the following architecture:
+We also explored the use of a vectorial database (chromaDB) to give the LLM some content about architectural patterns (not implemented in the prototype). The initial plan for the project during the development of the prototype, consisted in the following architecture:
 ![Screenshot from 2024-11-07 13-28-21](https://github.com/user-attachments/assets/7b26a1da-b44e-4033-9469-d446ac3b94f3)
 
 ## Development guide
