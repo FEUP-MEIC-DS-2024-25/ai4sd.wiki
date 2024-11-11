@@ -16,28 +16,6 @@ Survey of similar projects and analysis of their pros and cons when compared to 
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
-### Class Diagram
-
-![classDiagramDS](https://github.com/user-attachments/assets/d08da54e-bdc0-4804-be53-856243399ee6)
-
-* User: Describes the people who interact with the AI. An individual can submit several tests (List).
-* Evaluation: Contains data such as evaluationID, concise description and evaluationType (which can be practical or theoretical). A single user can submit several tests, with each test being directly linked to the user.
-* Chatbot: The AI that analyses the evaluations and provides answers. It takes advantage of the test record to provide more relevant suggestions.
-* Feedback: Consists of feedbackID, description and focusArea (which can be criticism or suggestions for improvement), giving suggestions based on analysing the test.
-* HistoryTest: Is a collection of previous tests that helps the chatbot analyse previous mistakes and improve feedback.
-
-### Activity Diagram
-
-![ActivityDiagram](https://github.com/user-attachments/assets/cb44d654-c80a-4876-9349-4ffcaa6e5ae0)
-
-The Activity Diagram represents the flow of workflow of the AI Chatbot System from the moment when the user submits a test right to getting feedback. It emphasizes major decision points, such as checking if a test is in history, and subsequent actions, such as generating feedback and returning it to the user. In this diagram, the process will clearly be viewed to ensure that each and every step is documented and understood.
-
-### Sequence Diagram
-
-![SequenceDiagram](https://github.com/user-attachments/assets/610b9bea-c3ea-4723-a3c3-c0e3d8f0043c)
-
-It provides insight into the interaction of the User with major components of the Chatbot, TestHistory, and Feedback within the system. This diagram represents how these will interact in the processing of a test, pulling up historical data, and generating feedback pertinent to said test. This diagram, in essence, helps one to understand the temporal flow of messages, showing the order of operations and how data flows through the system.
-
 ## Architecture and design
 
 ### 1. Current Architecture and Design
