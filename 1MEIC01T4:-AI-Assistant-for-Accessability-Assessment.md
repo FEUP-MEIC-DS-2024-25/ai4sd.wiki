@@ -10,7 +10,11 @@ Ultimately, we would like to make accessibility an integral part of user experie
 
 ## Research
 
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
+Applitools is a tool that enables accessibility validation, focusing on the standards that define minimum contrast ratios for text and graphics. It allows developers to ensure that visual elements meet the minimum requirements of accessibility. While Applitools is effective for tool for visual validation, it does not support detection of missing alternative text, generation of colorblind-friendly colors or detection of options to adjust font size, among other accessibility validations, which are essential for a complete accesibility evaluation.
+
+Another tool we found is axe Accessibility Linter, which checks code files for common accessibility defects, supporting various frameworks such as React (JSX), React Native, Angular, Vue, HTML, and Markdown. The axe Linter helps developers identify accessibility issues during coding, providing immediate feedback on potential barriers for users with disabilities. Despite this fact, it still lacks interactivity, since it does not provide a conversational interface or real-time support through natural language prompts, limiting its usability for developers to seek communication about the guidelines on improving their accessibility.
+
+In contrast, our AI assistant for accessibility evaluation offers real-time accessibility feedback alongside a conversational interface, enabling developers to ask natural language questions about accessibility concerns. Unlike Applitools and axe Accessibility Linter, this assistant will provide total support all over the different accessibility barriers: visual, auditory, and mobility-related impairments, along with tools like the colorblind-friendly palette generator. By offering interactive guidance and personalized recommendations, our assistant will support developers in creating inclusive applications with fewer limitations than current tools. 
 
 
 ## Domain Analysis
