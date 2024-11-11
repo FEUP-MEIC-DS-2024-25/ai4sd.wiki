@@ -58,7 +58,13 @@ Below is the Figma prototype done during Sprint 0, which aims to illustrate how 
 ## Chatting (Prototype)
 ![Chatting](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot3.gif)
 ## Running the code
-![Demo](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/demo.gif)
+The following are the necessary commands to run the program.
+```
+pip install Flask python-dotenv google-generativeai
+echo "GEMINI_API_KEY=your_api_key_here" > .env
+python bot.py
+```
+![Demo](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/code_demo.gif)
 
 # How to contribute
 Right now the team is still working on adapting the initial product into the provided frontend framework and many specifics aren't fully defined yet. So if someone wants to contribute, there aren't many rules to follow, as long as it contributes to the overall goal of improving the experience of unit testing. More instructions on how to contribute should be given in later Sprints, when the product is further along in development.
