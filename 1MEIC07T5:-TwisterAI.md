@@ -26,7 +26,7 @@ There are several existing tools used for mutation testing, some of the most not
 
 - **Cons:** Configuration can be complex, especially when using multiple languages.
 
-**Mutmut:** Mutmut is a mutation testing tool for Python that focuses on being simple and fast.
+**mutmut:** mutmut is a mutation testing tool for Python that focuses on being simple and fast.
 
 - **Pros:** Good Pytest integration, terminal-based reporting.
 
@@ -46,7 +46,7 @@ There are several existing tools used for mutation testing, some of the most not
 
 ![TwisterAI Component Diagram](https://github.com/user-attachments/assets/9188d283-a39d-452f-aa11-d3f72c491898)
 
-This tool is built around three components: **WebApp**, which is the front-end, **Mutation testing tool**, which (for now) is one of Mutmut (for Python) and Stryker (for JavaScript), and **Gemini** which is an AI that will be used to choose the most pertinent mutation tests.
+This tool is built around three components: **WebApp**, which is the front-end, **Mutation testing tool**, which (for now) is one of mutmut (for Python) and Stryker (for JavaScript), and **Gemini** which is an AI that will be used to choose the most pertinent mutation tests.
 
 ### Risks and choices
 
@@ -58,7 +58,7 @@ This tool is built around three components: **WebApp**, which is the front-end, 
 
 Since the client didn't impose any restrictions, we explored existing mutation testing tools for Python and JavaScript, choosing the most well-known and widely used ones so we could have as much information and community support as possible.
 
-To run the mutation tests in Python, we made use of MutPy and Mutmut, since they seemed like the most used tools for this language.
+To run the mutation tests in Python, we made use of mutmut, since this seemed like one of the most used tools for this language.
 
 We used NodeJs as our environment in JavaScript and Stryker was the tool chosen to run mutation testing.
 
@@ -72,27 +72,39 @@ The following image is one of our mockups:<br>
 ![image](https://github.com/user-attachments/assets/6cc136c5-e3c8-4ab8-bb7d-fd7a29a2a8be)
 
 ##  Development guide
-*Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.*
 
-*Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).*
+There are some dependencies you should be aware of in order to develop our project:
 
-*Describe coding conventions and other guidelines adopted by the team(s).*
+- For tests in Python: **mutmut**.
+
+- For tests in JavaScript: **Node.js** and **Stryker**.
+
+Full instructions on how to run the project are available in the READMEs in the repository.
+
+We are following some standard **coding conventions**:
+
+- **camelCase** for variables and methods
+
+- **PascalCase** for classes
 
 ## Security concerns
 Some people may be working on confidential code, so it's important to make sure the code submitted to our tool isn't accessible by anyone else.
 
 ## Quality assurance
-*Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.*
+
+As the project is currently in a prototype phase, quality control has not been fully implemented yet, however, the development team is manually testing the product to try to find and fix any errors.
 
 ## How to use
 
-Since we don't have an implementation for the frontend yet, you can't use our product yet.
+Since we don't have an implementation for the frontend yet, the only way to use it is to clone the repository and run the test generation for each language locally.
+
+How to run the project in Python: [Instructions for Python](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/blob/main/python/README.md)
+
+How to run the project in JavaScript: [Instructions for JavaScript](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/blob/main/javascript/README.md)
 
 ## How to contribute
 
-*Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment.*
-
-*Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.*
+Firstly, you should have knowledge about testing on the language you want to contribute to. Then, if you want to contribute, clone the repository, create a branch containing commits with clear messages and create a pull request. For any further information, feel free to contact our Scrum Master, [Ema Martins](https://github.com/ema-12-martins).
 
 ## Contributions
 * [Team 5](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic07t5)
