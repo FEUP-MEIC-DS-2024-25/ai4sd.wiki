@@ -12,6 +12,8 @@ Looking ahead, GeraldAI's development will emphasize continuous learning and ada
 
 ## Architecture and design
 
+![image](https://github.com/user-attachments/assets/db9e77d5-eb0e-4c50-8512-a7818967414e)
+
 The current architecture of the tool consists of a modular setup deployed across three primary components: 
 
 #### GeraldAI Docker Container
