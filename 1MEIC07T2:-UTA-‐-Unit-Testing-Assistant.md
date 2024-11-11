@@ -1,4 +1,4 @@
-UTA is a software aims to facilitate the process of unit testing with the help of an AI assistant.
+UTA is a software which aims to facilitate the process of unit testing with the help of an AI assistant.
 
 # Vision
 Our software provides various ways to facilitate working on unit testing.
