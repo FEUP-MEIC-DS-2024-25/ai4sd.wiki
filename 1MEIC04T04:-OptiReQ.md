@@ -81,4 +81,4 @@ Link to the factsheets of each team and of each team-member. For example:
    * [Guilherme Cruz](factsheets/guilherme_cruz.md) 
    * [João Miranda](factsheets/joao_miranda.md) (PO)
    * [Luís Alves](factsheets/luis_alves.md) (SM)
-   * [Ricardo Ferreira] (factsheets/ricardo_ferreira.md)
+   * [Ricardo Ferreira](factsheets/ricardo_ferreira.md)
