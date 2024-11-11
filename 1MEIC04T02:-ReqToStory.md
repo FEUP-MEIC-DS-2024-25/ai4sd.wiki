@@ -41,11 +41,13 @@ One possible disadvantage is that ReqToStory lacks the broader project managemen
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
 ### Sequence diagram 
-![activity](https://github.com/user-attachments/assets/f62420c0-4ced-4b10-894a-194c9585f38e)
+![SequenceDiagram](https://github.com/user-attachments/assets/9a52dce1-8e1a-4348-9398-0998109a3e12)
+
 
 
 ## Architecture and design
-![Architecture](https://github.com/user-attachments/assets/3b8e58c3-66e8-440f-bf1f-40b5c287c5a8)
+![Architecture](https://github.com/user-attachments/assets/d0aa0ff8-8fda-449d-8cf8-b34fb4bec032)
+
 
 Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
 
@@ -60,13 +62,14 @@ We would say the main and most important would be the use of the Gemini API, an 
 The second most important technology we are using is Docker, an open source container service provider, to deploy the application. It is an easy and powerful way to run our tool. 
 
 The next technology is JavaScript/TypeScript. This technology is being used to deal with the frontend of the application. 
-To the backend, we used Python.
+To the backend, we used Python because of its simplicity and efficiency, allowing us to develop a robust and scalable application quickly.
 
 We are also using CSS, to organize and style the user interface the way we think would make sense. We are aware that maybe in the future we will be using a generalized UI across projects, but for now, we are using our own designed user interface. 
 
 HTML is being used for the structure and layout of the application user interface.  
 
 Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+
 
 Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
 
