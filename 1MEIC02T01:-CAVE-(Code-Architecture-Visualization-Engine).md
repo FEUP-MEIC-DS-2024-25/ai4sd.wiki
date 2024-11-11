@@ -73,8 +73,9 @@ The system is composed of three primary layers:
 
 | *Figure 2: Component Diagram* |
 | :----------:|
-| ![component_diagram](https://github.com/user-attachments/assets/fb9cfc11-07c8-4fcf-852e-f8b973eed2f7) |
+| ![component_diagram_v2](https://github.com/user-attachments/assets/bc06e3f5-a54b-42e4-9e38-37f6952e8501) |
 
+![component_diagram_v2](https://github.com/user-attachments/assets/bc06e3f5-a54b-42e4-9e38-37f6952e8501)
 
 In the future, it is anticipated that our tool will be integrated as a microservice into a larger multi-tool application. To facilitate this integration, potential changes to our solution might include:
 
