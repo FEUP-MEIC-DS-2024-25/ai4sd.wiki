@@ -56,22 +56,15 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
-In order to achieve our goal to implement a fully working AI generator that converts requirements into user stories, we used several technologies. 
-We would say the main and most important would be the use of the Gemini API, an AI assistant from Google. It is the core technology we are using for our project. It was our own choice to use this AI tool, as we are very confident it is one of the best technologies out there. It is easy to set up and integrate in our project.  
+To achieve our goal of implementing a fully functional AI generator that converts requirements into user stories, we used various technologies. We would say that the most important and central technology is the use of the Gemini API, an AI assistant from Google. We chose Gemini primarily because it offers fewer limitations in its free plan compared to other alternatives. Additionally, after a thorough evaluation, we found that it could be seamlessly integrated into our system, making it an ideal choice for our needs.
 
-The second most important technology we are using is Docker, an open source container service provider, to deploy the application. It is an easy and powerful way to run our tool. 
+The second most important technology we used is Docker, an open-source containerization service, to implement the application. It provides an easy and powerful way to run our tool in isolated environments, ensuring consistency across development, testing, and production.
 
-The next technology is JavaScript/TypeScript. This technology is being used to deal with the frontend of the application. 
-To the backend, we used Python because of its simplicity and efficiency, allowing us to develop a robust and scalable application quickly.
+Since we decided to develop a website, we also employed other technologies such as TypeScript to handle the frontend of the application, CSS to organize and style the user interface in a way that we believe makes the most sense, and HTML to structure the application's user interface. For the backend, we chose Python due to its simplicity and efficiency, which allowed us to quickly develop a robust and scalable application.
 
-We are also using CSS, to organize and style the user interface the way we think would make sense. We are aware that maybe in the future we will be using a generalized UI across projects, but for now, we are using our own designed user interface. 
+Since we need a database, we chose to use PostgreSQL. We consider it a good choice as it is a robust, flexible solution capable of handling large volumes of data, and it offers advanced features like ACID transactions and has a large support community. Additionally, it is a technology that all of us have experience working with
 
-HTML is being used for the structure and layout of the application user interface.  
-
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
-
-
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+In Sprint 0, we developed a system prototype. We created a web page where the user can submit requirements that will be used to generate user stories. To do so, they have two options: manually enter the requirements in a text box or upload a file containing the list of requirements. This information is sent to the backend, where it is complemented with a text that describes what we expect to obtain from the LLM, including the format of the user stories and acceptance criteria, as well as the structure in which we expect the data to be organized. Finally, the LLM's response is displayed to the user through the interface.
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
