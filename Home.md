@@ -61,6 +61,7 @@ All teams will collaborate to architect, design, build, deploy and operate the o
 The overall system architecture follows a Retrieval Augmented Generation (RAG) style. The chosen technological stack is from Google Cloud Platform.
 Details about the AI4SD architecture are documented [here](Architecture).
 
+Details about running the frontend locally are documented [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/Running-the-frontend). 
 ## Development Process
 
 The development process is based on Scrum and LeSS Huge, fine-tuned for the context of the Large Scale Development course of MEIC at FEUP.
