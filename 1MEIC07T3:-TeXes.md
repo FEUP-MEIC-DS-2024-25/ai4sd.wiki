@@ -40,10 +40,27 @@ It provides insight into the interaction of the User with major components of th
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+### 1. Current Architecture and Design
+Architecture Overview: Our prototype as a basic client-server architecture with a simple front end.
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+Component Diagram: Present two primary components:
+
+Backend Component:
+Python script serving as the core chatbot functionality.
+Key libraries : Flask to manage our HTTP requests beetween the server and the client
+Chatbot logic and response handling within this Python file.
+
+Frontend Component:
+HTML interface built with Tailwind CSS for styling and React for ease of use.
+Communication with the backend through simple HTTP requests using a form and POST requests.
+
+Risks:
+
+Scalability: Having a single server/python script for requests can be a problem long term as we add functionalities to our chat bot.
+
+### 2. Future architecture
+
+Some features we would need to add to our initial prototypoe would be user authentication and chat history, that way users could go back to older chat and continue where they left off and we could use those older chat to cater to specific needs of the user. With this objective in mind we would need to add a database, using Postgre or similar, to keep our user information.
 
 ## Technologies
 
