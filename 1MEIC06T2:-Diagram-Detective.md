@@ -261,6 +261,16 @@ Describe which tools are used for quality assurance and link to relevant resourc
 ## How to use
 To use our tool, copy the GitHub repository URL you want to analyze and paste it into the chat box. Run Diagram Detective, and it will provide a structured Markdown file, which you can download, with the analysis and inference conducted. After this, you can engage the tool in a conversational chat, to extract further insights, or use templated requests available through the interface, to obtain other useful information (e.g. link to literature about the pattern). You can also customize your level of expertise, to ensure answers are tailored more toward your needs. A Demo video, demonstrating all of this in action, shall be added here shortly.
 
+## Development Timeline
+
+Throughout the development of our project, we were faced with some challenges that required changing the structure of the project.
+
+We first started with a monolithic project, where we only used Django. A Django project offers tools for the backend, a template system for the frontend and an embedded SQLite database. We used this architecture to build the prototype which we presented.
+
+Then, we faced the challenge of separating the different parts of the project into microservices, which resulted in the current architecture mentioned in this Wiki. We chose to separate the database, backend and frontend and use different technologies for each.
+
+The previous structure is still present in the repository (directory `aad`) since this was the code used to build the prototype. The new architecture can be identified by the directories `backend` and `frontend`, the database folder is purposely missing because it stores sensible content that should not be pushed into the repository, and since we are using Django (it can build the database tables through the file `models.py`) we don't need the .sql file to generate and seed the database.
+
 ## How to contribute
 Our tool is developed in Django and follows a microservices architecture, decoupled into a Python backend and a React frontend, integrated into the AI4SD ecosystem of tools. To contribute to the project, please contact one of the members below (preferably the Product Owner). Technical details about the code, building, and testing are specified in the Readme included in the tools repository, [here](https://github.com/FEUP-MEIC-DS-2024-25/T06_G02)
 
