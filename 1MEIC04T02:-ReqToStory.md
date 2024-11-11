@@ -38,18 +38,14 @@ One possible disadvantage is that ReqToStory lacks the broader project managemen
 ![DomainModel](https://github.com/user-attachments/assets/4847eed2-f3c5-46f4-819b-49d7c78ef959)
 
 ### Sequence diagram 
-![SequenceDiagram](https://github.com/user-attachments/assets/9a52dce1-8e1a-4348-9398-0998109a3e12)
+![SequenceDiagram](https://github.com/user-attachments/assets/dfffb3ae-3209-42db-a1ef-ce2c1495109b)
 
 
 
 ## Architecture and design
 ![Architecture](https://github.com/user-attachments/assets/d0aa0ff8-8fda-449d-8cf8-b34fb4bec032)
 
-
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
-
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+The main risk lies in the information retrievability aspect, as we need to maintain files with relevant content, such as user story examples and guidelines for crafting effective user stories, and be able to use this knowledge to enhance our prompts.
 
 ## Technologies
 
