@@ -70,8 +70,6 @@ Defer technical details to the technical documentation below, which should inclu
 
 ## Contributions
 
-Link to the factsheets of each team and of each team-member. For example:
-
  * [Team 4](factsheets/team1.md)
    * [Catarina Canelas](factsheets/catarina_canelas.md)
    * [Hugo Castro](factsheets/hugo_castro.md)
