@@ -10,43 +10,50 @@ The focus of GeraldAI is on delivering maximum value to users by helping them st
 
 Looking ahead, GeraldAI's development will emphasize continuous learning and adaptability, ensuring that the assistant grows alongside the user's needs. With plans to incorporate more advanced features, such as deeper integration with external tools and enhanced audio processing capabilities, GeraldAI aims to be a vital partner in the user's journey toward project success.
 
-## Research
-
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed. 
-
-
-## Domain Analysis
-
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
-
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
+The current architecture of the tool consists of a modular setup deployed across three primary components: 
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
+#### GeraldAI Docker Container
 
-## Technologies
+- SQL Database: Used to store context from each chat with GeraldAI, so that the assistant can "remember" previous given information, as well as information from the project. 
+- Django Application: Acts as the backend for the GeraldAI tool. It handles the data operations with the SQL database, processes logic for interactions, and communicates with other components like the React Web App and Gemini API.  
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+**Interactions**:
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+- Django ↔ SQL Database: The Django app retrieves and stores data in the SQL database, ensuring that the necessary data is available for processing. 
+- Django ↔ Gemini API: The Django application interacts with the Gemini API to gather additional data from the Gemini Server when needed. 
+- Django ↔ React Web App: The Django app communicates with the React Web App in the Web App Docker container, providing the front end with the data and responses needed for user interactions.   
 
-##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
+#### Web App Docker Container
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+React Web App: Serves as the front end for the tool, offering an interactive user interface. The React app enables users to interact with the GeraldAI system and access the functionality exposed by the backend. 
 
-Describe coding conventions and other guidelines adopted by the team(s).
+**Interactions**:
 
-## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+- React Web App ↔ Django Application: The React app makes requests to the Django application for data and receives responses for display. This interaction is key for providing users with real-time information and feedback.
 
-## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+#### Gemini Server
+
+Gemini API: An external API that offers additional data and functionality required by the Django application. The Django app requests data from the Gemini API to support more comprehensive and dynamic responses. 
+        
+**Interactions**:
+
+- Gemini API ↔ Django Application: The Django application calls the Gemini API as needed, using it as a supplementary data source for processing complex queries or providing additional features to users.
+
+### Envisioned Future Architecture
+
+In the future, the architecture could include additional components or improvements, such as:
+
+- Load Balancing and Caching: Implementing load balancing for high traffic handling and caching to reduce the load on the SQL database and Gemini API.
+- Enhanced Security Layers: Adding authentication and access control between the React Web App, Django Application, and Gemini API for improved security.
+
+### Risks and Design Choices
+
+- Data Consistency: Ensuring consistency between the SQL Database and the Gemini API is critical. The chosen architecture mitigates this by using the Django app as a central mediator, avoiding direct dependency between the database and API.
+- Scalability: By separating the Web App and backend services into Docker containers, the system can scale more easily by adding instances as needed.
 
 ## How to use
-
 
 ### Installation 
 
