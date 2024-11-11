@@ -13,6 +13,7 @@ The following were the project's primary research areas:
 - Web Frameworks: Because of its ease of use and interoperability with Python applications, Flask was selected as the backend framework.
 - Environment management: To handle API keys securely, use the dotenv package.
 - Front-end technologies: Using JavaScript, HTML, and CSS to create an intuitive user interface.
+
 The team also discovered that, when using similar products, the user often needs to have a good idea of what types of unit tests they want to do or give a detailed explanation of the context. Our tool aims to hold the hand of user's who are a bit more lost in this process by providing constructive evaluations and brainstorming suggestions on where to get started in the testing. Moreover, when speaking to most AI chatbots, usually the user has to copy and paste the suggested changes on to their files, our product aims to cover that process, cutting down even more time.
 
 # Domain Analysis
