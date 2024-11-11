@@ -47,9 +47,11 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+The backend runs in python. It's in python that we make API requests to Gemini and that we host a Flask server to handle http requests from the frontend.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+The frontend runs in Vite, a React framework.
+
+Each of these is it's own docker container. We have a docker-compose.yaml file in order for these containers to be able to communicate between them.
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
