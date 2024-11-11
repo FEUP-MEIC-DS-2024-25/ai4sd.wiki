@@ -66,7 +66,13 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+In order to use TeXes, you simply need to run the docker containers on the main directory.
+
+`
+docker-compose up --build
+`
+
+Next, simply input your test on the input box!
 
 ## How to contribute
 
