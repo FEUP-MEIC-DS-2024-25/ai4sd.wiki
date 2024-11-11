@@ -20,8 +20,8 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
 * AI for Requirements Engineering. Supervised by Daniel Pinho. Classes 1MEIC03 and 1MEIC04.
   * [1MEIC04T01: RRBuddy](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T01:-RRBuddy)
   * [1MEIC04T02: ReqToStory](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T02:-ReqToStory)
-  * [1MEIC04T04: OptiReQ](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T04:-OptiReQ)
   * [1MEIC04T03: Speech2Text](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T03:-Speech2Text)
+  * [1MEIC04T04: OptiReQ](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC04T04:-OptiReQ)
   * [1MEIC03T01: FeatureCraft](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC03T01:-FeatureCraft)
   * [1MEIC03T02: DiagramIt](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC03T02:-DiagramIt)
   * ...
