@@ -21,8 +21,7 @@ The team also discovered that, when using similar products, the user often needs
 ![Class Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/class_diagram.png)
 
 ## Activity Diagram
-
-## Sequence Diagram
+![Activity Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/activity_diagram.png)
 
 # Architecture and design
 The client-server model serves as the foundation for the architecture:
@@ -58,6 +57,8 @@ Below is the Figma prototype done during Sprint 0, which aims to illustrate how 
 ![Suggestions](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot2.gif)
 ## Chatting (Prototype)
 ![Chatting](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot3.gif)
+## Running the code
+![Demo](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/demo.gif)
 
 # How to contribute
 Right now the team is still working on adapting the initial product into the provided frontend framework and many specifics aren't fully defined yet. So if someone wants to contribute, there aren't many rules to follow, as long as it contributes to the overall goal of improving the experience of unit testing. More instructions on how to contribute should be given in later Sprints, when the product is further along in development.
