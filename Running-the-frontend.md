@@ -35,7 +35,7 @@ _If some error happens during the `docker-compose up` first command, running it 
 
 ## Using npm and nvm
 This version was not tested, so report improve this as needed:
-- Install (nvm)[https://github.com/nvm-sh/nvm] / (nvm-windows)[https://github.com/coreybutler/nvm-windows]
+- Install [nvm](https://github.com/nvm-sh/nvm) / [nvm-windows](https://github.com/coreybutler/nvm-windows)
 - Use `nvm` to install `npm 18.8` _(Seems to be the version used by the project)_
 - Go to the frontend directory `cd frontend/webapp/`
 - run `npm install`
@@ -46,4 +46,5 @@ _The page may have a compile error due to a `module not found`. Simply go to `sr
 
 ## Edits
 - 11/11/2024 - Marco Costa (T04G01) - Created document.
+- 11/11/2024 - Marco Costa (T04G01) - Fixed links to nvm.
 
