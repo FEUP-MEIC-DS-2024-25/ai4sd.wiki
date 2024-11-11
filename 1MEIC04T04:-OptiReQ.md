@@ -26,6 +26,10 @@ DOORS Next is a widely-used tool for managing requirements, enabling teams to ca
 - **Complexity**: Has a steep learning curve, which can make it challenging for new users or smaller teams without dedicated training.
 - **Cost**: Can be expensive, particularly for small to medium-sized businesses that don’t need the full suite of enterprise-level features.
 - **Heavyweight for Simple Projects**: The extensive features and complexity may be unnecessary for simpler projects, potentially leading to inefficiencies in smaller teams.
+
+## Sequence Diagram
+
+![diagram](https://github.com/user-attachments/assets/d742ea1c-899e-4dfa-b691-903c72b5a2cd)
  
 ## Domain Analysis 
  
