@@ -35,12 +35,12 @@ One possible disadvantage is that ReqToStory lacks the broader project managemen
 
 
 ## Domain Analysis
-# Conceptual data model
+### Conceptual data model
 ![DomainModel](https://github.com/user-attachments/assets/4847eed2-f3c5-46f4-819b-49d7c78ef959)
 
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
-# Sequence diagram 
+### Sequence diagram 
 ![activity](https://github.com/user-attachments/assets/f62420c0-4ced-4b10-894a-194c9585f38e)
 
 
