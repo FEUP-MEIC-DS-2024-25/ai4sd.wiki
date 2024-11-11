@@ -30,7 +30,7 @@ The client-server model serves as the foundation for the architecture:
 - Server: A Flask application that responds to HTTP requests, interacts with the Gemini model, and provides the tests that have been generated.
 - AI integration: The backend and the Gemini model are linked by the google.generativeai library.
 
-# Main Uses of Technologies
+# Technologies
 - Routes and API interactions are managed by the Flask application.
 - Gemini API integration: Uses a secure API key to configure generative AI.
 - Simple interface with a text field and a button to transfer code is known as the front-end interface.
@@ -40,12 +40,8 @@ The client-server model serves as the foundation for the architecture:
 - AI response: After receiving the created tests, the server creates a prompt and transmits it to the Gemini model.
 - Client response: A JSON response containing the tests is sent back by the server.
 
-
 # Development guide
-A new developer should have some basic programming skills in the Python language, as well as knowing how to work in React for web development, since that will be the basis for the project. It's also crucial to understand how testing code works, and more specifically how unit testing can improve a product. This guide should be expanded in future Sprints.
-
-
-Describe coding conventions and other guidelines adopted by the team(s).
+A new developer should have some basic programming skills in the Python language, as well as knowing how to work with Next.js for web development, since that will be the basis for the product to interact with the Gemini API. It's also crucial to understand how testing code works, more specifically how unit testing can improve a product. This guide should be expanded in future Sprints.
 
 # Security concerns
 Since the team hasn't started working with the provided frontend yet, security measures haven't started being considered as of the end of Sprint 0.
@@ -63,7 +59,7 @@ Below is the Figma prototype done during Sprint 0, which aims to illustrate how 
 ![Chatting](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot3.gif)
 
 # How to contribute
-More instructions on how to contribute should be given in later Sprints, when the product is further along in development.
+Right now the team is still working on adapting the initial product into the provided frontend framework and many specifics aren't fully defined yet. So if someone wants to contribute, there aren't many rules to follow, as long as it contributes to the overall goal of improving the experience of unit testing. More instructions on how to contribute should be given in later Sprints, when the product is further along in development.
 
 # Contributions
 [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
