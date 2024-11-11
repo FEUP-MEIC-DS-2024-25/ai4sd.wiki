@@ -31,6 +31,7 @@ The client-server model serves as the foundation for the architecture:
 - AI integration: The backend and the Gemini model are linked by the google.generativeai library.
 
 # Technologies
+The statements below are related to our original product from Sprint 0, before integrating it into the provided frontend that uses Next.js. The below points will be updated in the future.
 - Routes and API interactions are managed by the Flask application.
 - Gemini API integration: Uses a secure API key to configure generative AI.
 - Simple interface with a text field and a button to transfer code is known as the front-end interface.
