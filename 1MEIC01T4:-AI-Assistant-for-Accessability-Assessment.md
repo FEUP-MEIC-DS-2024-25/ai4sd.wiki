@@ -19,10 +19,11 @@ In contrast, our AI assistant for accessibility evaluation offers real-time acce
 
 ## Domain Analysis
 
-![Blank diagram](https://github.com/user-attachments/assets/bc03c5ab-e154-4879-81cd-256b69403cfd)
+![Domain Model](https://github.com/user-attachments/assets/bc03c5ab-e154-4879-81cd-256b69403cfd)
 
 ## Architecture and design
-![Flowchart (1)](https://github.com/user-attachments/assets/7b36ce79-ad2a-4bc0-a332-835617b2a738)
+
+![Architecture diagram (1)](https://github.com/user-attachments/assets/d9d93342-1bd8-4dd6-911d-3735b6543551)
 
 ## Technologies
 
