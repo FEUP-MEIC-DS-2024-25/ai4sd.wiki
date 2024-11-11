@@ -54,7 +54,8 @@ We would say the main and most important would be the use of the Gemini API, an 
 
 The second most important technology we are using is Docker, an open source container service provider, to deploy the application. It is an easy and powerful way to run our tool. 
 
-The next technology is JavaScript/TypeScript. This technology is being used to deal with the front-end and back-end of the application. 
+The next technology is JavaScript/TypeScript. This technology is being used to deal with the frontend of the application. 
+To the backend, we used Python.
 
 We are also using CSS, to organize and style the user interface the way we think would make sense. We are aware that maybe in the future we will be using a generalized UI across projects, but for now, we are using our own designed user interface. 
 
