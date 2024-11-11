@@ -28,6 +28,7 @@ The client-server model serves as the foundation for the architecture:
 - Client: An online interface that lets users put their code and initiate the creation of tests.
 - Server: A Flask application that responds to HTTP requests, interacts with the Gemini model, and provides the tests that have been generated.
 - AI integration: The backend and the Gemini model are linked by the google.generativeai library.
+![Architecture Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/architecture.png)
 
 # Technologies
 The statements below are related to our original product from Sprint 0, before integrating it into the provided frontend that uses Next.js. These points will be updated in the future.
