@@ -42,18 +42,16 @@ The client-server model serves as the foundation for the architecture:
 
 
 # Development guide
+A new developer should have some basic programming skills in the Python language, as well as knowing how to work in React for web development, since that will be the basis for the project. It's also crucial to understand how testing code works, and more specifically how unit testing can improve a product. This guide should be expanded in future Sprints.
 
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.
-
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 
 Describe coding conventions and other guidelines adopted by the team(s).
 
 # Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+Since the team hasn't started working with the provided frontend yet, security measures haven't started being considered as of the end of Sprint 0.
 
 # Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+During Sprint 0 the team focused on experimenting with ideas and concepts, so the method for quality assurance wasn't the biggest priority. However, there are plans to test the usefulness of the product with some open sources applications, one of them being the UNI app.
 
 # How to use
 Below is the Figma prototype done during Sprint 0, which aims to illustrate how the user would take advantage of the 3 main functions of the product.
@@ -65,9 +63,7 @@ Below is the Figma prototype done during Sprint 0, which aims to illustrate how 
 ![Chatting](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot3.gif)
 
 # How to contribute
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment.
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+More instructions on how to contribute should be given in later Sprints, when the product is further along in development.
 
 # Contributions
 [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
