@@ -75,12 +75,14 @@ Cons:
 These platforms informed our approach to designing a solution for our simulator project.
 
 ## Domain Analysis
+This domain analysis provides an overview of the system's interactions, allowing for diagram generation and customization based on user inputs. It explains how specifications are translated into PlantUML code and graphics, making dependencies and user interaction flow more clear.
+![diagram2](https://github.com/user-attachments/assets/bec3b9c6-3020-4d15-b3a9-a34362443c7a)
 Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
 
 ## Architecture and design
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts.
+This overview of the architecture and design demonstrates the modular structure of the system and how the Frontend, Backend, and External Services components all work together.
+![Diagrama em branco (2)](https://github.com/user-attachments/assets/00bd9f16-e3b9-480f-9d69-563793312b31)
 
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
 ## Technologies
 For DiagramIt, we will leverage a combination of powerful, efficient technologies: Node.js, MongoDB, React, and Material-UI. Here's why each is ideal for this project:
