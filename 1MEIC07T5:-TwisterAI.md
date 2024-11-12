@@ -98,6 +98,8 @@ As the project is currently in a prototype phase, quality control has not been f
 
 Since we don't have an implementation for the frontend yet, the only way to use it is to clone the repository and run the test generation for each language locally.
 
+How to setup and work with Gemini in this project: [Instructions for Gemini](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/blob/main/gemini/README.md)
+
 How to run the project in Python: [Instructions for Python](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/blob/main/python/README.md)
 
 How to run the project in JavaScript: [Instructions for JavaScript](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/blob/main/javascript/README.md)
