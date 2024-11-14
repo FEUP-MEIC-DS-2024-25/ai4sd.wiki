@@ -69,9 +69,9 @@ The development process is based on Scrum and LeSS Huge, fine-tuned for the cont
 
 Details about the process can be found [here](Process).
 
-## Infrastructure
+## Architecture
 
-The infrastructure overview can be found [here](https://github.com/cosmicblackcat/feup-ds-24-25-infra).
+The architecture overview can be found [here](Architecture).
 
 ## Development Practices
 
