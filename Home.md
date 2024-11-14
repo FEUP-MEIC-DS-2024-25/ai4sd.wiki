@@ -60,7 +60,7 @@ Since software development is a very broad topic, we will focus on supporting Ag
 All teams will collaborate to architect, design, build, deploy and operate the overall system.
 
 The overall system architecture follows a Retrieval Augmented Generation (RAG) style. The chosen technological stack is from Google Cloud Platform.
-Details about the AI4SD architecture are documented [here](Architecture).
+Details about the AI4SD technological architecture are documented under the name of [The Hero Alliance, here](Infrastructure).
 
 Details about running the frontend locally are documented [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/Running-the-frontend). 
 ## Development Process
