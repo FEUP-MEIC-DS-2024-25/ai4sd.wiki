@@ -69,9 +69,6 @@ The development process is based on Scrum and LeSS Huge, fine-tuned for the cont
 
 Details about the process can be found [here](Process).
 
-## Infrastructure
-The architecture overview can be found [here](Infrastructure).
-
 ## Development Practices
 
 The complete list of best development practices enforced can be found [here](Practices).
