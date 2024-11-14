@@ -75,19 +75,12 @@ This section provides a comprehensive guide to setting up, running, and working 
   python3 manage.py runserver
   ```
 
-## Security concerns
-XXXXXXXXX
-
 ## Quality assurance
 On the quality side of our software, we will focus on ensuring robustness and functionality through acceptance tests and unit tests. 
 
 Unit tests will be applied to specific components of the code, checking that each unit of functionality operates correctly and in isolation. These tests help to identify and correct problems in the early stages of development, which contributes to more reliable and maintainable code. 
 
 Acceptance tests will be carried out to ensure that SPARK meets the requirements and expectations we have, validating the system's behavior in real scenarios. With this dual approach, we can align technical quality and user satisfaction.
-
-## How to use
-
-XXXXXXXXX
 
 ## Contributions
 This work was carried out equally by all members.
