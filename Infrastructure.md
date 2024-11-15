@@ -125,9 +125,9 @@ All cloud run services should be run on Docker containers. This is to prevent "b
 
 1. **Building the Docker Image**:
    - Navigate to the folder containing your superhero code.
-   - Run the following command to build your image, replacing `class-number` with your class number and `group-number` with your group number:
+   - Run the following command to build your image, replacing `class-number` with your class number and `team-number` with your team number:
      ```bash
-     docker build --platform linux/amd64 -t gcr.io/hero-alliance-feup-ds-24-25/superhero-0<class-number>-0<group-number>:latest .
+     docker build --platform linux/amd64 -t gcr.io/hero-alliance-feup-ds-24-25/superhero-0<class-number>-0<team-number>:latest .
      ```
 
 2. **Configuring Docker to work with Google Cloud Platform**
@@ -139,7 +139,7 @@ All cloud run services should be run on Docker containers. This is to prevent "b
 2. **Pushing the Image**:
    - After building the image, push it to Google Container Registry:
      ```bash
-     docker push gcr.io/hero-alliance-feup-ds-24-25/superhero-0<class-number>-0<group-number>:latest
+     docker push gcr.io/hero-alliance-feup-ds-24-25/superhero-0<class-number>-0<team-number>:latest
      ```
 
 ## **4. Other important remarks**
