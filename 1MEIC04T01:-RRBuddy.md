@@ -23,7 +23,10 @@ In summary, linked research shown that models such as SVM, LSTM, and ChatGPT can
 
 ## Domain Analysis
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+<p align="center" id="sequence-diagram">
+    <img src="https://github.com/user-attachments/assets/6490ba4f-c168-40d0-a577-eae245cf0704">
+    <p align="center">Figure 1: Sequence Diagram</p>
+</p>
 
 ## Architecture and design
 
