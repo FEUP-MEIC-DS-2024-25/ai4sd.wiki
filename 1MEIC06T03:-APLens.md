@@ -59,8 +59,6 @@ The back-end was built in Python, more precisely, Django. A powerful and pragmat
 
 # How to contribute
 
-🔧
-
 ## Frontend
 
 First, install the dependencies of the project
