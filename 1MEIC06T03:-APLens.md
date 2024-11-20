@@ -35,29 +35,16 @@ Architectural patterns on the cloud engineering context.
 # Technologies
 
 ## Frontend
-
 For the implementation of the front-end **ReactJS** was the clear choice. It offers a component based architecture that helps isolating each components logic and, therefore, development. It's fast and scalable. For style, we picked **Tailwind** as it easily adapts to the ReactJS development process.
 
 ## Backend
-The back-end was built in Python, more precisely, Django. A powerful and pragmatic framework that combines the ease of use of Python and many buil-in operations ideal for creating a simple server.  
+The back-end was built in **Python**, more precisely, **Django**. A powerful and pragmatic framework that combines the ease of use of Python and many buil-in operations ideal for creating a simple server.  
+
+## Storage
+
+We use **Firestore** - a cloud NoSQL database - to store user query histories. This way, our users will be able to consult older queries.
 
 # Development guide
-
-🔧
-
-# Security concerns
-
-🔧
-
-# Quality assurance
-
-🔧
-
-# How to use
-
-🔧
-
-# How to contribute
 
 ## Frontend
 
@@ -88,6 +75,42 @@ Run `backend/manage.py`
 Run `start_servers.sh` to automatically initialize both backend and frontend.
 
 `./start_servers.sh` 
+
+# Security concerns
+
+🔧
+
+# Quality assurance
+
+🔧
+
+# How to use
+
+1. Choose the repository you want to analyze!
+   - If the repository is private provide us with its access token.
+2. Pick the Pattern you want to analyze
+3. Submit and wait for your results!
+
+# How to contribute
+
+## 0. Prerequisits
+
+Be sure to have all the needed technologies installed (check them [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T03:-APLens#technologies))
+
+## 1. Cloning the repository
+
+### Use a password-protected SSH key
+
+`git clone git@github.com:FEUP-MEIC-DS-2024-25/T06_G03.git`
+
+### Clone using the web URL
+
+`git clone https://github.com/FEUP-MEIC-DS-2024-25/T06_G03.git`
+
+## 2. Contribute!
+
+- If you have any suggestion or bug report feel free to open an issue!
+- Feel free to contribute by making a Pull Request!
 
 # Contributions - [Team 3](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/team3.md)
 
