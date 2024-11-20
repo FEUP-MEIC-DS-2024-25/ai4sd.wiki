@@ -71,3 +71,12 @@ React is popular JavaScript library for building user interfaces. Since its very
 ### Docker
 
 Docker is a platform for containerization, enabling the packaging and deployment of applications. It is used in web development and website hosting because it simplifies the deployment, management, and scaling of applications. 
+
+
+
+## Contributions
+
+* Team 4
+  * Afonso Abreu
+  * André Leonor (SM)
+  * Hugo Almeida (PO)
