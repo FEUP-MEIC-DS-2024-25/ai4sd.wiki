@@ -81,7 +81,8 @@ Document any APIs, formats and protocols needed for development (but don't forge
 Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+
+Since we are using Gemini API we need to be carefull with they keys. If they get stored (hardcoded in source code, shared insecurely) are at risk of being leaked, which can compromise the system. To fix this we use our own key as an enviroment variable. In order to an user not get acess to another user conversation we will implement a login system.
 
 ## Quality assurance
 Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
