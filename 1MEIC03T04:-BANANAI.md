@@ -11,6 +11,18 @@ We also tried to use GLM-4 but the implementation was being too difficult so it 
 
 ## Domain Analysis
 
+### Domain Diagram
+
+![image](https://github.com/user-attachments/assets/a9a72ff2-a3c6-47f3-b0de-7ed05b2ec3f1)
+
+User: The user of the application
+Chat: The chat were the conversation between the user and the AI happens to create the wireframe
+Prompt: The textfile of the document submitted by the user
+Response: The response from the LLM countaining the code for the wireframe that will be turned into an image
+
+### Sequence Diagram
+
+![image](https://github.com/user-attachments/assets/963b6ea2-f157-4f25-b371-644ec9d22339)
 
 
 
