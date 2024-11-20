@@ -19,7 +19,7 @@ Discuss, estimate, break down, specify as much as needed, and order PBIs (especi
 
 ## Product Increment
 Increment clearly adds value to the end-users.
-Increment description exists and mentions closed PBIs (CHANGELOG.md).
+Increment description exists and mentions closed PBIs (CHANGELOG.md), PBIs that reached the status of "Done Done Done", satisfying all the conditions of the [Definition of Done (DoD)](Definition-of-Done).
 Increment is appropriately tagged in version control.
 Increment has been delivered to servers and they are accessible.
 Undelivered items are incorporated again into the Product Backlog.
