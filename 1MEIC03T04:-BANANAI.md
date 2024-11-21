@@ -76,6 +76,9 @@ Docker is a platform for containerization, enabling the packaging and deployment
 ##  Development guide
 
 1. Create your Gemini API key and add the key to the enviroment variables. 
+2. Run the backend in the backend folder with the command "node app.js"
+3. Run the frontend in the frontend folder with the command "npm run dev"
+
 
 ## Security concerns
 
