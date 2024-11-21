@@ -95,9 +95,7 @@ The user will send a pdf file of their requirement document. Then by clicking ge
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+Just fork and follow the How to Develop tab. Then follow our scrum board in order to improve and expand our work.
 
 
 
