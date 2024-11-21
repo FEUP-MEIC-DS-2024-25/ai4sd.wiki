@@ -74,11 +74,8 @@ Docker is a platform for containerization, enabling the packaging and deployment
 
 
 ##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
-
-Describe coding conventions and other guidelines adopted by the team(s).
+1. Create your Gemini API key and add the key to the enviroment variables. 
 
 ## Security concerns
 
