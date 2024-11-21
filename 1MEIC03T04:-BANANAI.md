@@ -90,7 +90,8 @@ The process will test the tool's ability to identify patterns, parse requirement
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+The user will send a pdf file of their requirement document. Then by clicking generate graph, the application will turn the requirement document into a wireframe image with the help of the Gemini API. 
+
 
 ## How to contribute
 
