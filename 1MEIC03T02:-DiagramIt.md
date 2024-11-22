@@ -81,8 +81,7 @@ Include high-level class diagram with key domain concepts. Complement this diagr
 
 ## Architecture and design
 This overview of the architecture and design demonstrates the modular structure of the system and how the Frontend, Backend, and External Services components all work together.
-![Diagrama em branco (2)](https://github.com/user-attachments/assets/00bd9f16-e3b9-480f-9d69-563793312b31)
-
+![Diagrama em branco (2)](https://github.com/user-attachments/assets/7820216d-634e-48fd-b9eb-0771d79e0c02)
 
 ## Technologies
 For DiagramIt, we will leverage a combination of powerful, efficient technologies: Node.js, MongoDB, React, and Material-UI. Here's why each is ideal for this project:
