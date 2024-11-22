@@ -78,7 +78,7 @@ Run `start_servers.sh` to automatically initialize both backend and frontend.
 
 # Security concerns
 
-🔧
+As our tool allows for the analysis of private repositories, we intend their data to remain that way. Therefore, we assure no data coming from a private repository will be used to train LLM models.
 
 # Quality assurance
 
