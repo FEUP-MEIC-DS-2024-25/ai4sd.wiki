@@ -81,10 +81,6 @@ For Sprint 0, developments have been made in both the frontend and the backend. 
 
 These implementations have informed us of the challenges that are yet to come. How do we increase the usability of the user? How do we maintain the performance and consistency of results of the GeminiAPI? How do we increase the features of the extension in a way that makes sense? How do we deal with errors? How do we deal with repository commits of the diagrams? All of these questions have surged after the development of Sprint 0 and hopefully will be resolved in future iterations.
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
-
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
-
 ##  Development guide
 
 #### Prerequisites
@@ -118,14 +114,9 @@ Throughout the development of the extension during the Sprint, it was found a no
 
 Another problem might be of a user trying to confuse the system by making the code that he selected be a AI command or instruction that makes the Gemini LLM respond in a negative way, potentially dangerous. Since the Gemini is tasked to translate the code, it shouldn't take the user input as an instruction, but as a block of code, however it could be somehow possible and if so a big security problem could arise if no action is taken. 
 
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
-
 ## Quality assurance
 
 For Quality Assurance, for now it has been thought of creating Unit Tests to verify certain functionalities of the extension. More particularly, testing of individual sectors of code inside of the extension frontend, and also a verification of PlantUML code results provided by the GeminiAPI. 
-
-
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
 
 ## How to use
 
