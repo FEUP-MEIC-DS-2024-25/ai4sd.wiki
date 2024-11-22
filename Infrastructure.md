@@ -93,8 +93,8 @@ All cloud run services should be run on Docker containers. This is to prevent "b
 
 ---
 
-## **3. [OUTDATED] ~~ Setting Up Your Environment and Interacting with Cloud Resources ~~ ** 
-== a new version will be released by Monday, 25th November ==
+## **3. [OUTDATED] Setting Up Your Environment and Interacting with Cloud Resources ** 
+** a new version will be released by Monday, 25th November **
 
 ### **Step 1: Install Required Tools**
 
