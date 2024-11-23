@@ -32,7 +32,7 @@ In summary, linked research shown that models such as SVM, LSTM, and ChatGPT can
 
 <p align="center" id="architecture-uml">
     <img src="https://github.com/user-attachments/assets/6b951feb-04a0-4015-8dfe-75aefafa4c31">
-    <p align="center">Figure 1: Architecture UML</p>
+    <p align="center">Figure 2: Architecture UML</p>
 </p>
 
 The architecture consists of four primary components, each fulfilling a specific role within the application:
@@ -41,6 +41,15 @@ The architecture consists of four primary components, each fulfilling a specific
 - **Backend**: The backend serves as the core of our project, handling all processing tasks except for the classification itself. In the event of scaling the application, the backend is the component that should be partitioned first, as many of its processes can be distributed across multiple servers.
 - **LLM Endpoint**: This is where the magic happens. Utilizing one of the supported Large Language Models (LLMs), and guided by the prompt engineered by the backend, the LLM classifies the document and returns the response to the backend.
 - **Database**: RRBuddy also includes a database for storing the history of user interactions, enabling a comprehensive record of all activities and facilitating future reference.
+
+## Sprint 1 Retropective
+
+During Sprint 1, we accomplished all the tasks we wanted during this sprint.
+
+<p align="center" id="Backlog-Sprint1">
+    <img src="https://github.com/user-attachments/assets/a6b88f1c-8518-4df9-ad99-8649113d7686">
+    <p align="center">Figure 3: Final Backlog in Sprint 1</p>
+</p>
 
 
 ## Technologies
