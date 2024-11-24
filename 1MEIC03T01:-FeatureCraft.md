@@ -72,7 +72,7 @@ pip install -r requirements.txt
 ```
 
 #### Check API
-If using docker to check API specifications use address `http://localhost:8082`
+If using docker to check API specifications use address `http://localhost:8082`.
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
