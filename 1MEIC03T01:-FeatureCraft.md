@@ -44,6 +44,25 @@ Document any APIs, formats and protocols needed for development (but don't forge
 
 Describe coding conventions and other guidelines adopted by the team(s).
 
+### Prerequisites
+
+#### Environment Variables
+
+To run the project, create a `.env` file with the following fields:
+- **`LLM_API_KEY`**: Set to your Gemini API key.
+- **`CORS_URL`**: The URL used by the frontend (e.g., `http://localhost:3000`).
+- **`GOOGLE_APPLICATION_CREDENTIALS`**: 
+  - If using Docker: Set this to `/app/firebase.json` (precise value).
+  - If running locally: Provide the full local path to your Firebase credentials file.
+
+#### Dependencies
+
+Before running the app, ensure all Python dependencies listed in `requirements.txt` are installed. Use the following command:  
+```bash
+pip install -r requirements.txt
+```
+
+
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
