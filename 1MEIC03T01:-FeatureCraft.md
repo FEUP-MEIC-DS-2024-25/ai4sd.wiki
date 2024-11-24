@@ -38,11 +38,7 @@ During sprint 0, our team built a basic prototype that receives user messages, s
 
 
 ##  Development guide
-[//]: # (Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.)
-
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
-
-Describe coding conventions and other guidelines adopted by the team(s).)
+[//]: # (Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above). Describe coding conventions and other guidelines adopted by the team(s).)
 
 ### Prerequisites
 
