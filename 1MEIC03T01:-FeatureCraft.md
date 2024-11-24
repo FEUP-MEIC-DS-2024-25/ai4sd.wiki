@@ -36,6 +36,22 @@ Our project utilizes Python for backend processing and AI integration, and JavaS
 
 During sprint 0, our team built a basic prototype that receives user messages, sends them to the Gemini API, and displays the responses back to the user. This established the core functionality of our product.
 
+## Sprint 1 Retrospective
+
+### What Went Well
+- **Full Completion of PBIs:** The team successfully delivered all PBIs planned for the sprint, including:
+  - Refining feature suggestions through conversation.
+  - Incorporating project business objectives into feature suggestions.
+  - Generating a list of features aligned with business value.
+- **Goal Alignment:** Team members worked cohesively, ensuring objectives were met efficiently.
+
+### What Could Be Improved
+- **Communication with Other Groups**: Proactive interaction with external teams was limited, which may have delayed collaborative opportunities.
+- **Clearer Direction Across Assistants:** Better collaboration with other teams is needed to define shared features and reusable components. A unified path forward would prevent duplication and improve resource utilization.
+
+### Action Items
+- Schedule early alignment meetings with other teams in the sprint.
+- Define and document shared components and features for consistency across assistants.
 
 ##  Development guide
 [//]: # (Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.Document any APIs, formats and protocols needed for development but don't forget that public APIs should also be accessible from the "How to use" above. Describe coding conventions and other guidelines adopted by the team.)
