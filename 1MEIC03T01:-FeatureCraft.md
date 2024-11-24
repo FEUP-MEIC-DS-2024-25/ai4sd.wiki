@@ -67,8 +67,8 @@ pip install -r requirements.txt
 #### Using Docker
 1. Ensure Docker and Docker Compose are installed on your machine. Also make sure that the credentials for firebase are on the root directory of the project with the correct name `firebase.json`
 2. Run the following command to start the project:
-   ```bash
-   docker-compose up
+```bash
+docker-compose up
 ```
 
 #### Check API
