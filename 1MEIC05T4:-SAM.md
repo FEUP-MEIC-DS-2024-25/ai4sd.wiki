@@ -54,7 +54,7 @@ For the **back-end**, we selected **Go** due to its simplicity, high performance
 
 In **Sprint 0**, we implemented a prototype that focused on setting up both a simple front-end to test that we can actually create interactive interfaces in VSCode and a simple Go back-end to test that we can in fact fetch the issue list from a GitHub repository and provide it to the Gemini agent, together with the code for context, and verify that it solves the problem in natural language. In the future we need to integrate all the services together and solve the problems that may arise from that.
 
-##  Development guide
+##  Development Guide
 
 To contribute to SAM, you’ll need to set up both the front-end (VSCode extension) and back-end (Go server) locally. You can follow these steps to get everything running in a development environment.
 
@@ -71,7 +71,7 @@ cd frontend
 npm install
 ```
 
-After this you need to open the entire project folder in **VSCode**. Inside VSCode, press **F5** (or go to **Run and Debug > Start Debugging**) to start the front-end as an extension in a new VSCode window. This will open a separate instance of VSCode where SAM’s extension will be active, allowing you to interact with it as a user would.
+After this you need to open the entire project folder in **VSCode**. Inside VSCode, run the ```npx esbuild ./src/extension.ts --bundle --platform=node --outfile=./dist/extension.js --external:vscode``` command and press **F5** (or go to **Run and Debug > Start Debugging**) to start the front-end as an extension in a new VSCode window. This will open a separate instance of VSCode where SAM’s extension will be active, allowing you to interact with it as a user would.
 
 #### Back-end (Go Server)
 ```bash
