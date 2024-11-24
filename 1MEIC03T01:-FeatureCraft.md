@@ -62,6 +62,17 @@ Before running the app, ensure all Python dependencies listed in `requirements.t
 pip install -r requirements.txt
 ```
 
+#### Running the Project
+
+#### Using Docker
+1. Ensure Docker and Docker Compose are installed on your machine. Also make sure that the credentials for firebase are on the root directory of the project with the correct name `firebase.json`
+2. Run the following command to start the project:
+   ```bash
+   docker-compose up
+```
+
+#### Check API
+If using docker to check API specifications use address `http://localhost:8082`
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
