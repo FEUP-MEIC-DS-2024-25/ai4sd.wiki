@@ -149,6 +149,10 @@ The extension is not currently published, so the only way to use it is by clonin
 
 Simply clone the repository, take a look at the issues in the scrum board and follow the documentation in this wiki to familiarize yourself.
 
+## Sprint 1 Retrospective
+
+In Sprint 1, we managed to get all the planned PBIs done, and everyone completed their assigned tasks on time. After some discussion, we decided to merge reFactorX with WhatTheDuck and ModifAI. Because of this, we went through the backlog and updated it to focus on USs that hadn’t already been worked on by the other groups, making sure we’re tackling the right priorities moving forward.
+
 ## Contributions
 
  * [Team 4](https://github.com/FEUP-MEIC-DS-2024-25/T08_G04)
