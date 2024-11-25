@@ -61,8 +61,10 @@ In Sprint 0, we developed a system prototype. We created a web page where the us
 
 ## Sprint 1 Retropective
 
-In Sprint 1, we achieved excellent results as a team. All user stories were successfully completed, demonstrating our strong organization and effective collaboration. The team stayed focused and worked efficiently, ensuring that all tasks were delivered on time.
-
+###Keep Doing
+Continue the strong collaboration and teamwork that allowed us to complete all user stories successfully.
+Maintain the focus and efficiency that ensured timely delivery of tasks.
+Preserve the organized approach that kept everyone aligned on goals and expectations.
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
