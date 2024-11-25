@@ -116,13 +116,15 @@ The language chosen for the frontend was **TypeScript**, for multiple reasons:
 * It is easier to maintain and scale when compared to other common frontend languages;
 * With a large community in frontend development, TypeScript offers ample resources to assist in development.
 
-## Prototype Overview
+## Current State Overview
 
-In Sprint 0, we implemented a **fully functional transversal prototype** that not only validated our technology choices but also highlighted potential challenges for the future and the level of effort required to address them, such as the complexities of accessing private GitHub repositories and the effort required for handling authentication and permissions. 
+In Sprint 0 and 1, we implemented a **fully functional transversal program** that not only validated our technology choices but also highlighted potential challenges for the future and the level of effort required to address them, such as the complexities of accessing private GitHub repositories and the effort required for handling authentication and permissions. 
 
-The prototype **automatically detects** the repository the user has opened in VSCode, fetches the **Python files from the remote** main branch and sends them to Gemini for analysis. This functionality is exposed via an API, which is called by the front end when the user requests it through the **command palette**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
+The project includes options for remote repository analysis and local file analysis. In the first case, SARA **automatically detects** the repository the user has opened in VSCode, fetches the **Python files from the remote** main branch, and sends them to Gemini for analysis. In the latter case, the VSCode workspace files are zipped and sent to SARA's backend.
+These functionalities are exposed via an API, which is called by the front end when the user requests it through the **dropdown menu**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
 
 ![DEMO GIF](https://i.imgur.com/fSyPofM.gif)
+
 
 The code for our [frontend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_FrontEnd) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) are available on FEUP-MEIC-DS-2024-25 repositories.
 
@@ -133,7 +135,7 @@ SARA is integrated with GitHub Apps, requiring users to grant access through the
 
 ## How to use
 
-Firstly, install the [SARA GitHub App](https://github.com/apps/ds-sara) on your account. After that, clone both the [frontend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_FrontEnd) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) repositories. 
+Firstly, install the [SARA GitHub App](https://github.com/apps/ds-sara) on your account. After that, clone both the AI4SD [frontend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd) and [SARA backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) repositories. 
 
 To set up the default configurations, create the following `.env` files:
 
@@ -156,7 +158,7 @@ Make sure to **request the GitHub App private key file** (`ds-sara.private-key.p
 
 To run the backend, navigate to the backend directory and execute `make run`. 
 
-To run the frontend, open the frontend project in a new VSCode window and press F5. This will launch a new window where the SARA VSCode extension will be active. In this window, open any GitHub remote repository with Python files. Then, press Ctrl+Shift+P, and search for the command `SARA: Check architectural patterns`. Select it and wait for the results to appear in a markdown file!
+To run the frontend, open the frontend project in the folder `/x-men/frontend` in a new VSCode window. Then, run `npm install` and press F5. This will launch a new window where the AI4SD VSCode extension will be active. In this window, open any GitHub remote repository with Python files. Then, press Ctrl+Shift+P, and search for the command `AI4SD: Artificial Intelligence for Software Development`. Select `SARA`, and choose from the dropdown menu if you'd like your local, or remote repo files analyzed. Finally, wait for the results to appear in a markdown file!
 
 ## Contributions
 
