@@ -125,7 +125,7 @@ These functionalities are exposed via an API, which is called by the front end w
 
 ![DEMO.GIF](https://github.com/user-attachments/assets/7e018631-332e-486a-ae3f-27e7f0935a37)
 
-The code for our [frontend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_FrontEnd) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) are available on FEUP-MEIC-DS-2024-25 repositories.
+The code for our [AI4SD frontend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/frontend) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) are available on FEUP-MEIC-DS-2024-25 repositories.
 
 ## Security concerns
 
