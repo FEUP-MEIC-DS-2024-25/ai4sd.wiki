@@ -168,6 +168,13 @@ The following images illustrate the current features:
 
 ## Sprint 1 Retrospective
 
+### Before:
+![image](https://github.com/user-attachments/assets/f69143eb-d561-4364-866a-d67dd21e3376)
+
+
+### After:
+![image](https://github.com/user-attachments/assets/cab8bc58-bedf-4343-8e5b-4eb1d095f99f)
+
 ### What went well:
 
 In Sprint 1, we successfully completed all the planned PBIs, and everyone managed to finish their assigned tasks on time. We had productive discussions and decided to merge the "reFactorX" plugin with "WhatTheDuck" and "ModifAI." This decision allowed us to consolidate efforts and streamline our approach moving forward.
