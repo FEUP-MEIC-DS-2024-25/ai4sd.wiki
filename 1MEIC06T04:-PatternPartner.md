@@ -142,7 +142,7 @@ The first image illustrates the overall view of the Backlog Board, and from imag
 * Rui – As I mentioned in TPC 5, the team needs to be significantly more communicative and collaborative. Currently, there’s minimal interaction between team members, and everyone seems to be working independently (at least some of us). This lack of synchronization makes tasks take much longer than they should, as we’re often not aligned or working towards the same goals.
 ---
 3. What are things we aren’t sure as of now?
-* Daniel – Right now, I’m not sure how we will be able to integrate our assistant with the general structure. I also don’t know if it would be interesting or not to merge PatternPartner with other assistants from the architecture area.
+* Daniel – Right now, I’m not sure how we will be able to integrate our assistant with the general structure, and if it would be possible/interesting to merge PatternPartner with other assistants from the architecture area.
 * Henrique – No comment.
 * Pedro – No comment.
 * Rui – I’m still trying to fully understand how the shared backend operates and how we’ll integrate our assistant’s backend with the broader system. These aspects remain unclear and require further exploration.
