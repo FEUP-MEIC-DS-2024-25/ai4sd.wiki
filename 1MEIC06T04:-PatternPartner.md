@@ -125,7 +125,7 @@ The first image illustrates the overall view of the Backlog Board, and from imag
 ![Backlog_v01_2](https://github.com/user-attachments/assets/3661f5a7-6c19-4e96-8e06-08a9327744d3)
 ![Backlog_v01_3](https://github.com/user-attachments/assets/804aa51d-7fa3-4079-a6fb-21f11289a9c0)
 ![Backlog_v01_4](https://github.com/user-attachments/assets/d768718c-c617-4aa4-ae1e-66fc25e72249)
-![Backlog_v01_4](https://github.com/user-attachments/assets/d768718c-c617-4aa4-ae1e-66fc25e72249)
+![Backlog_v01_5](https://github.com/user-attachments/assets/808e41ac-13cc-4174-9ef2-d6710ec3b54f)
 
 # Sprint 1 - Sprint Retrospective
 
