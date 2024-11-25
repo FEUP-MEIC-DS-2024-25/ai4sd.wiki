@@ -75,7 +75,7 @@ During Sprint 0, most of the product's concept was concieved and a lot of brains
 
 # The product as of Sprint 1
 During Sprint 1, some much needed quality of life features were added. For instance, the code that the AI assistant provides is now indented with color for better understanding and it's also properly commented. In addition, instead of copy pasting code, the user can select their files directly from file explorer and can also directly save the result into a file on their computer. Besides that, work was done in order to integrate the product into the frontend, but this task is not fully completed yet. A demonstration of the code is available here:
-![Video Demonstration for Sprint 1](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint1_demo.mp4)
+[Link Text](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint1_demo.mp4)
 
 # Contributions
 [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
