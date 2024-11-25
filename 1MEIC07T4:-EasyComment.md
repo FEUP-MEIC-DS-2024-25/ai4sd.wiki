@@ -120,6 +120,7 @@ The teams communication and collaboration alongside incremental coding that ensu
 What went wrong?
 
 Leaving certain tasks for the last minute due to busy schedules was sometimes an issue.
+
 What can we do to improve?
 
 In the next sprint more planned features will be implemented in order to maximize the potential of our extension. So far no major problems were found.
@@ -138,9 +139,7 @@ Explain how to use your tool from an user standpoint. This can include short vid
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+Will be added when the project is closer to completion
 
 ## Contributions
 
