@@ -179,6 +179,11 @@ For the next sprint, we should communicate more with other teams to ensure not-s
 
 The team suggested the idea of weekly "sprint reviews" to gather feedback on the status of the PBIs in progress and, if needed, to adapt the Scrum Board for this sprint, addressing the needs of time, to ensure that: What we aim is feasible for what we can do.
 
+#### Scrum Board
+
+This is our scrum board status at the end of Sprint 1.
+![imagem](https://github.com/user-attachments/assets/fcb39776-c2ab-4389-8a01-de59010fc9e6)
+
 
 ## Contributions
 
