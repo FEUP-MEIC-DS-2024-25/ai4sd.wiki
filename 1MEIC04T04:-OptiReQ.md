@@ -42,7 +42,7 @@ DOORS Next is a widely-used tool for managing requirements, enabling teams to ca
 ### Theme, Epics, etc...
 [AI Assistant Documentation - Opti Req](https://docs.google.com/document/d/1IFn9727xc2GZtxbQSV1H5NyTaCZg2iPnVn36GkB6FWk/edit?usp=sharing)
  
-### Technologies 
+## Technologies 
  
 This project was developed using the **Python programming language**, chosen by our team due to its familiarity among all members and ease of use. Python is well-suited for projects involving machine learning, data processing, and API integration, making it a natural fit for this application.
 
@@ -50,7 +50,7 @@ The **Gemini API** was integrated as a client-sugestion requirement. The motivat
 
 ## Prototype and base Implementation
 
-###Sprint 0
+### Sprint 0
 
 During Sprint 0, we developed a prototype with a basic graphical user interface (GUI) where the user could select a text file as input. This prototype processed the file through the Gemini API and returned a Markdown (MD) file containing changes and improvements based on a predefined prompt. This initial prototype was essential for validating the API integration and understanding the challenges related to data flow and user interface response.
 
@@ -59,11 +59,8 @@ This base implementation will guide the subsequent sprints by highlighting areas
 ## Sprint 1 Retrospective
 We think we were able to achieve the planned tasks for this sprint.
 
-<p align="center" id="Backlog-Sprint1">
-    
-    <p align="center"Final Backlog in Sprint 1</p>
-</p>
- 
+![backlog2](https://github.com/user-attachments/assets/b6e27613-b519-4996-bc05-5da3d0757086)
+
 ##  Development guide 
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.  
  
