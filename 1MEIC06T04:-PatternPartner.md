@@ -117,3 +117,5 @@ Team 4
 * [Henrique Caridade](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/henrique_caridade.md) (SM)
 * [Pedro Pinto](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/pedro_pinto.md)
 * [Rui Martins](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/rui_martins.md)
+
+# Sprint 1 end - Backlog Items
