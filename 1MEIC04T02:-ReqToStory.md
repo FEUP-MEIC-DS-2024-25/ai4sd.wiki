@@ -59,6 +59,11 @@ Since we need a database, we chose to use PostgreSQL. We consider it a good choi
 
 In Sprint 0, we developed a system prototype. We created a web page where the user can submit requirements that will be used to generate user stories. To do so, they have two options: manually enter the requirements in a text box or upload a file containing the list of requirements. This information is sent to the backend, where it is complemented with a text that describes what we expect to obtain from the LLM, including the format of the user stories and acceptance criteria, as well as the structure in which we expect the data to be organized. Finally, the LLM's response is displayed to the user through the interface.
 
+## Sprint 1 Retropective
+
+In Sprint 1, we achieved excellent results as a team. All user stories were successfully completed, demonstrating our strong organization and effective collaboration. The team stayed focused and worked efficiently, ensuring that all tasks were delivered on time.
+
+
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
