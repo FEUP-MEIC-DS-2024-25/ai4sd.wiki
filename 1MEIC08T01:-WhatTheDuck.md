@@ -163,6 +163,27 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
 
 ### Sprint 1
 
+#### Begin
+ 
+<img width="1440" alt="Screenshot 2024-11-25 at 12 33 25" src="https://github.com/user-attachments/assets/4eabfcd9-a8bd-4140-a7b2-a36cbe30f200">
+
+#### End
+
+<img width="1440" alt="Screenshot 2024-11-25 at 12 44 51" src="https://github.com/user-attachments/assets/19de7e25-dd76-41dd-9e5a-a1d10482a9b0">
+
+#### Retrospectives
+
+ * What went well
+    * Multiple refactoring options were added
+    * It is possible to select one or multiple refactoring options to apply at once to your Java file
+    * You can now preview the changes before accepting or rejecting them
+    * This means that we successfully completed all the predefined US for this sprint
+   
+  * What went wrong
+    * We tended to leave tasks until the last minute, so we need to improve our time management moving forward
+
+  * What is still a problem
+    * We have detected no problems so far on our development
 
 ## Contributions
 
