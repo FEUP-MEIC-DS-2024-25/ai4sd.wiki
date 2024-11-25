@@ -91,17 +91,19 @@ Identify main risks and justify the most important choices to show the soundness
 - For now TypeScript, RAG Gemini, VS Code API 
 Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+## Prototype Overview
+
+When pressing the button of our prototype (with a file selected), if it's the first time running, it will ask for a natural language which the comments they wish to be, and then our backend will process the request and send back with the documentation of all functions
 
 ##  Development guide
-
-### Prototype Overview
 
 Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 
 Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Sprint 1 Retrospective
+
+
 
 TODO
 
