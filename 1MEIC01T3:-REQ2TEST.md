@@ -84,12 +84,19 @@ https://github.com/user-attachments/assets/e45df8c3-df80-49a3-ac0c-02e7c38bfab2
 
 ## How to contribute
 
-At the moment we are closing sprint 0. As the team is still developing the project we are always open to ideas, so if you want to contribute to the project, you can always fork, improve, and then make a request.
+At the moment we are closing sprint 1. As the team is still developing the project we are always open to ideas, so if you want to contribute to the project, you can always fork, improve, and then make a request.
 For further details on how to run the project please check the topic: Development Guide
+
+## Sprint 1 - Retrospective
+
+In this sprint we worked a bit on integrating our tool in main.
+We had advances on the database and on the implementation of the backend with the firestore.
+In addition to that, we created a pull request regarding the Avengers Integration with a Guide for the Assistants' Integration into the AI4SD that was shared with everyone.
+Lastly, we worked on some PBIs that we still need to integrate next sprint along with the rest of the unintegrated features, for example, a user is now able to copy the Gherkin code provided by the tool directly to the clipboard with just one click and also the tool is now able to interpret requirements, even if they have gaps or ambiguities, and create acceptance tests from them anyway.
 
 ## Contributions
 
-Link to the factsheets of each team and of each team member. For example:
+Link to the factsheets of each team and of each team member.
 
  * [Team 3](factsheets/team3.md)
    * [Rita Carneiro](factsheets/rita_carneiro.md) (PO)
