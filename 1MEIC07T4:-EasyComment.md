@@ -125,8 +125,6 @@ What can we do to improve?
 In the next sprint more planned features will be implemented in order to maximize the potential of our extension. So far no major problems were found.
 
 
-TODO
-
 ## Security concerns
 
 - Data privacy and confidentiality: Sending code to an external API can expose sensitive information. Code may contain confidential data that must be protected from unhautorized access. To mitigate this problem the user will be allowed to choose which code is sent for comment generation. This reduces the exposure of unnecessary data.
