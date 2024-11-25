@@ -159,6 +159,17 @@ Head to the Extensions section in Virtual Studio Code. Search for `ModifAI` and 
 
 ![ModifAI Mockup](https://github.com/FEUP-MEIC-DS-2024-25/T08_G03/blob/main/images/ModifAI_Mockup.gif)
 
+
+## Sprint 1 - Retrospective
+
+### Positives
+- **Timely Completion**: All US's were completed within the respective time frame.
+- **Open Communication**: A decision was made to integrate our assistant with other groups with similar projects. The group discussed whether to agree or disagree with this integration and all members were openly communicative about it, leading to a collaborative decision-making process. The team reached a collective agreement, ensuring alignment and commitment to the decision.
+
+### Negatives
+- **Lack of communication in other areas**: While communication was effective in some moments, such as decision-making, there were gaps in other aspects, like code development. The team feels there could be more consistent updates on what each member is working on.
+- **Misunderstanding between teams**: There was a little misunderstanding at the end of the sprint while deciding what each team would integrate, due to the fact that our group already had a couple of features done that would be implemented by us but ended up being done by another team without our knowledge.
+
 ## How to contribute
 
 [//]: # (Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.) 
