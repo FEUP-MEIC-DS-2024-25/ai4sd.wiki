@@ -118,18 +118,67 @@ Team 4
 * [Pedro Pinto](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/pedro_pinto.md)
 * [Rui Martins](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/rui_martins.md)
 
+# Sprint 1 - Backlog Items
+The first image illustrates the overall view of the Backlog Board, and from images 2 to 5 is the representation of the remaining PBIs.
+
+![Backlog_v01_1](https://github.com/user-attachments/assets/73b801c7-5c53-499e-9aa6-1fc00aeb7a86)
+![Backlog_v01_2](https://github.com/user-attachments/assets/3661f5a7-6c19-4e96-8e06-08a9327744d3)
+![Backlog_v01_3](https://github.com/user-attachments/assets/804aa51d-7fa3-4079-a6fb-21f11289a9c0)
+![Backlog_v01_4](https://github.com/user-attachments/assets/d768718c-c617-4aa4-ae1e-66fc25e72249)
+![Backlog_v01_4](https://github.com/user-attachments/assets/d768718c-c617-4aa4-ae1e-66fc25e72249)
+
 # Sprint 1 - Sprint Retrospective
 
-* TBD
+1. What did we do well?
+* Daniel – I don’t think there was a thing that went well in this sprint. There was no commitment from anyone to get things done. As a Product Owner, I represent our team, but it is impossible to be representing and guiding a team that doesn’t collaborate. Despite that, I tried to make a small setup of a base exemple so that the developers could have something to work on. 
+* Henrique – No comment.
+* Pedro – No comment.
+* Rui – During the first sprint, I focused on learning as much as possible, diving into tools and frameworks like Docker, Node.js, and React. Coming from a non-Bachelor’s background, there were many concepts and tools I hadn’t encountered before. This sprint was essential for understanding the project and getting a broad overview. However, it wasn’t the most productive sprint in terms of implementing what I learned. Progress on the project was limited, and the sprint felt more like an individual learning experience rather than a team-focused effort.
+---
+2. What can we do better?
+* Daniel – In my opinion, most of the sprint went bad. There was almost no commitment from any of the development team, and there was a clear absence of the Scrum Master in the whole process. Communication was very difficult and there was a clear lack of interest on getting things done. As the Product Owner, my role is hard to do when the team is not actively trying to get things done, and I can’t improve in doing my role the best I can if there is no activity and no feedback from my team regarding whether everyone agrees about the product vision and the organization/relevance of the Product/Sprint Backlog Items.
+* Henrique – No comment.
+* Pedro – No comment.
+* Rui – As I mentioned in TPC 5, the team needs to be significantly more communicative and collaborative. Currently, there’s minimal interaction between team members, and everyone seems to be working independently (at least some of us). This lack of synchronization makes tasks take much longer than they should, as we’re often not aligned or working towards the same goals.
+---
+3. What are things we aren’t sure as of now?
+* Daniel – Right now, I’m not sure how we will be able to integrate our assistant with the general structure. I also don’t know if it would be interesting or not to merge PatternPartner with other assistants from the architecture area.
+* Henrique – No comment.
+* Pedro – No comment.
+* Rui – I’m still trying to fully understand how the shared backend operates and how we’ll integrate our assistant’s backend with the broader system. These aspects remain unclear and require further exploration.
+---
+4. What can we work on right at the beginning of Sprint 2?
+* Daniel – I would say that it’s important that communication starts flowing and everyone starts doing their part. When that happens, the integration of our assistant with the general structure would be a massive step forward, considering the lack of content we have to show so far.
+* Henrique – No comment.
+* Pedro – No comment.
+* Rui – It’s crucial to prioritize completing the file upload system and ensuring we can get a response from Gemini. Achieving this would give us a glimpse of what the final version of the assistant might look like, which could significantly boost team motivation and provide a clearer direction moving forward.
 
-# Sprint 1 - Backlog Items
-* The first print illustrates the whole board view:
-![Backlog_v01_1](https://github.com/user-attachments/assets/73b801c7-5c53-499e-9aa6-1fc00aeb7a86)
-* The second print illustrates more Product Backlog Items (by scrolling further down):
-![Backlog_v01_2](https://github.com/user-attachments/assets/3661f5a7-6c19-4e96-8e06-08a9327744d3)
-* The third print illustrates more Product Backlog Items (by scrolling further down):
-![Backlog_v01_3](https://github.com/user-attachments/assets/804aa51d-7fa3-4079-a6fb-21f11289a9c0)
-* The fourth print illustrates more Product Backlog Items (by scrolling further down):
-![Backlog_v01_4](https://github.com/user-attachments/assets/d768718c-c617-4aa4-ae1e-66fc25e72249)
-* The fifth and last print illustrates the remaining Product Backlog Items (by scrolling to the bottom):
-![Backlog_v01_5](https://github.com/user-attachments/assets/7d45a7e8-d26a-48aa-8cb1-50db6f88fb05)
+# Sprint 1 - Happiness Meters
+This is organized in a list format, with the following scale of satisfaction:
+* Nothing to Show (0/5)
+* Bad (1/5)
+* Below Average (2/5)
+* Average (3/5)
+* Good (4/5)
+* Very Good (5/5)
+---
+1. Daniel evaluating:
+* Henrique - 0
+* Pedro - 0
+* Rui - 4
+---
+2. Henrique evaluating:
+* Daniel - ?
+* Pedro - ?
+* Rui - ?
+---
+3. Pedro evaluating:
+* Daniel - ?
+* Henrique - ?
+* Rui - ?
+---
+4. Rui evaluating:
+* Daniel - 5
+* Henrique - 0
+* Pedro - 0
+---
