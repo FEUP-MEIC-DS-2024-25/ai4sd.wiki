@@ -55,6 +55,35 @@ In the future, the architecture could include additional components or improveme
 - Data Consistency: Ensuring consistency between the SQL Database and the Gemini API is critical. The chosen architecture mitigates this by using the Django app as a central mediator, avoiding direct dependency between the database and API.
 - Scalability: By separating the Web App and backend services into Docker containers, the system can scale more easily by adding instances as needed.
 
+---
+
+## Technologies Used
+
+The system architecture leverages a variety of modern technologies to ensure scalability, security, and seamless user interaction. The following components and tools are integral to the project:
+
+1. **Django Framework**:  
+   The backend of the application is built using the Django framework, which provides a robust environment for implementing the core logic, handling database interactions, and managing API endpoints.
+
+2. **SQL Database**:  
+   For data persistence, an SQL-based relational database is utilized. It stores and manages essential application data, including user credentials, session tokens, and metadata for the GeraldAI system. The database is tightly integrated with the Django application.
+
+3. **React**:  
+   The frontend is developed using React, a JavaScript library known for its efficiency in building dynamic and interactive user interfaces. 
+
+4. **GitHub OAuth Authentication**:  
+   User authentication is handled through GitHub OAuth, which enhances security and simplifies the login process. This ensures that only authenticated users with valid GitHub credentials can access the system.
+
+5. **Gemini Server and API**:  
+   The system integrates with an external service hosted on the **Gemini Server**, accessed through the **Gemini API**. This API provides additional functionality or data necessary for the overall workflow, seamlessly interacting with the Django application.
+
+6. **Docker**:  
+   The application utilizes Docker for containerization, isolating each service (backend, frontend, and third-party integrations) into separate containers. This approach enhances scalability and simplifies the deployment process across different environments.
+
+7. **RESTful APIs**:  
+   Communication between the frontend, backend, and external services is managed using RESTful API principles. This ensures consistent and efficient data exchange throughout the system.
+
+---
+
 ## How to use
 
 ### Installation 
