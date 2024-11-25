@@ -159,6 +159,27 @@ To run the backend, navigate to the backend directory and execute `make run`.
 
 To run the frontend, open the frontend project in the folder `/x-men/frontend` in a new VSCode window. Then, run `npm install` and press F5. This will launch a new window where the AI4SD VSCode extension will be active. In this window, open any GitHub remote repository with Python files. Then, press Ctrl+Shift+P, and search for the command `AI4SD: Artificial Intelligence for Software Development`. Select `SARA`, and choose from the dropdown menu if you'd like your local, or remote repo files analyzed. Finally, wait for the results to appear in a markdown file!
 
+## Sprint Retrospective
+
+### Sprint 1
+
+#### "What went well?"
+
+In our vision, one of the team's strong points during Sprint 1 was the way the team communicated and maintained good collaboration. Another fulcrum was the code quality, following a good GitHub Flow (usage of PRs, approvals, usage of branches for features, etc.), which ensured all the code followed a solid structure, resilient to failures.
+
+#### "What went poorly?"
+
+One of the points that did not help the team during the sprint review was the focus on other AI4SD components and the "neglect" of SARA. Although the other components are fulcral to the whole AI4SD system, the team should continue improving SARA continuously. Another point that decreased the performance of the team during the sprint was the development of parallel projects that took effort from the team members, who weren't able to allocate the desired time to the project.
+
+#### "What can we do to improve?"
+
+For the next sprint, we should communicate more with other teams to ensure not-so-repetitive tasks and be more agile during the sprint, to ensure that some unexpected events upon the sprint are quickly discussed and the sprint planning (PBIs) is modified to take those changes into consideration.
+
+#### "What ideas do we have?"
+
+The team suggested the idea of weekly "sprint reviews" to gather feedback on the status of the PBIs in progress and, if needed, to adapt the Scrum Board for this sprint, addressing the needs of time, to ensure that: What we aim is feasible for what we can do.
+
+
 ## Contributions
 
 Link to the factsheets of each team and of each team-member. For example:
