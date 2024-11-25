@@ -120,4 +120,12 @@ Team 4
 
 # Sprint 1 end - Backlog Items
 * The first print illustrates the whole board view:
-![Backlog_1](https://github.com/user-attachments/assets/73b801c7-5c53-499e-9aa6-1fc00aeb7a86)
+![Backlog_v01_1](https://github.com/user-attachments/assets/73b801c7-5c53-499e-9aa6-1fc00aeb7a86)
+* The second print illustrates more Product Backlog Items (by scrolling further down):
+![Backlog_v01_2](https://github.com/user-attachments/assets/3661f5a7-6c19-4e96-8e06-08a9327744d3)
+* The third print illustrates more Product Backlog Items (by scrolling further down):
+![Backlog_v01_3](https://github.com/user-attachments/assets/804aa51d-7fa3-4079-a6fb-21f11289a9c0)
+* The fourth print illustrates more Product Backlog Items (by scrolling further down):
+![Backlog_v01_4](https://github.com/user-attachments/assets/d768718c-c617-4aa4-ae1e-66fc25e72249)
+* The fifth and last print illustrates the remaining Product Backlog Items:
+![Backlog_v01_5](https://github.com/user-attachments/assets/7d45a7e8-d26a-48aa-8cb1-50db6f88fb05)
