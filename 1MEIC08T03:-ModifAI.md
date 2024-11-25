@@ -48,15 +48,81 @@ The user, having VSCode and a code file opened and the ModifAI extension install
 
 - [Gemini Developer API](https://ai.google.dev) was our elected chatbot, due to the client's requirement of a free-to-use AI assistant.
 
+- [TypeScript](https://www.typescriptlang.org) was our chosen language to develop the extension.
+
 - [VSCode Extension](https://code.visualstudio.com/api/get-started/your-first-extension)
 
 - [Docker](https://docs.docker.com) to help with scalability, portability and consistency.
 
-So far, we've done a very basic integration of the plugin to VSCode, allowing the user to make requests to the assistant.
+So far, the user is able to ask for a refactoring of the entire opened file or a selected part of code.
 
 ##  Development guide
 
-For now, we do not have a development guide.
+### Installation
+
+To make use of this vscode extension, the first step is installing [VsCode](https://code.visualstudio.com/Download).
+
+The user also needs to have node and the node package manager (npm) installed in order to run the extension.
+
+You can verify if these are installed by running the following commands:
+
+```bash
+node -v
+npm -v
+```
+
+If you need to install them, you can do so by following this link [Node](https://nodejs.org/en/download/package-manager).
+
+After having npm installed, you may check if you have typescript installed using the following command:
+
+```bash
+tsc -v
+```
+
+Otherwise, install it using this command:
+
+```bash
+npm install -g typescript
+```
+
+Once all of the software is installed, go to the project directory and run the following command:
+
+```bash
+npm install
+```
+
+This commmand will install all the necessary dependencies.
+
+### Running the extension
+
+To run the extension, press `Ctrl+F5` to `Run Without Debugging`.
+
+This will open a vscode window containing the extension.
+
+Once the extension is running, there are two options to refactor your code.
+
+- **Refactor File**: This command will refactor the entire file for the currently selected editor.
+- **Refactor Selected**: This command will only refactor the currently selected code.
+
+There are two ways to call these commands:
+
+- **Ctrl+Shift+P**: This will open the vscode command palette, containing all the callable commands.
+- **Context Menu**: By right clicking on the piece of code/file, and scrolling to the bottom of the context menu, you can press on the desired command.
+
+The refactored code can be displayed in two ways:
+
+- **Webview**: The default option will create a new vscode window containing a webview of the refactored code and, if enabled, the explanation for said code.
+- **Directly on the editor**: With this option enabled, the refactored code will replace the previous code directly on your editor, and can be accepted or denied via a QuickPick.
+
+In order to change these settings, the user can access the settings page via the ModifAI logo found in the primary sidebar.
+
+### Known Issues 
+
+There is currently an issue with the Gemini API where it returns a badly formatted JSON response. A fix is being worked on; however, a temporary workaround involves resending the prompt when an incorrect response is received. This approach, however, has the potential to create an infinite loop, as the conditions causing the badly formatted response are still unknown.
+
+To address this issue, a limit has been set on the number of retries. This limit can be adjusted in the settings page but may result in longer wait times if the API call fails multiple times. This error has been observed more frequently when refactoring HTML code. However, the amount of data is inconclusive, and the issue has occurred in various unrelated scenarios.
+
+### Code Conventions
 
 The team is adopting the following code conventions:
 
