@@ -127,5 +127,5 @@ Team 4
 ![Backlog_v01_3](https://github.com/user-attachments/assets/804aa51d-7fa3-4079-a6fb-21f11289a9c0)
 * The fourth print illustrates more Product Backlog Items (by scrolling further down):
 ![Backlog_v01_4](https://github.com/user-attachments/assets/d768718c-c617-4aa4-ae1e-66fc25e72249)
-* The fifth and last print illustrates the remaining Product Backlog Items:
+* The fifth and last print illustrates the remaining Product Backlog Items (by scrolling to the bottom):
 ![Backlog_v01_5](https://github.com/user-attachments/assets/7d45a7e8-d26a-48aa-8cb1-50db6f88fb05)
