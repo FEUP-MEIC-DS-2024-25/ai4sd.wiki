@@ -119,6 +119,7 @@ The teams communication and collaboration alongside incremental coding that ensu
 
 What went wrong?
 
+Leaving certain tasks for the last minute due to busy schedules was sometimes an issue.
 What can we do to improve?
 
 In the next sprint more planned features will be implemented in order to maximize the potential of our extension. So far no major problems were found.
