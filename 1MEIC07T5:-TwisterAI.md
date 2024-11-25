@@ -96,13 +96,17 @@ As the project is currently in a prototype phase, quality control has not been f
 
 ## How to use
 
-Since we don't have an implementation for the frontend yet, the only way to use it is to clone the repository and run the test generation for each language locally.
+For now, to run the project, you should clone the repository [T07_G05](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05) and follow the instructions in each README in our repository to run the different components:
 
-How to setup and work with Gemini in this project: [Instructions for Gemini](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/blob/main/gemini/README.md)
+How to run the front-end: [Instructions for front-end](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/frontend/webapp)
 
-How to run the project in Python: [Instructions for Python](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/blob/main/python/README.md)
+How to setup and work with Gemini in this project: [Instructions for Gemini](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/gemini)
 
-How to run the project in JavaScript: [Instructions for JavaScript](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/blob/main/javascript/README.md)
+How to run the project in Python: [Instructions for Python](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/python)
+
+How to run the project in JavaScript: [Instructions for JavaScript](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/javascript)
+
+How to run the project in Java: [Instructions for Java](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/java)
 
 ## How to contribute
 
