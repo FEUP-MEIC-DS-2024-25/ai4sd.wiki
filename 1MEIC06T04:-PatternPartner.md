@@ -118,6 +118,10 @@ Team 4
 * [Pedro Pinto](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/pedro_pinto.md)
 * [Rui Martins](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/rui_martins.md)
 
+# Sprint 1 end - Sprint Retrospective
+
+* TBD
+
 # Sprint 1 end - Backlog Items
 * The first print illustrates the whole board view:
 ![Backlog_v01_1](https://github.com/user-attachments/assets/73b801c7-5c53-499e-9aa6-1fc00aeb7a86)
