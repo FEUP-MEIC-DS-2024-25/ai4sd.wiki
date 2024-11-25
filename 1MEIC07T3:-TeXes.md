@@ -49,11 +49,39 @@ The frontend runs in Vite, a React framework.
 Each of these is it's own docker container. We have a docker-compose.yaml file in order for these containers to be able to communicate between them.
 
 ##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+### Getting Started
+To contribute to the **TeXes** project, follow these steps to set up your development environment:
 
-Describe coding conventions and other guidelines adopted by the team(s).
+1. **Clone the Repository:**
+   ```bash
+   git clone <repository-url>
+   cd T07-G03-main
+   ```
+
+2. **Install Dependencies:**
+   - For the backend:
+     ```bash
+     cd backend
+     pip install -r requirements.txt
+     ```
+   - For the frontend:
+     ```bash
+     cd frontend
+     npm install
+     ```
+
+3. **Build and Run the Application:**
+   - Using Docker:
+     ```bash
+     docker-compose up --build
+     ```
+
+### APIs, Formats, and Protocols
+- **Communication Protocols:**
+  - HTTP for frontend-backend communication.
+- **Data Formats:**
+  - JSON for data exchange between frontend and backend.
 
 ## Sprint 1 Retrospective
 During this first sprint we did a thorough research for the homework and tried to divide our work equally when it was work that involved the whole team, such as the homeworks and we divided the coding responsibilities equally between the developers.
