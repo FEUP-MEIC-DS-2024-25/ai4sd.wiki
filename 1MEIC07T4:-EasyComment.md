@@ -103,6 +103,17 @@ Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Sprint 1 Retrospective
 
+Multipule features were added including:
+
+- VSCode extensions was developed and integrated.
+- The extension reads the entire file and generates comments for all the functions.
+- The extension directly writes comments into the file.
+- Comment suggestions shown before applying them, so the user can decide if they want it or not.
+- Selection of idiom of the generated comments.
+- Scalable and modular server architecture that can be executed in Docker containers and deployed to cloud environments
+
+
+ 
 
 
 TODO
