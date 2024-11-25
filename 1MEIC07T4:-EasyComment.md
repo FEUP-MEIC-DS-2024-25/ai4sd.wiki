@@ -113,7 +113,15 @@ Multipule features were added including:
 - Scalable and modular server architecture that can be executed in Docker containers and deployed to cloud environments
 
 
- 
+ What went well?
+
+The teams communication and collaboration alongside incremental coding that ensured clear and quality code.
+
+What went wrong?
+
+What can we do to improve?
+
+In the next sprint more planned features will be implemented in order to maximize the potential of our extension. So far no major problems were found.
 
 
 TODO
