@@ -29,17 +29,28 @@ DOORS Next is a widely-used tool for managing requirements, enabling teams to ca
 
 ## Sequence Diagram
 
-![diagram](https://github.com/user-attachments/assets/d742ea1c-899e-4dfa-b691-903c72b5a2cd)
+<p align="center" id="SequenceDiagram">
+    <img src="https://github.com/user-attachments/assets/d742ea1c-899e-4dfa-b691-903c72b5a2cd">
+    <p align="center">Figure 1: Sequence Diagram</p>
+</p>
+
  
 ## Domain Analysis 
  
-![domain_analisys](https://github.com/user-attachments/assets/3bee2012-8f1a-4c31-bf28-27b4450f0f6b)
+<p align="center" id="DomainDiagram">
+    <img src="https://github.com/user-attachments/assets/3bee2012-8f1a-4c31-bf28-27b4450f0f6b">
+    <p align="center">Figure 2: Domain Diagram</p>
+</p>
  
 ## Architecture and design
 
-<img src="https://github.com/user-attachments/assets/d183f76c-bac3-4e5c-81ee-2286f6864ba0" alt="diagram" width="500"/>
+<p align="center" id="Architecture">
+    <img src="https://github.com/user-attachments/assets/d183f76c-bac3-4e5c-81ee-2286f6864ba0">
+    <p align="center">Figure 3: Architecture UML</p>
+</p>
 
-### Theme, Epics, etc...
+
+## Theme, Epics, etc...
 [AI Assistant Documentation - Opti Req](https://docs.google.com/document/d/1IFn9727xc2GZtxbQSV1H5NyTaCZg2iPnVn36GkB6FWk/edit?usp=sharing)
  
 ## Technologies 
@@ -59,7 +70,10 @@ This base implementation will guide the subsequent sprints by highlighting areas
 ## Sprint 1 Retrospective
 We think we were able to achieve the planned tasks for this sprint.
 
-![backlog2](https://github.com/user-attachments/assets/b6e27613-b519-4996-bc05-5da3d0757086)
+<p align="center" id="Backlog-Sprint1">
+    <img src="https://github.com/user-attachments/assets/b6e27613-b519-4996-bc05-5da3d0757086">
+    <p align="center">Figure 4: Final Backlog in Sprint 1</p>
+</p>
 
 ##  Development guide 
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.  
