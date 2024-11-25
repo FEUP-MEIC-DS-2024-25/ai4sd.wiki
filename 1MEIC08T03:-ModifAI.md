@@ -163,7 +163,7 @@ Head to the Extensions section in Virtual Studio Code. Search for `ModifAI` and 
 
 [//]: # (Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.) 
 
-If you want to help us develop this project, contact the Scrum Master (SM).
+If you want to help us develop this project, take a look at the [Development Guide](#development-guide).
 
 ## Contributions
 
