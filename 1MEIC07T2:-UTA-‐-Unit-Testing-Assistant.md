@@ -31,7 +31,7 @@ The client-server model serves as the foundation for the architecture:
 ![Architecture Diagram](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/architecture.png)
 
 # Technologies
-The statements below are related to our original product from Sprint 0, before integrating it into the provided frontend that uses Next.js. These points will be updated in the future.
+The statements below are subjected to change in the future.
 - Routes and API interactions are managed by the Flask application.
 - Gemini API integration: Uses a secure API key to configure generative AI.
 - Simple interface with a text field and a button to transfer code is known as the front-end interface.
@@ -45,10 +45,10 @@ The statements below are related to our original product from Sprint 0, before i
 A new developer should have some basic programming skills in the Python language, as well as knowing how to work with Next.js for web development, since that will be the basis for the product to interact with the Gemini API. It's also crucial to understand how testing code works, more specifically how unit testing can improve a product. This guide should be expanded in future Sprints.
 
 # Security concerns
-Since the team hasn't started working with the provided frontend yet, security measures haven't started being considered as of the end of Sprint 0.
+Security measures haven't started being considered as of the end of Sprint 1, since that will require much work to coordinate with the other groups that share our frontend.
 
 # Quality assurance
-During Sprint 0 the team focused on experimenting with ideas and concepts, so the method for quality assurance wasn't the biggest priority. However, there are plans to test the usefulness of the product with some open sources applications, one of them being the UNI app.
+During Sprint 0 the team focused on experimenting with ideas and concepts and during Sprint 1, the team focused spent most time trying to integrate the product into the provided frontend, so the method for quality assurance wasn't the biggest priority. However, there are plans to test the usefulness of the product with some open sources applications, one of them being the UNI app.
 
 # How to use
 Below is the Figma prototype done during Sprint 0, which aims to illustrate how the user would take advantage of the 3 main functions of the product.
@@ -69,6 +69,13 @@ python bot.py
 
 # How to contribute
 Right now the team is still working on adapting the initial product into the provided frontend framework and many specifics aren't fully defined yet. So if someone wants to contribute, there aren't many rules to follow, as long as it contributes to the overall goal of improving the experience of unit testing. More instructions on how to contribute should be given in later Sprints, when the product is further along in development.
+
+# The product as of Sprint 0
+During Sprint 0, most of the product's concept was concieved and a lot of brainstorming was done. Most of the work consisted on laying the groundwork for things to come, so the initial prototype came out in a very basic state, where users copy pasted some code, and then the AI would respond with the bare text for the unit tests.
+
+# The product as of Sprint 1
+During Sprint 1, some much needed quality of life features were added. For instance, the code that the AI assistant provides is now indented with color for better understanding and it's also properly commented. In addition, instead of copy pasting code, the user can select their files directly from file explorer and can also directly save the result into a file on their computer. Besides that, work was done in order to integrate the product into the frontend, but this task is not fully completed yet. A demonstration of the code is available here:
+![Video Demonstration for Sprint 1](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint1_demo.mp4)
 
 # Contributions
 [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
