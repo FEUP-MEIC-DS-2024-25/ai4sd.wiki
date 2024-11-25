@@ -168,7 +168,17 @@ The following images illustrate the current features:
 
 ## Sprint 1 Retrospective
 
-In Sprint 1, we managed to get all the planned PBIs done, and everyone completed their assigned tasks on time. After some discussion, we decided to merge reFactorX with WhatTheDuck and ModifAI. Because of this, we went through the backlog and updated it to focus on USs that hadn’t already been worked on by the other groups, making sure we’re tackling the right priorities moving forward.
+### What went well:
+
+In Sprint 1, we successfully completed all the planned PBIs, and everyone managed to finish their assigned tasks on time. We had productive discussions and decided to merge the "reFactorX" plugin with "WhatTheDuck" and "ModifAI." This decision allowed us to consolidate efforts and streamline our approach moving forward.
+
+### What went wrong:
+
+Time management was a big problem. Additionally, we wero not able to deploy to the Hero Alliance and our Git workflow was not the best.
+
+### What is still a problem:
+
+We still need to ensure that the backlog is continuously updated with the right priorities as other groups work on their respective tasks. Additionally, while we’re merged the plugins, further coordination may be necessary to ensure smooth integration across the entire system.
 
 ## Contributions
 
