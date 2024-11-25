@@ -61,13 +61,22 @@ In Sprint 0, we developed a system prototype. We created a web page where the us
 
 ## Sprint 1 Retropective
 
-###Keep Doing
+### Keep Doing
 Continue the strong collaboration and teamwork that allowed us to complete all user stories successfully.
 Maintain the focus and efficiency that ensured timely delivery of tasks.
 Preserve the organized approach that kept everyone aligned on goals and expectations.
 
+### Do Differently
+Experiment with new development methods, such as pair programming, to foster knowledge sharing and teamwork.
+Improve the assignment process for user stories. Instead of waiting for members to finish their current tasks before taking on new ones, introduce a more balanced allocation method to prevent overloading certain team members.
+Encourage a system that inspires all members to complete their tasks promptly while ensuring equitable distribution of workload.
+
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
+
+### General Insights
+The team's strong performance highlights the potential for continued success with effective collaboration and planning.
+Exploring new methods and refining processes will help the team sustain its momentum and adaptability as future challenges arise.
 
 Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 
