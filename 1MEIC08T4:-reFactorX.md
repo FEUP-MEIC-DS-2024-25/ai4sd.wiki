@@ -149,6 +149,23 @@ The extension is not currently published, so the only way to use it is by clonin
 
 Simply clone the repository, take a look at the issues in the scrum board and follow the documentation in this wiki to familiarize yourself.
 
+## Features
+
+Below, a summary of the current features of reFactorX:
+
+- Code refactoring suggestions - reFactorX analyzes the existing code and gives refactoring suggestions;
+- Space Complexity analysis - reFactorX analyzes the existing code and calculates/gives info on the space complexity;
+- Time Complexity analysis - reFactorX analyzes the existing code and calculates/gives info on the time complexity;
+- Multi-file analysis - reFactorX analyzes all of the files in the project, instead of only the current one, in order to better understand interactions between them when suggesting refactoring;
+- Code previews - Every suggestion is visible and explained before applying, so the developer can make an informed choice;
+
+The following images illustrate the current features:
+![image](https://github.com/user-attachments/assets/e3771390-9134-4aa5-8c1b-bfe58f658216)
+![image](https://github.com/user-attachments/assets/e21b5112-fff6-406d-bb93-8d62332e493b)
+![image](https://github.com/user-attachments/assets/932afb6f-2f6a-4ff1-acda-fb37cf3d08bb)
+![image](https://github.com/user-attachments/assets/b272fea1-caae-4bf8-ad3d-4bf4bed3227a)
+
+
 ## Sprint 1 Retrospective
 
 In Sprint 1, we managed to get all the planned PBIs done, and everyone completed their assigned tasks on time. After some discussion, we decided to merge reFactorX with WhatTheDuck and ModifAI. Because of this, we went through the backlog and updated it to focus on USs that hadn’t already been worked on by the other groups, making sure we’re tackling the right priorities moving forward.
