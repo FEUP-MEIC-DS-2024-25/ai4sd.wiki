@@ -75,6 +75,18 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
 
+## Process of Development
+
+### Sprint 0
+
+### Sprint 1
+
+At the end of Sprint 1, it is the team's overall opinion that we worked well. However, some aspects should be improved to increase the agility of our process of development, such as clearly defining some tasks that aren't so easily perceived using user stories and assigning them to members of the team, beginning to work on the sprint backlog sooner as to review the work done more thoroughly.
+
+At this point, there are still some doubts regarding the integration of the work developed by the teams with the AI4SD tool.
+
+We decided to implement changes regarding the first aspect, so that Sprint 2 can begin with increased productivity among the team.
+
 ## How to contribute
 
 Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
