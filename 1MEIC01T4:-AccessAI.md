@@ -68,6 +68,16 @@ Explain what a new developer should know in order to develop the tool, including
 
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
+## Sprint 1 Retrospective
+
+The team has kept the habit, started before sprint 1, of having weekly meetings to discuss progress, assign tasks and encourage the discussion of ideas with the group. This meetings always have a fun and informal tone and environment which promotes team building. All of this had supported a productive workflow and a positive team dynamic.
+
+During this sprint, we were able to integrate VSCode Gemini and develop a script for prompt testing, however this was not integrated on the main branch. We also started developing some of the features for our accessibility assistant, which are still in review because they were not tested.
+ 
+On the next sprint, we expect to maintain the positive practises that helped the team until now, and complete the tasks left from this sprint (integration on main and feature testing). We also count on advancing in more features development, but only after ensuring everything already started is done and acessing the time we may have left.
+
+
+
 ## Contributions
 
  * [Team 4](factsheets/team1.md)
