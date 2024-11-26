@@ -70,7 +70,7 @@ Defer technical details to the technical documentation below, which should inclu
 
 ## Sprint 1 Retrospective
 
-The team has kept the habit, started before sprint 1, of having weekly meetings to discuss progress, assign tasks and encourage the discussion of ideas with the group. This meetings always have a fun and informal tone and environment which promotes team building. All of this had supported a productive workflow and a positive team dynamic.
+The team has kept the habit, started before sprint 1, of having weekly meetings to discuss progress, assign tasks and encourage the discussion of ideas with the group. These meetings always have a fun and informal tone and environment which promotes team building. All of this had supported a productive workflow and a positive team dynamic.
 
 During this sprint, we were able to integrate VSCode Gemini and develop a script for prompt testing, however this was not integrated on the main branch. We also started developing some of the features for our accessibility assistant, which are still in review because they were not tested.
  
