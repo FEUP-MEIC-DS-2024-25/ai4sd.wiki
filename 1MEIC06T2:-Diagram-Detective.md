@@ -285,3 +285,37 @@ Link to the factsheets of each team and of each team-member. For example:
    * [Eva Carvalho](factsheets/richard_doe.md)
    * [Tomás Ribeiro](factsheets/richard_doe.md)
 
+## Sprint 1 Retrospective
+### 1. Sprint Goals
+The goals for Sprint 1 were:
+- Containerize our assistant
+- Integrate it into the AI4SD ecosystem
+- Implement all user stories from the Sprint 1 planning
+
+### 2. Completed Work
+- Assistant containerization
+- Architecture improvement suggestions
+- Custom level of expertise
+
+### 3. Uncompleted Work
+- Rate limit warnings
+- AI explanation of how it reached its conclusion
+- Literature references on inferred patterns
+
+Reasons: Bugs that arose during development. The 3 user stories are currently under review.
+
+### 4. Challenges and Lessons Learned
+- We need to estimate the value of the user stories we are working on better, and make sure we are always working on what is most valuable.
+- We need to communicate more with the client and value his feedback more.
+- PO needs to pay more attention to the scrum board and the wiki.
+
+### 5. Next steps
+- Fix the uncompleted user stories from Sprint 1
+- Begin implementing user stories chosen for Sprint 2
+- Start AI4SD integration
+
+## Sprint 2
+### Initial Scrum Board
+![sprint2_initial_1](https://github.com/user-attachments/assets/9fd73b10-a4a3-47f5-b75a-692c5296520b)
+![sprint2_initial_2](https://github.com/user-attachments/assets/56987f2d-8da5-48b3-95c0-65143f3ec26f)
+
