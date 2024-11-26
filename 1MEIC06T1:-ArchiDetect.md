@@ -79,7 +79,7 @@ Explain how to use your tool from an user standpoint. This can include short vid
 
 ### Sprint 0
 
-### Sprint 1
+### Sprint 1 Retrospective
 
 At the end of Sprint 1, it is the team's overall opinion that we worked well. However, some aspects should be improved to increase the agility of our process of development, such as clearly defining some tasks that aren't so easily perceived using user stories and assigning them to members of the team, beginning to work on the sprint backlog sooner as to review the work done more thoroughly.
 
@@ -89,7 +89,7 @@ We decided to implement changes regarding the first aspect, so that Sprint 2 can
 
 ![board_sprint1](https://github.com/user-attachments/assets/3f859759-5232-4247-bea7-ee38177baa41)
 ![board_sprint1_02](https://github.com/user-attachments/assets/edfd869f-28da-4987-8c1d-8cef9c9acb80)
-> board at the end of sprint 1
+>Boards at the end of Sprint 1
 
 ## How to contribute
 
