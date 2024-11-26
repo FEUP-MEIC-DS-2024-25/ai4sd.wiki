@@ -70,7 +70,9 @@ The structure of the backend is described below:
 - "backend/scripts/": API requests and processing of received data in endpoints.
 
 ### Conventions
+
 No specific coding conventions are followed?
+
 --  
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
