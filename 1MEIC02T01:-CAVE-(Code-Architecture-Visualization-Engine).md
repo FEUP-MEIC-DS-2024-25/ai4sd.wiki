@@ -36,7 +36,6 @@ The following are examples of projects that generate diagrams, analyzed in terms
     
   - **Cons**: Requires manual configuration for creating initial diagrams, limiting automation. Primarily designed for specific IDEs, which restricts flexibility for teams using other development environments or tools.
     
-
 Compared to these projects, our product differentiates by focusing on converting unstructured natural language descriptions from repository documentation into accurate diagrams, saving time and reducing manual overhead for developers, and such tools, according to our research, aren't available.
 
 The main downside compared to some existing tools is that it may take longer to gather data to refine the model in order to recognize a wide range of architectural patterns.
@@ -129,7 +128,45 @@ In Sprint 0, our team created a prototype to validate the feasibility of automat
 The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-2024-25/T02_G01/tree/Prototype%5D-Sprint_0)
 
 We also explored the use of a vectorial database (chromaDB) to give the LLM some content about architectural patterns (not implemented in the prototype). The initial plan for the project during the development of the prototype, consisted in the following architecture:
-![Screenshot from 2024-11-07 13-28-21](https://github.com/user-attachments/assets/7b26a1da-b44e-4033-9469-d446ac3b94f3)
+
+| *Figure 3: Prototype architecture* |
+| :----------:|
+| ![Screenshot from 2024-11-07 13-28-21](https://github.com/user-attachments/assets/7b26a1da-b44e-4033-9469-d446ac3b94f3) |
+
+## Sprint Retrospective
+
+### Sprint 1
+
+**Achievements**
+1. **Application Containerization**
+   - We successfully completed this task during the sprint, setting up the application to make deployment and integration more efficient.
+
+2. **API Development**
+   - An API was developed as planned, ensuring compatibility with the Avengers system and similar future services.
+
+**Challenges**
+- We had to postpone work on the vectorial database service, which is meant to process architectural pattern descriptions and create UML diagram templates. The main challenge was gathering the necessary data and documentation during this sprint.
+
+**Improvements Observed**
+- Our communication and organization improved a lot, with clearer task distribution helping everyone stay aligned and avoid overlapping or missed responsibilities.
+
+**Next Steps**
+- For the postponed task, the team will prioritize gathering the necessary data and documentation early in Sprint 2 to move forward with developing the vectorial database service.
+- To improve our workflow, we plan to hold check-ins every three days to review progress and quickly address any challenges that arise.
+
+**End of sprint 1**
+
+By the end of Sprint 1, our Scrum Board reflected the following status, as shown in Figure 4:
+
+| *Figure 4: Scrum board at the end of sprint 1* |
+| :----------:|
+| ![image](https://github.com/user-attachments/assets/1f943a2d-0bc4-43cb-a7fe-a1369a17556e) |
+
+- Completed: Application containerization and API development
+
+- Postponed: Development of the vectorial database service
+
+The completed tasks demonstrate the team's focus and ability to deliver on key objectives. The postponed task highlights an area requiring further preparation and prioritization in Sprint 2. This clear visualization of our progress through the Scrum Board helped us evaluate performance effectively and set actionable goals for the next sprint.
 
 ## Development Guide
 
