@@ -169,6 +169,20 @@ By the end of Sprint 1, our Scrum Board reflected the following status, as shown
 
 The completed tasks demonstrate the team's focus and ability to deliver on key objectives. The postponed task highlights an area requiring further preparation and prioritization in Sprint 2. This clear visualization of our progress through the Scrum Board helped us evaluate performance effectively and set actionable goals for the next sprint.
 
+In Figure 5, there is a board for tracking questions at the end of Sprint 1.
+
+| *Figure 5: Questions Tracker* |
+| :----------:|
+| <img width="903" alt="Screenshot 2024-11-26 at 16 51 04" src="https://github.com/user-attachments/assets/b2e60513-5aa5-42b3-8bc6-d3a32de230f7"> |
+
+### Sprint 2
+
+At the beginning of Sprint 2, as shown in Figure 6, our board was updated to reflect the new priorities and tasks for the sprint.
+
+| *Figure 6: Questions Tracker* |
+| :----------:|
+| <img width="1082" alt="Screenshot 2024-11-26 at 16 56 50" src="https://github.com/user-attachments/assets/33e96b95-f5ae-4b8b-a884-8df45d4b1be3"> |
+
 ## Development Guide
 
 ### Getting Started
