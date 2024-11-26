@@ -139,16 +139,17 @@ We also explored the use of a vectorial database (chromaDB) to give the LLM some
 
 **Achievements**
 1. **Application Containerization**
-   - We successfully completed this task during the sprint, setting up the application to make deployment and integration more efficient.
+   - We completed this task during the sprint, setting up the application to make deployment and integration more efficient.
 
 2. **API Development**
    - An API was developed as planned, ensuring compatibility with the Avengers system and similar future services.
 
+We had no problems during the resolution of this two product backlog items.
 **Challenges**
-- We had to postpone work on the vectorial database service, which is meant to process architectural pattern descriptions and create UML diagram templates. The main challenge was gathering the necessary data and documentation during this sprint.
+- We had the dream to build a service (vectorial database) that would receive as a query an architectural pattern small description based on a repository code. It would return some context and a UML diagram code template to give better context to the GenAi tool (Ultron) and make Ultron build better diagrams without many errors. Still, we failed to gather that kind of data/documentation during this sprint, so it was postponed to Sprint 2. The main challenge was finding sources with the necessary data and documentation during this sprint.
 
 **Improvements Observed**
-- Our communication and organization improved a lot, with clearer task distribution helping everyone stay aligned and avoid overlapping or missed responsibilities.
+- Our communication and organization improved, with clearer task distribution helping everyone stay aligned and avoid overlapping or missed responsibilities.
 
 **Next Steps**
 - For the postponed task, the team will prioritize gathering the necessary data and documentation early in Sprint 2 to move forward with developing the vectorial database service.
@@ -176,13 +177,18 @@ The completed tasks demonstrate the team's focus and ability to deliver on key o
 - Clone the project using git clone.
     
 #### 2 - Install Dependencies:
-- Run pip install -r requirements.txt to install all required libraries.
+- Run `pip install -r requirements.txt` to install all required libraries.
 
 #### 3 - Run the Server:
 - First ensure Django Framework is installed;
-- Start the server using <b>python manage.py runserver </b>
-- Access the application at <b>http://127.0.0.1:8000/</b>
+- Start the server using `python manage.py runserver`
+- Access the application at [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
 
+### Using docker
+```
+docker-compose build
+docker-compose up
+```
 
 ## Security concerns
 
@@ -194,7 +200,7 @@ The completed tasks demonstrate the team's focus and ability to deliver on key o
 
 #### Automated Tests:
 
-- The tests folder includes scripts to validate core functionality, such as database interactions. 
+- The tests folder includes scripts to validate core functionality, such as chromadb database interactions. 
 
 ## How to use
 
