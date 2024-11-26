@@ -95,6 +95,13 @@ This is a simply gif on how to use the extension
 
 ![archy_howTo](https://github.com/user-attachments/assets/c19df1eb-d401-4900-985d-7135405b26c3)
 
+## Milestones
+
+### Sprint 1 end
+This is how our product board looked at the end of the sprint 1
+
+### Sprint 2 beginning
+This is the initial state of the board in the sprint 2
 
 
 ## How to contribute
