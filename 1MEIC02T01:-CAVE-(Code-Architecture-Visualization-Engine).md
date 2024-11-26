@@ -170,29 +170,55 @@ The completed tasks demonstrate the team's focus and ability to deliver on key o
 
 ## Development Guide
 
-Explain what a new developer to the project should know in order to develop the system, including who to build, run, and test it in a development environment.
+### Getting Started
+    
+#### 1- Clone the Repository:
+- Clone the project using git clone.
+    
+#### 2 - Install Dependencies:
+- Run pip install -r requirements.txt to install all required libraries.
 
-Document any APIs, formats, and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+#### 3 - Run the Server:
+- First ensure Django Framework is installed;
+- Start the server using <b>python manage.py runserver </b>
+- Access the application at <b>http://127.0.0.1:8000/</b>
 
-Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
 
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+#### Sensitive Data Protection:
+- <b>Risk:</b> Exposure of credentials or database information.
+- <b>Mitigation:</b> Use environment variables and .env files to secure sensitive data.
 
 ## Quality assurance
 
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+#### Automated Tests:
+
+- The tests folder includes scripts to validate core functionality, such as database interactions. 
 
 ## How to use
 
-Explain how to use your tool from a user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+#### Generate Diagrams:
+
+- Visit http://127.0.0.1:8000/create/ to create a diagram.
+- Use <b>/12/</b> to view an existing project with ID 12 (example).
+- Diagram editing <b>(/12/edit/).</b>
+
+#### Admin Panel:
+- Access <b>/admin</b> using the credentials admin/admin (not recommended for production).
+
+#### Generate Context-Rich Responses with RAG:
+- Run python prompt.py to execute an example prompt. The system uses ChromaDB to enrich responses with contextual data.
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run, and test it in a development environment.
+#### Set Up the Environment:
 
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design, and technical aspects of the tool.
+- Clone the repository, install dependencies, and configure your environment as described above.
+
+#### Submit a Pull Request:
+
+- Provide clear and concise descriptions in your PR, explaining the changes you’ve made.
 
 ## Contributions
 
