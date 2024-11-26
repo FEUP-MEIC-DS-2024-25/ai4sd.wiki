@@ -80,6 +80,7 @@ Document any APIs, formats and protocols needed for development (but don't forge
 
 Describe coding conventions and other guidelines adopted by the team(s).
 --
+
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
