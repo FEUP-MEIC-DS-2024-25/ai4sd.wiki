@@ -91,7 +91,11 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+This is a simply gif on how to use the extension
+
+![archy_howTo](https://github.com/user-attachments/assets/c19df1eb-d401-4900-985d-7135405b26c3)
+
+
 
 ## How to contribute
 
