@@ -49,9 +49,11 @@ The tool is currently divided in two microservices: a VSCode frontend extension 
 
 ### Frontend
 The frontend is built in Typescript, with Webview and ESBundler integration, using VS Code extensibility API. To build and run the frontend, go inside the folder "frontend/". There, run:
-    npm i
-    npm run compile
-    code frontend
+```bash
+npm i
+npm run compile
+code frontend
+```
 In the new VSCode window that opens, open "frontend/src/extension.ts". Then press F5, and choose "VSCode Extension Development Host" environment in the opened dropdown. The Archy logo should appear on the left column of extensions. For testing during development, run "Shift + Alt + P" (windows) or "Shift + Cmd + P" (linux) and select "Developer: Open Webview Developer Tools" in the dropdown, for console debugging during development.
 
 The structure of the frontend is described below:
@@ -62,8 +64,9 @@ The structure of the frontend is described below:
 
 ### Backend
 The backend is built in Express JS. To run the backend, go inside the folder "backend/". There run:
-    docker compose ??
-
+```
+    docker compose up
+```
 The structure of the backend is described below:
 - "backend/app.js": declare endpoint paths
 - "backend/routes/": define each endpoint
