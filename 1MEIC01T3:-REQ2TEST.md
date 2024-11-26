@@ -93,6 +93,7 @@ In this sprint we worked a bit on integrating our tool in main.
 We had advances on the database and on the implementation of the backend with the firestore.
 In addition to that, we created a pull request regarding the Avengers Integration with a Guide for the Assistants' Integration into the AI4SD that was shared with everyone.
 Lastly, we worked on some PBIs that we still need to integrate next sprint along with the rest of the unintegrated features, for example, a user is now able to copy the Gherkin code provided by the tool directly to the clipboard with just one click and also the tool is now able to interpret requirements, even if they have gaps or ambiguities, and create acceptance tests from them anyway.
+In this sprint, we were able to make good advances, even if not exactly what we had planned. In the sprint planning we had a few more user stories for this sprint, that we ended up not finishing because we spent a lot more time than expected working on the integration with the main infrastructure. For sprint 2 planning we took that into consideration when selecting which PBIs we will be working on.
 
 ## Contributions
 
