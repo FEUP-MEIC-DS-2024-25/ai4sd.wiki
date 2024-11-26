@@ -79,7 +79,6 @@ Explain what a new developer to the project should know in order to develop the 
 Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 
 Describe coding conventions and other guidelines adopted by the team(s).
---
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
