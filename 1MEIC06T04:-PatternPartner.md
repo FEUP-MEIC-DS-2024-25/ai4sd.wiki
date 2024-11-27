@@ -163,22 +163,26 @@ This is organized in a list format, with the following scale of satisfaction:
 * Very Good (5/5)
 ---
 1. Daniel evaluating:
+* Daniel - 4
 * Henrique - 0
 * Pedro - 0
 * Rui - 4
 ---
 2. Henrique evaluating:
 * Daniel - ?
+* Henrique - ?
 * Pedro - ?
 * Rui - ?
 ---
 3. Pedro evaluating:
 * Daniel - ?
 * Henrique - ?
+* Pedro - ?
 * Rui - ?
 ---
 4. Rui evaluating:
 * Daniel - 5
 * Henrique - 0
 * Pedro - 0
+* Rui - 4
 ---
