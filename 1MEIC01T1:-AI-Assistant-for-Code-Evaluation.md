@@ -41,6 +41,25 @@ In Sprint 0, our prototype can request an evaluation of a code submitted using P
 This setup was a proof of concept for the actual process of submitting the code, sending the evaluation request to the AI which in turn sends the responses.
 The desired frontend was designed with [Figma](https://www.figma.com/design/ojyqfgpIt4AnG2ooFhVhZR/Untitled?node-id=0-1&t=1bORrtfybL3r3Nte-1). 
 
+## Sprint Retrospective
+
+### Sprint 1
+#### What went well?
+The team worked very well together, allowing the decision-making process and task division to be an easy thing to do. We advanced AI calls by perfecting data insertion and output. Thus, it is obvious that there is progress in the way we, as a result, enhance results.
+
+#### What went poorly?
+We were too optimistic, we took on more things than we could handle, causing to some issues remaining unfinished. The connection with the infrastructure was not also completed as expected.
+
+#### What can we do to improve?
+We need to plan more realistically, committing to more achievable goals. Improving collaboration on the development stage will be a good solution to the challenges and should speed up the process while reducing some difficulties. 
+
+#### What ideas do we have?
+Adopting pair programming and more regular check-ins to enhance teamwork and communication would be the alternative directions.
+
+#### Scrum Board
+![Sprint_1_end](https://github.com/user-attachments/assets/a39f6c41-e79d-4b34-83c0-c4aed1dd8e59)
+
+
 ##  Development guide
 ## Security concerns
 ## Quality assurance
