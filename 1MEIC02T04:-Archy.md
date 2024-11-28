@@ -91,17 +91,20 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-This is a simply gif on how to use the extension
+The extension has a button where you click to infer the architecture, and then it analyses the repository. After a short time, there is an output of the Markdown file with the answer, which you can save to your computer.
 
+This is a simple GIF on how to use the extension
 ![archy_howTo](https://github.com/user-attachments/assets/c19df1eb-d401-4900-985d-7135405b26c3)
 
 ## Milestones
 
 ### Sprint 1 end
 This is how our product board looked at the end of the sprint 1
+![imagem](https://github.com/user-attachments/assets/aac5ed2d-799b-4af2-8f61-b9b273f27e3f)
 
 ### Sprint 2 beginning
 This is the initial state of the board in the sprint 2
+![imagem](https://github.com/user-attachments/assets/f7c597a0-8886-4da8-acc7-298488a277b8)
 
 
 ## How to contribute
