@@ -97,7 +97,7 @@ Acceptance tests will be carried out to ensure that SPARK meets the requirements
 ### What's still missing?
 * At the moment it is not yet possible to create the Miro Board template.
 * We were unable to change the tasks on GitHub based on the information exported from Miro.
-*The frontend is not yet developed ;
+* The frontend is not yet developed ;
 
 Here's a short demonstration of what SPARK is already capable of and our work until the end of Sprint 1:
 ![Design sem nome](https://github.com/user-attachments/assets/9b005129-739e-439c-97af-cee19cee8203)
