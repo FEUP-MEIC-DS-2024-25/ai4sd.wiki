@@ -82,8 +82,9 @@ Unit tests will be applied to specific components of the code, checking that eac
 
 Acceptance tests will be carried out to ensure that SPARK meets the requirements and expectations we have, validating the system's behavior in real scenarios. With this dual approach, we can align technical quality and user satisfaction.
 
-##Current State Overview
-###What is SPARK capable of at the moment?
+## Current State Overview
+
+### What is SPARK capable of at the moment?
 * Create a SPARK account, access our profile and link our Miro token and GitHub account.
 * Log in and out of our account.
 * Create SPARK projects so that we can then plan our Sprints.
@@ -93,7 +94,7 @@ Acceptance tests will be carried out to ensure that SPARK meets the requirements
 * Changes Miro's tasks from the Product Backlog to the Iteration Backlog based on what the Gemini API has provided and is receptive to changes from the user.
 * Exports the Miro information from the tasks in the Iteration Backlog.
 
-###What's still missing?
+### What's still missing?
 * At the moment it is not yet possible to create the Miro Board template.
 * We were unable to change the tasks on GitHub based on the information exported from Miro.
 *The frontend is not yet developed ;
@@ -101,7 +102,8 @@ Acceptance tests will be carried out to ensure that SPARK meets the requirements
 Here's a short demonstration of what SPARK is already capable of and our work until the end of Sprint 1:
 ![Design sem nome](https://github.com/user-attachments/assets/9b005129-739e-439c-97af-cee19cee8203)
 
-##Sprint Review 
+## Sprint Review 
+
 ### Sprint 0
 
 The positive points highlighted were the open communication between everyone, the constant feedback given by all the members and the various short meetings to show the work done, ask for feedback and get everyone up to speed. 
