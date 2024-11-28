@@ -95,8 +95,6 @@ All cloud run services should be run on Docker containers. This is to prevent "b
 
 ## 3. Setting Up Your Environment and Interacting with Cloud Resources ** 
 
-### **Step 1: Install Required Tools**
-
 - **Docker**: 
   - Install Docker from [here](https://www.docker.com/get-started).
   - Docker will be used to build container images for your superheroes.
@@ -109,19 +107,8 @@ All cloud run services should be run on Docker containers. This is to prevent "b
   - Install Terraform from [here](https://www.terraform.io/downloads).
   - Terraform helps automate the provisioning of resources on GCP.
 
-### **Step 2: Authentication with Service Account and Setting Project**
 
-- Download the **JSON key file** (provided by the Scrum Master).
-- Authenticate using the following command:
-  ```bash
-  gcloud auth activate-service-account --key-file=path/to/your/service-account.json
-  ```
-- Set the default Google Cloud project.
-  ```bash
-  gcloud config set project hero-alliance-feup-ds-24-25
-  ```
-
-There is a quickstart guide [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd).
+After installing the required tools, please check the quickstart guide [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd).
 
 ## **4. Other important remarks**
 
