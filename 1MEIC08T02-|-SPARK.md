@@ -100,6 +100,7 @@ Acceptance tests will be carried out to ensure that SPARK meets the requirements
 * The frontend is not yet developed ;
 
 Here's a short demonstration of what SPARK is already capable of and our work until the end of Sprint 1:
+
 ![Design sem nome](https://github.com/user-attachments/assets/9b005129-739e-439c-97af-cee19cee8203)
 
 ## Sprint Review 
@@ -116,10 +117,9 @@ Some proposals for improvement discussed include defining clear objectives among
 At the end of Sprint 1 we're happy with the work completed, the backend is well advanced and we're aware that during Sprint 2 we have to focus on the front end.
 
 We were a little ambitious in the tasks we set ourselves for Sprint 1, but most of them were completed successfully.
-
 The good performance of the team was maintained as well as fluid, open and efficient communication. 
 
-For Sprint 2 we aim to start developing the overall:AI4SD project with a focus on the Jarvis component. 
+For Sprint 2 we aim to start developing the overall: AI4SD project with a focus on the Jarvis component. 
 
 ## Contributions
 This work was carried out equally by all members.
