@@ -93,8 +93,7 @@ All cloud run services should be run on Docker containers. This is to prevent "b
 
 ---
 
-## **3. [OUTDATED] Setting Up Your Environment and Interacting with Cloud Resources ** 
-** a new version will be released by Monday, 25th November **
+## 3. Setting Up Your Environment and Interacting with Cloud Resources ** 
 
 ### **Step 1: Install Required Tools**
 
@@ -122,26 +121,7 @@ All cloud run services should be run on Docker containers. This is to prevent "b
   gcloud config set project hero-alliance-feup-ds-24-25
   ```
 
-### **Step 3: Building and Pushing Docker Images**
-
-1. **Building the Docker Image**:
-   - Navigate to the folder containing your superhero code.
-   - Run the following command to build your image, replacing `class-number` with your class number and `team-number` with your team number:
-     ```bash
-     docker build --platform linux/amd64 -t gcr.io/hero-alliance-feup-ds-24-25/superhero-0<class-number>-0<team-number>:latest .
-     ```
-
-2. **Configuring Docker to work with Google Cloud Platform**
-    - Run the following command:
-    ```bash
-    gcloud auth configure-docker
-    ```
-
-2. **Pushing the Image**:
-   - After building the image, push it to Google Container Registry:
-     ```bash
-     docker push gcr.io/hero-alliance-feup-ds-24-25/superhero-0<class-number>-0<team-number>:latest
-     ```
+There is a quickstart guide [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd).
 
 ## **4. Other important remarks**
 
