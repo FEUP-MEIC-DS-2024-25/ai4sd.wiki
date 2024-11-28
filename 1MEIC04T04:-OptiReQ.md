@@ -68,7 +68,18 @@ During Sprint 0, we developed a prototype with a basic graphical user interface 
 This base implementation will guide the subsequent sprints by highlighting areas for improvement, such as optimizing the interface for better usability and refining data processing for enhanced performance.
 
 ## Sprint 1 Retrospective
-We think we were able to achieve the planned tasks for this sprint.
+
+### What went well?
+- **Communication and Collaboration**: Communication within the team was effective during the meetings in class, where everyone was able to express ideas and align expectations.
+
+### What went wrong
+- **Task Planning**: There were some difficulties in the initial planning, with tasks turning out to be more complex than anticipated. However, all issues were resolved in a timely manner, without significantly impacting the progress of the sprint.
+
+### Improvements to be made
+- **Meetings**: Implement an agenda for each meeting and set time limits for the topics discussed, ensuring that meetings are more focused and productive.
+- **Pair Programming**: Implement pair programming sessions, ensuring that the pairs rotate. Additionally, setting clear objectives for each session can help maintain focus and maximize results.
+
+We were able to achieve the planned tasks for this sprint.
 
 <p align="center" id="Backlog-Sprint1">
     <img src="https://github.com/user-attachments/assets/b6e27613-b519-4996-bc05-5da3d0757086">
