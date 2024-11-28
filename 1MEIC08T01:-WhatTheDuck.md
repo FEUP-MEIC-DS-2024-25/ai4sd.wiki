@@ -185,6 +185,55 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
   * What is still a problem
     * We have detected no problems so far on our development
 
+### Sprint 2
+
+#### Team 8.1.
+
+##### Begin
+
+![image](https://github.com/user-attachments/assets/dd3fd5ed-f3ef-4536-8c65-060e4dd8929f)
+
+##### End
+
+##### Retrospectives
+
+ * What went well
+    * 
+  * What went wrong
+    * 
+  * What is still a problem
+    * 
+
+#### Team 8.3.
+
+##### Begin
+
+##### End
+
+##### Retrospectives
+
+ * What went well
+    * 
+  * What went wrong
+    * 
+  * What is still a problem
+    * 
+
+#### Team 8.4.
+
+##### Begin
+
+##### End
+
+##### Retrospectives
+
+ * What went well
+    * 
+  * What went wrong
+    * 
+  * What is still a problem
+    * 
+
 ## Contributions
 
 This project is being equally developed by:
