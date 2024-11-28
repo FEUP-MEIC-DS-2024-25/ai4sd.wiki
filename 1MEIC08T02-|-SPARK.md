@@ -82,6 +82,43 @@ Unit tests will be applied to specific components of the code, checking that eac
 
 Acceptance tests will be carried out to ensure that SPARK meets the requirements and expectations we have, validating the system's behavior in real scenarios. With this dual approach, we can align technical quality and user satisfaction.
 
+##Current State Overview
+###What is SPARK capable of at the moment?
+* Create a SPARK account, access our profile and link our Miro token and GitHub account.
+* Log in and out of our account.
+* Create SPARK projects so that we can then plan our Sprints.
+* Extract the tasks from the product backlog with the Github API and then with the Gemini API use the AI to organize the tasks that go into the Sprint.
+* With the Miro API, it takes the information from the PB tasks and creates sticky notes in the Miro Product Backlog. 
+* Also with the Miro API, create the tags that were on GitHub in the Miro tasks. 
+* Changes Miro's tasks from the Product Backlog to the Iteration Backlog based on what the Gemini API has provided and is receptive to changes from the user.
+* Exports the Miro information from the tasks in the Iteration Backlog.
+
+###What's still missing?
+* At the moment it is not yet possible to create the Miro Board template.
+* We were unable to change the tasks on GitHub based on the information exported from Miro.
+*The frontend is not yet developed ;
+
+Here's a short demonstration of what SPARK is already capable of and our work until the end of Sprint 1:
+![Design sem nome](https://github.com/user-attachments/assets/9b005129-739e-439c-97af-cee19cee8203)
+
+##Sprint Review 
+### Sprint 0
+
+The positive points highlighted were the open communication between everyone, the constant feedback given by all the members and the various short meetings to show the work done, ask for feedback and get everyone up to speed. 
+
+Focusing now on the less positive points, we'd like to point out that at an early stage there was a certain amount of disorganization, which we think is normal as we were at the beginning of the project and it was new. Another point is to rethink the division of tasks between the members. We have reflected on this and think that the work was concentrated on a few members, which may have led to a certain overload and we don't want this to happen again. Finally, we think it's important to establish fixed deadlines. Up until now we've been working to targets rather than deadlines, which has gone well, but we think that in order to boost the work and make it flow better we should have a fixed calendar with fixed dates for each key element of the project.
+
+Some proposals for improvement discussed include defining clear objectives among the members and following our plan for Sprint 1, the daily meetings, cross trainings and constant sharing of feedback as has happened so far.
+
+### Sprint 1
+At the end of Sprint 1 we're happy with the work completed, the backend is well advanced and we're aware that during Sprint 2 we have to focus on the front end.
+
+We were a little ambitious in the tasks we set ourselves for Sprint 1, but most of them were completed successfully.
+
+The good performance of the team was maintained as well as fluid, open and efficient communication. 
+
+For Sprint 2 we aim to start developing the overall:AI4SD project with a focus on the Jarvis component. 
+
 ## Contributions
 This work was carried out equally by all members.
 * [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/T08_G02)
