@@ -125,6 +125,9 @@ What can we do to improve?
 
 In the next sprint more planned features will be implemented in order to maximize the potential of our extension. So far no major problems were found.
 
+https://github.com/user-attachments/assets/66737eff-1616-45f0-849d-457e21c1e290
+
+
 
 ## Security concerns
 
