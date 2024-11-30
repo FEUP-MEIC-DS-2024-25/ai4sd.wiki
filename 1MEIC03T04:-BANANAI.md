@@ -97,7 +97,11 @@ The user will send a pdf file of their requirement document. Then by clicking ge
 
 Just fork and follow the How to Develop tab. Then follow our scrum board in order to improve and expand our work.
 
+Sprint 1 Restrospective
 
+In this sprint, we successfully completed all the planned user stories except for one, "Dockerize the application," which will be carried over to the next sprint. The team demonstrated strong collaboration, even though we face challenges due to an 8-hour time difference. While communication is good, there’s still room for improvement.
+
+One major challenge was organization at the start of the sprint, causing delays that could have been used for implementation. Addressing this will be a key focus in the next sprint to streamline our workflow and maximize productivity.
 
 
 ## Contributions
