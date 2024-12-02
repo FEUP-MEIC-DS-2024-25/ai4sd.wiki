@@ -121,7 +121,7 @@ Team 4
 # Sprint 1 - Backlog Items
 The first image illustrates the overall view of the Backlog Board, and from images 2 to 5 is the representation of the remaining PBIs.
 
-![Backlog_v01_1](https://github.com/user-attachments/assets/73b801c7-5c53-499e-9aa6-1fc00aeb7a86)
+![Backlog_v01_1](https://github.com/user-attachments/assets/23670603-5b33-4ea7-9725-b4b26b6498d7)
 ![Backlog_v01_2](https://github.com/user-attachments/assets/3661f5a7-6c19-4e96-8e06-08a9327744d3)
 ![Backlog_v01_3](https://github.com/user-attachments/assets/804aa51d-7fa3-4079-a6fb-21f11289a9c0)
 ![Backlog_v01_4](https://github.com/user-attachments/assets/d768718c-c617-4aa4-ae1e-66fc25e72249)
