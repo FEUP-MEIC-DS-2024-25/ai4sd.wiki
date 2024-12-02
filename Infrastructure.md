@@ -165,3 +165,6 @@ Try to have fun along the way! You can specialize in parts of the system you pre
 Remember we are here to help! Don't hesitate in getting in touch with us if you need anything. We are also part of the team!
 
 Good luck, heroes! :) We are sure you'll do great!!!
+
+# Important Edits
+* It has been detected that even one sole failing Dockerfile causes the full pipeline update to crash and fail. To circumvent this, be sure to try/catch your build, making it so it is skippable when it fails!
