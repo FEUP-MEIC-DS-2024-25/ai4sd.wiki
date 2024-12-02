@@ -163,5 +163,5 @@ Link to the factsheets of each team and of each team-member. For example:
    * Hugo Silva (PO)
    * Miguel Lima (SM)
    * José Felizberto
-   * Pedro Roma
+   * Pedro Romão
 
