@@ -64,9 +64,6 @@ Most of these are integrated into IDEs, with Visual Studio Code (VSCode) being t
 
 ![sequenceDiagram](https://github.com/user-attachments/assets/7deb9aa4-e726-4976-a6cd-0cefafe132b9)
 
-
-### Use Case Diagram
-
 ## Architecture and design
 
 - User : Represents the person who interacts with EasyComment through the VSCode Extension interface. The user starts the code analysis and comment generation and can configure settings, such as comment depth or language preferences.
