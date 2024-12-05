@@ -197,12 +197,13 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
 
 ##### Retrospectives
 
- * What went well
-    * 
-  * What went wrong
-    * 
-  * What is still a problem
-    * 
+* What went well
+  * The Java Conventions are now taken into account
+* What went wrong
+  * We had troubles with the integration of WhatTheDuck
+  * We couldn't do the US: "As a Developer, I want to add my specific input, so that the generated refactoring takes into account my observations."
+* What is still a problem
+  * The lack of secrets in the integration
 
 #### Team 8.3.
 
