@@ -12,7 +12,7 @@ Have you ever felt the urge to get an answer back from your Rubber Duck after yo
 It will lend you the friendly wing you need when your Java code is in desperate need of refactoring. By preserving functionality and adhering to coding conventions, **WhatTheDuck** promises a revolutionary way of refactoring with AI integration.
 
 Our main goals can be summarized in three simple statements:
- - Improve the overall readibility of the code
+ - Improve the overall readability of the code
  - Save developer's time
  - Avoid future bugs due to bad code written today
 
@@ -201,7 +201,7 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
   * The Java Conventions are now taken into account
 * What went wrong
   * We had troubles with the integration of WhatTheDuck
-  * We couldn't do the US: "As a Developer, I want to add my specific input, so that the generated refactoring takes into account my observations."
+  * We couldn't do the User Story to add specific input to be taken account into account in the refactoring
 * What is still a problem
   * The lack of secrets in the integration
 
