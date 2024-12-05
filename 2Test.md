@@ -6,7 +6,7 @@ Whether you're dealing with structured user stories or unformatted software requ
 
 # Assistants
 
-Click the respective link to check further details about each assitant.
+Click the respective link to check further details about each assistant.
 * **[Req2Test](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T3:-REQ2TEST)** transforms unstructured software requirements into detailed acceptance tests.
 * **[Story2Test](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T1:-Story2Test)** is the ultimate tool for Agile teams, converting user stories into acceptance tests. 
 
