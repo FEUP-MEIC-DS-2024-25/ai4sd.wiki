@@ -134,7 +134,7 @@ After this, the user will be prompted to choose between either an **Activity Dia
 
 #### Work done
 
-During sprint 1, development started by building features that allow the user to start having some control over the output through a refresh command and a very simple chat. Front and Backend were seperated, since the GEMINI request is no longer being sent by the frontend, but now there's a Docker layer between the user and the request, furthering our model into what the final merged product will look like.
+During sprint 1, development started by building features that allow the user to start having some control over the output through a refresh command and a very simple chat. Front and Backend were separated, since the GEMINI request is no longer being sent by the frontend, but now there's a `Docker` layer between the user and the request, furthering our model into what the final merged product will look like.
 
 #### What we did well
 
@@ -142,23 +142,23 @@ Sprint 1 was good, the dev team managed to complete every item on the sprint bac
 
 #### What didn't go well
 
-The team understimated themselves and the work to be done, with most of the sprint backlog items done way before the end of the sprint. The team was also very "closed off" from the other teams.
+The team underestimated themselves and the work to be done, with most of the sprint backlog items done way before the end of the sprint. The team was also very "closed off" from the other teams.
 
 #### What do we want to do differently?
 
-Next sprint the team will look into increasing the load of work, but still try not to overstimate. Next iteration we must also seek to communicate more often with the other teams in order to develop a more cohesive product.
+Next sprint the team will look into increasing the load of work, but still try not to overestimate. Next iteration we must also seek to communicate more often with the other teams in order to develop a more cohesive product.
 
 ### Sprint 2
 
 #### Work done
 
-During sprint 2, most of the focus went towards improving the chat experience, which now keeps track of the chat context with the user, allowing for much better responses. But we also integrated our backend with the main repository (AI4SD) and started working on a common extension front-end
+During sprint 2, most of the focus went towards improving the chat experience, which now keeps track of the chat context with the user, allowing for much better responses. Furthermore, we also integrated our backend with the main repository (AI4SD) and started working on a common extension front-end.
 
 The dev team also focused some time on polishing the existing code by fixing some coding **no-no's**. For example, our code no longer has hard-coded strings - every string is in a **JSON** file which is then used to load each string.
 
-Before this spring, the extension only accepted one client at a time. Now it has multiple client support with automatic inactive client disconnections.
+Before this sprint, the extension only accepted one client at a time. Now it has multiple-client support with automatic inactive client disconnections.
 
-Seeing as development of our agent was going smoothly, and with little time to implement other features on the **product backlog**, the dev team also worked together with other teams to improve on the idea of the VSCode extensions `merger`, which consists of a single **big** extension containing most of, if not all, of the VSCode AI agents developed by the other teams.
+Seeing as development of our agent was going smoothly and with little time to implement other features on the **product backlog**, the dev team also worked together with other teams to improve on the idea of the VSCode extensions `merger`, which consists of a single **big** extension containing most of, if not all, of the VSCode AI agents developed by the other teams.
 
 #### What we did well
 
