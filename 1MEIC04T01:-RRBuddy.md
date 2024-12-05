@@ -73,6 +73,7 @@ During Sprint 2, we failed to accomplish some tasks we proposed to this sprint r
 - What went well?
 
    - We successfully implemented most of the features planned which add value to the product.
+   - We began the development of a filter system template that will be proposed for adoption to other groups in the future.
 
 - What went wrong?
 
