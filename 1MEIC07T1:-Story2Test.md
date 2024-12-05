@@ -6,7 +6,7 @@ Story2Test's objective is to revolutionize the Agile development process by auto
 
 Our assistant solves this problem by using natural language processing (NLP) techniques, maintaining the user intent while automatically performing the transformation. By streamlining this process, development teams will save much time while reducing the potential for human errors. This will ensure that the user needs are always the number one priority, improving the efficiency and software quality of many developers.
 
-We want to create a simple tool, yet very powerful, allowing users to almost effortlessly generate the tests. To achieve this, we will combine Django, the Gemini API, and RAG(Retrieval-Augmented Generation), ensuring our system is flexible enough to handle a complex variety of user stories, and generate more than one Acceptance Test for each User Story. We will guarantee that testing keeps up with the evolving Agile processes nowadays, making Teams much more productive and delivering high-quality software that meets user expectations.
+We want to create a simple tool, yet very powerful, allowing users to almost effortlessly generate the tests. To achieve this, we will combine React, the Gemini API, and RAG(Retrieval-Augmented Generation), ensuring our system is flexible enough to handle a complex variety of user stories, and generate more than one Acceptance Test for each User Story. We will guarantee that testing keeps up with the evolving Agile processes nowadays, making Teams much more productive and delivering high-quality software that meets user expectations.
 
 ## Research
 
@@ -36,7 +36,7 @@ Similar to Cucumber (also a BDD tool), but specific to .NET environments.
 
 ### Sequence Diagram
 
-<img src="https://github.com/user-attachments/assets/5f9b5bc8-1ae8-4f20-be1c-7c7ddd6cca8e" alt="SequenceDiagram" height="300"/>
+<img src="https://github.com/user-attachments/assets/ea566a68-0f48-4f68-8ef5-88144e382dd4" alt="SequenceDiagram" height="300"/>
 
 ## Architecture and design
 
@@ -63,11 +63,11 @@ As the project grows, we could improve it by using cloud-based services (e.g. Go
 
 ## Technologies
 
-* **Django** for web development, chosen for its robust framework and easy handling.
+* **React** for web development, chosen for its robust framework and easy handling.
 * **Gemini API** for interpreting User Stories, providing NLP processing for our project.
 * **RAG** to enhance tests with knowledge retrieval, and improve the accuracy of the acceptance tests generated, making sure that they align with the user requirements.
 
-**Prototype Implementation (Sprint 0):** During this sprint, we built a simplified version in order to validate the core transformation process. We used Django and Gemini to be able to send a request and receive the corresponding response, that majorly aligns with the requirements.
+**Prototype Implementation (Sprint 0):** During this sprint, we built a simplified version in order to validate the core transformation process. We used React and Gemini to be able to send a request and receive the corresponding response, that majorly aligns with the requirements.
 
 ##  Development guide
 
@@ -76,17 +76,12 @@ As the project grows, we could improve it by using cloud-based services (e.g. Go
 2. Dependencies:
 
 ```
-Django==5.1.2
-djangorestframework==3.15.2
+react==4.3.0
 google-generativeai==0.8.3
 ```
   
 3. Run the project with:
 `python manage.py runserver`
-
-**Testing** (we don't have any tests yet):
-- Run tests using:
-`python manage.py test`
 
 ### Gemini API
 
