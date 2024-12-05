@@ -152,7 +152,7 @@ Next sprint the team will look into increasing the load of work, but still try n
 
 #### Work done
 
-During sprint 2, most of the focus went towards improving the chat experience, which now keeps track of the chat context with the user, allowing for much better responses.
+During sprint 2, most of the focus went towards improving the chat experience, which now keeps track of the chat context with the user, allowing for much better responses. But we also integrated our backend with the main repository (AI4SD) and started working on a common extension front-end
 
 The dev team also focused some time on polishing the existing code by fixing some coding **no-no's**. For example, our code no longer has hard-coded strings - every string is in a **JSON** file which is then used to load each string.
 
@@ -162,11 +162,15 @@ Seeing as development of our agent was going smoothly, and with little time to i
 
 #### What we did well
 
-Much like the previous sprint, sprint 2 was good. Not only was every item in the sprint backlog completed, but work was also put into the development of the AI4SD architecture as a whole. Our team continued to communicate with ease with each other but also opened the communication with other teams, leading to a more cohesive product within AI4SD. Unlike sprint 1, this time we correctly estimated the work load, where we managed to complete everything on time while also not completing everything too early.
+Much like the previous sprint, sprint 2 was good. Not only was every item in the sprint backlog completed, but work was also put into the development of the AI4SD architecture as a whole. Our team continued to communicate with ease with each other but also opened the communication with other teams, leading to a more cohesive product within AI4SD.
+
+#### What didn't go well
+
+Unlike in Sprint 1, we slightly overestimated the workload this time. While we managed to complete everything on schedule, the team felt the time was insufficient. Additionally, a significant amount of time was spent waiting, both for the pipeline execution to finish and for feedback on pipeline errors (or the absence of them).
 
 #### What do we want to do differently?
 
-
+In the next iteration, we must reduce the workload. As for the main AI4SD repository, we should have taken the initiative earlier regarding general aspects of AI4SD. In the upcoming sprint, we aim to address this by starting sooner.
 
 
 ## Contributions
