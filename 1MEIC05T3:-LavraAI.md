@@ -128,7 +128,11 @@ After this, the user will be prompted to choose between either an **Activity Dia
 
 ![image](https://github.com/user-attachments/assets/9dffd1a1-f12a-41c5-8513-2c30780954a4)
 
+## Sprint Retrospective
 
+### Sprint 1
+
+#### "What went well?"
 
 <!--
 ## Contributions
@@ -136,8 +140,11 @@ After this, the user will be prompted to choose between either an **Activity Dia
 Link to the factsheets of each team and of each team-member. For example:
 
  * [Team 1](factsheets/team1.md)
-   * [João](factsheets/john_doe.md) (PO)
-   * [HaoChang Fu](factsheets/jane_doe.md)
+   * [João Lourenço]() (PO)
    * [Tiago Ribeiro](factsheets/richard_doe.md) (SM)
+   * [HaoChang Fu](factsheets/jane_doe.md)
    * [João Cardoso](factsheets/richard_doe.md)
+   * [Tomás Xavier]()
+   * [Afonso Osório]()
+
 ->
