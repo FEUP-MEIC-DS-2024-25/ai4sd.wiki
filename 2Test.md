@@ -11,4 +11,5 @@ To change between each assistant based on your needs, you just need to click on 
 
 (icon changes colors when mouse hovers over it)
 
+![image](https://github.com/user-attachments/assets/2f930555-2c46-450c-93a7-f4d142480dcd)
 
