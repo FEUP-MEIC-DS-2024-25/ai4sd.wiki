@@ -103,7 +103,7 @@ Here's a short demonstration of what SPARK is already capable of and our work un
 
 ![Design sem nome](https://github.com/user-attachments/assets/9b005129-739e-439c-97af-cee19cee8203)
 
-## Sprint Review 
+## Sprint Retrospectives 
 
 ### Sprint 0
 
