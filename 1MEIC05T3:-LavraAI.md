@@ -134,13 +134,19 @@ After this, the user will be prompted to choose between either an **Activity Dia
 
 #### Work done
 
-During sprint 1, development started by building features that allow the user to start having some control over the outpu through a refresh command and a very simple chat.
+During sprint 1, development started by building features that allow the user to start having some control over the output through a refresh command and a very simple chat. Front and Backend were seperated, since the GEMINI request is no longer being sent by the frontend, but now there's a Docker layer between the user and the request, furthering our model into what the final merged product will look like.
 
-Falar do backend stuff aqui
+#### What we did well
 
-#### Overall feeling
+Sprint 1 was good, the dev team managed to complete every item on the sprint backlog before the deadline, with all items tested and reviewed to make sure everything worked fine. The team also communicated openly and without problems, which led to an easier development without constraints or waiting time.
 
-Sprint 1 was good, the dev team managed to complete every item on the sprint backlog before the deadline, with most items tested and reviewed to make sure everything worked fine.
+#### What didn't go well
+
+The team understimated themselves and the work to be done, with most of the sprint backlog items done way before the end of the sprint. The team was also very "closed off" from the other teams.
+
+#### What do we want to do differently?
+
+Next sprint the team will look into increasing the load of work, but still try not to overstimate.
 
 ### Sprint 2
 
@@ -154,14 +160,16 @@ Before this spring, the extension only accepted one client at a time. Now it has
 
 Seeing as development of our agent was going smoothly, and with little time to implement other features on the **product backlog**, the dev team also worked together with other teams to improve on the idea of the VSCode extensions `merger`, which consists of a single **big** extension containing most of, if not all, of the VSCode AI agents developed by the other teams.
 
-#### Overall Feeling
+#### What we did well
 
-Much like the previous sprint, sprint 2 was good. Not only was every item in the sprint backlog completed, but work was also put into the development of the AI4SD architecture as a whole.
+Much like the previous sprint, sprint 2 was good. Not only was every item in the sprint backlog completed, but work was also put into the development of the AI4SD architecture as a whole. Our team continued to communicate with ease with each other but also opened the communication with other teams, leading to a more cohesive product within AI4SD. Unlike sprint 1, this time we correctly estimated the work load, where we managed to complete everything on time while also not completing everything too early.
 
-<!--
+#### What do we want to do differently?
+
+
+
+
 ## Contributions
-
-Link to the factsheets of each team and of each team-member. For example:
 
  * Team:
    * [João Lourenço](https://github.com/Tonevanda) (PO)
@@ -170,5 +178,8 @@ Link to the factsheets of each team and of each team-member. For example:
    * [João Cardoso](https://github.com/JoaoMiguelVieiraCardoso)
    * [Tomás Xavier](https://github.com/dratomitoma)
    * [Afonso Osório](https://github.com/Onso37)
+<!--
+
+Link to the factsheets of each team and of each team-member. For example:
 
 ->
