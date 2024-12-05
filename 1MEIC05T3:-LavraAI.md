@@ -166,7 +166,7 @@ Link to the factsheets of each team and of each team-member. For example:
    * [Tiago Ribeiro](factsheets/richard_doe.md) (SM)
    * [HaoChang Fu](factsheets/jane_doe.md)
    * [João Cardoso](factsheets/richard_doe.md)
-   * [Tomás Xavier]()
+   * [Tomás Xavier](https://github.com/dratomitoma)
    * [Afonso Osório]()
 
 ->
