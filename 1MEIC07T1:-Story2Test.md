@@ -110,7 +110,7 @@ Testing: Even though there are no tests currently implemented, the system is bei
 
 Below is a example of how to use the tool (simple prompt of a User Story and its respective response with the Acceptance Test and Scenarios)
 
-https://github.com/FEUP-MEIC-DS-2024-25/T07_G01/blob/main/video/DEMO.mp4
+https://github.com/user-attachments/assets/0fc14309-988d-4995-951b-fd58abc561b8
 
 ## How to contribute
 
