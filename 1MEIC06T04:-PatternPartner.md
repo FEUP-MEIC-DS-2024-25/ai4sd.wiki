@@ -129,7 +129,7 @@ The first image illustrates the overall view of the Backlog Board, and from imag
 
 # Sprint 1 - Sprint Retrospective
 
-* Before the individual questions, it is important to note that most of the work accomplished is working only in the team repository, **[T06_G04](https://github.com/FEUP-MEIC-DS-2024-25/T06_G04)**, instead of the general **[ai4sd](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd)**, since the development and testing has been done locally due to complications with deploying everything correctly to the cloud.
+* Before the individual questions, it is important to note that most of the work accomplished is working only in the team repository, **[T06_G04](https://github.com/FEUP-MEIC-DS-2024-25/T06_G04)**, instead of the general **[ai4sd](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd)**, since the development and testing has been done locally due to complications with deploying everything correctly to the main infrastructure and the cloud.
 ---
 ---
 1. What did we do well?
