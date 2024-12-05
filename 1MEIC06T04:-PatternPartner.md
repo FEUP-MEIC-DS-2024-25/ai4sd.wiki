@@ -129,8 +129,9 @@ The first image illustrates the overall view of the Backlog Board, and from imag
 
 # Sprint 1 - Sprint Retrospective
 
-0. Before the individual questions, it is important to note that most of the work accomplished is working only in the team repository `T06_G04` instead of the general `ai4sd`, since the development and testing has been done locally due to complications with deploying everything correctly to the cloud.
-
+Before the individual questions, it is important to note that most of the work accomplished is working only in the team repository `T06_G04` instead of the general `ai4sd`, since the development and testing has been done locally due to complications with deploying everything correctly to the cloud.
+---
+---
 1. What did we do well?
 * Daniel – I don’t think there was a thing that went well in this sprint. There was no commitment from anyone to get things done. As a Product Owner, I represent our team, but it is impossible to be representing and guiding a team that doesn’t collaborate. Despite that, I tried to make a small setup of a base exemple so that the developers could have something to work on. 
 * Henrique – No comment.
