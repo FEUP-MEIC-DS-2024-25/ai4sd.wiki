@@ -135,6 +135,7 @@ After this, the user will be prompted to choose between either an **Activity Dia
 #### Work done
 
 During sprint 1, development started by building features that allow the user to start having some control over the outpu through a refresh command and a very simple chat.
+
 Falar do backend stuff aqui
 
 #### Overall feeling
@@ -146,7 +147,9 @@ Sprint 1 was good, the dev team managed to complete every item on the sprint bac
 #### Work done
 
 During sprint 2, most of the focus went towards improving the chat experience, which now keeps track of the chat context with the user, allowing for much better responses.
+
 The dev team also focused some time on polishing the existing code by fixing some coding **no-no's**. For example, our code no longer has hard-coded strings - every string is in a **JSON** file which is then used to load each string.
+
 Seeing as development of our agent was going smoothly, and with little time to implement other features on the **product backlog**, the dev team also worked together with other teams to improve on the idea of the VSCode extensions `merger`, which consists of a single **big** extension containing most of, if not all, of the VSCode AI agents developed by the other teams.
 
 #### Overall Feeling
