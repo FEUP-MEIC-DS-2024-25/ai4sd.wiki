@@ -163,10 +163,10 @@ Link to the factsheets of each team and of each team-member. For example:
 
  * Team:
    * [João Lourenço](https://github.com/Tonevanda) (PO)
-   * [Tiago Ribeiro](factsheets/richard_doe.md) (SM)
-   * [HaoChang Fu](factsheets/jane_doe.md)
-   * [João Cardoso](factsheets/richard_doe.md)
+   * [Tiago Cruz](https://github.com/Tiago27Cruz) (SM)
+   * [HaoChang Fu](https://github.com/unrealxinfinity)
+   * [João Cardoso](https://github.com/JoaoMiguelVieiraCardoso)
    * [Tomás Xavier](https://github.com/dratomitoma)
-   * [Afonso Osório]()
+   * [Afonso Osório](https://github.com/Onso37)
 
 ->
