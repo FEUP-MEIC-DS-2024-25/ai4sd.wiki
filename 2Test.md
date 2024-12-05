@@ -1,10 +1,12 @@
 # Vision
 
-2Test is a webpage that merges 2 AI assistants that help you generate acceptance tests: Story2Test - generates the tests from User Stories - and Req2Test - generates the tests from unformatted requirements. The idea is for you to be able to input your project's requirements/US and get recommendations on ways to tests those features, ensuring test cases align with the user's goals.
+**2Test** is a cutting-edge web platform that uses AI to streamline acceptance test generation. By merging two powerful assistants - **Req2Test** and **Story2Test** - **2Test** offers you recommendations for testing your project's features. This ensures that the test cases are perfectly aligned with your project's **requirements** and **user stories**, keeping the focus on achieving users' goals.
+
+Whether you're dealing with structured user stories or unformatted software requirements, 2Test provides the tools to ensure comprehensive test coverage, improving development workflows and project success.
 
 # How to Use
 
-To change between each assistant based on your needs, you just need to click on a button on the top right corner with the logo of the other tool, as you can see in these images.
+Easily toggle between Req2Test and Story2Test using the tool-switch button at the top-right corner of the page, as you can see in these images. The button changes color when hovered over, providing a flawless and intuitive navigation experience, as shown in these images.
 
 ![image](https://github.com/user-attachments/assets/f5654e4f-b989-41ad-aea5-43d35cf03b48)
 ![image](https://github.com/user-attachments/assets/1c0d29bf-83cb-4e10-904f-397e4fa38954)
@@ -12,4 +14,21 @@ To change between each assistant based on your needs, you just need to click on 
 (icon changes colors when mouse hovers over it)
 
 ![image](https://github.com/user-attachments/assets/2f930555-2c46-450c-93a7-f4d142480dcd)
+
+# Contributions
+
+ * Team
+   * **Product Owners (PO)**
+     * [Rita Carneiro](https://github.com/AnaRita23)
+     * [Manuel Alves](https://github.com/manuelcralves)
+   * **Scrum Masters (SM)**
+     * [José Isidro](https://github.com/jmisidro)
+     * [Diogo Santos](https://github.com/diogofpsantos23)
+   * **Developers**
+     * [Luis Relvas](https://github.com/LuisRelvas)
+     * [Rodrigo Rodrigues](https://github.com/RodrigoCamposRodrigues)
+     * [Tomás Pires](https://github.com/TWEgit)
+     * [Pedro Simões](https://github.com/gundar16)
+     * [Guilherme Martins](https://github.com/guize35)
+
 
