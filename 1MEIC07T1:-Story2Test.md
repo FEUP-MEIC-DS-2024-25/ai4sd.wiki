@@ -40,11 +40,11 @@ Similar to Cucumber (also a BDD tool), but specific to .NET environments.
 
 ## Architecture and design
 
-Our current system architecture focus on three key components: Django, the Gemini API and Retrieval-Augmented Generation (RAG).
+Our current system architecture focus on three key components: React, the Gemini API and Retrieval-Augmented Generation (RAG).
 
 ### Current Architecture
 
-* **Django** provides the user-friendly interface for our project, as well as the database for storing User Stories and Acceptance Tests. It will also be responsible for the handling of user inputs, requests and responses.
+* **React** provides the user-friendly interface for our project. It will also be responsible for the handling of user inputs, requests and responses.
 * **Gemini** API is the brain of the system. It is responsible for parsing the User Stories and performing NLP tasks in order to convert the text in actionable items that will further be converted into tests.
 * **RAG** (Retrieval-Augmented Generation) will allow the system to generate more accurate and robust acceptance tests, as it brings external knowledge to enrich the test cases.
 
@@ -55,7 +55,7 @@ As the project grows, we could improve it by using cloud-based services (e.g. Go
 ### Risks and Choices
 
 * **Risks:** The reliance on external APIs such as Gemini and RAG introduces some potential points of failure, especially if those services experience downtime or performance issues. There is also a risk associated with scalability if the system's usage grows rapidly as mentioned above.
-* **Key Choices:** We decided to use Django by its ease of use and flexibility for web applications. Similarly, Gemini and RAG were chosen for their strengths in NLP and generating robust and high-quality outputs. These decisions aim to provide a solid foundation while keeping the architecture simple and maintainable.
+* **Key Choices:** We decided to use React by its ease of use and flexibility for web applications. Similarly, Gemini and RAG were chosen for their strengths in NLP and generating robust and high-quality outputs. These decisions aim to provide a solid foundation while keeping the architecture simple and maintainable.
 
 ### Diagram
 
@@ -72,7 +72,8 @@ As the project grows, we could improve it by using cloud-based services (e.g. Go
 ##  Development guide
 
 **Setup**:
-1. Clone the repository and navigate to the `story2test` folder.
+1. Clone the [repository](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd) and navigate to the `avengers/frontend/webapp/src/app/assistants/story2test` [folder](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/avengers/frontend/webapp/src/app/assistants/story2test).
+
 2. Dependencies:
 
 ```
@@ -81,7 +82,7 @@ google-generativeai==0.8.3
 ```
   
 3. Run the project with:
-`python manage.py runserver`
+`npm run dev`
 
 ### Gemini API
 
@@ -97,13 +98,11 @@ google-generativeai==0.8.3
 
 ## Security concerns
 
-Because we are only on this initial stage of the Story2Test project, the prototype does not yet include robust security features.
-
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+We will provide authentication in our system, so that all data can be saved and only accessible by each unique user.
 
 ## Quality assurance
 
-As the project is in the prototype phase, quality assurance has not yet been fully implemented. Below are the current quality assurance practices:
+As the project is in the project, quality assurance has not yet been fully implemented. Below are the current quality assurance practices:
 
 Testing: Even though there are no tests currently implemented, the system is being manually tested and verified for basic functionality
 
@@ -115,11 +114,15 @@ https://github.com/FEUP-MEIC-DS-2024-25/T07_G01/blob/main/video/DEMO.mp4
 
 ## How to contribute
 
-To contribute to **Story2Test**, developers should have a basic knowledge in Django, Python and API handling.
+To contribute to **Story2Test**, developers should have a basic knowledge in React, Python and API handling.
 
 Create a branch for version control and commit your changes with clear messages.
 
 After that, create a Pull Request in order to merge your changes to the project and help us grow.
+
+## Sprint 1 - Retrospective
+
+In this sprint we worked on some features such as conversation history, ability do delete and edit conversations, prompt enchacement, and providing a tutorial on how to use correctly our assistant. We did exactly what we planned for this sprint, so we can say that our objective was achieved. For sprint 2, we will integrate our assistant in the main, along with the other assistants from all the teams.
 
 ## Contributions
 
