@@ -66,6 +66,29 @@ During Sprint 1, we accomplished all the tasks we wanted during this sprint.
     <p align="center">Figure 3: Final Backlog in Sprint 1</p>
 </p>
 
+## Sprint 2 Retrospective
+
+During Sprint 2, we failed to accomplish some tasks we proposed to this sprint related to integration.
+
+- What went well?
+
+   - We successfully implemented most of the features planned which add value to the product.
+
+- What went wrong?
+
+   - The team couldn't get around the integration adversities every team faced.
+
+- What is still a problem?
+
+   - Integration with the main project was not completed.
+
+## Sprint 2 Review
+
+<p align="center" id="Backlog-Sprint1">
+    # TBD
+    <p align="center">Figure 4: Final Backlog in Sprint 2</p>
+</p>
+
 
 ## Technologies
 
