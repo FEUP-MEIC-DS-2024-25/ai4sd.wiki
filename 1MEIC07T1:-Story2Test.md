@@ -1,4 +1,4 @@
-**Story2Test** automates the conversion of User Stories into acceptance tests, revolutionizing the Agile development process. By streamlining this crucial task, this helps development teams save time and reduce errors while ensuring tests align with user requirements.
+**Story2Test** automates the conversion of User Stories into acceptance tests, revolutionizing the Agile development process. By streamlining this crucial task, this helps development teams save time and reduce errors while ensuring tests align with user requirements. This assistant is a member of [2Test](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/2test).
 
 ## Vision
 
