@@ -133,27 +133,27 @@ The first image illustrates the overall view of the Backlog Board, and from imag
 ---
 ---
 1. What did we do well?
-* Daniel – I don’t think there was a thing that went well in this sprint. There was no commitment from anyone to get things done. As a Product Owner, I represent our team, but it is impossible to be representing and guiding a team that doesn’t collaborate. Despite that, I tried to make a small setup of a base exemple so that the developers could have something to work on. 
-* Henrique – No comment.
-* Pedro – No comment.
+* Daniel – I don’t think there was a thing that went well in this sprint. Almost no one showed commitment to get things done. As a Product Owner, I represent our team, but it is impossible to be representing and guiding a team that doesn’t collaborate. Despite that, I tried to make a small setup of a base exemple so that the developers could have something to work on. 
+* Henrique – ?
+* Pedro – ?
 * Rui – During the first sprint, I focused on learning as much as possible, diving into tools and frameworks like Docker, Node.js, and React. Coming from a non-Bachelor’s background, there were many concepts and tools I hadn’t encountered before. This sprint was essential for understanding the project and getting a broad overview. However, it wasn’t the most productive sprint in terms of implementing what I learned. Progress on the project was limited, and the sprint felt more like an individual learning experience rather than a team-focused effort.
 ---
 2. What can we do better?
-* Daniel – In my opinion, most of the sprint went bad and there are a lot of aspects that can be improved. There was almost no commitment from any of the development team, and there was a clear absence of the Scrum Master in the whole process. Communication was very difficult and there was a clear lack of interest on getting things done. As the Product Owner, my role is hard to do when the team is not actively trying to get things done, and I can’t improve in doing my role the best I can if there is no activity and no feedback from my team regarding whether everyone agrees about the product vision and the organization/relevance of the Product/Sprint Backlog Items.
-* Henrique – No comment.
-* Pedro – No comment.
+* Daniel – In my opinion, most of the sprint went bad and there are a lot of aspects that can be improved. There was almost no commitment from any of the development team, and there was a clear absence of the Scrum Master in the whole process. Communication was very difficult and there was a clear lack of interest on getting things done. As the Product Owner, my role is hard to do when the team is not actively trying to get things done, since I can’t improve if there is no activity and no feedback from my team regarding whether everyone agrees about the product vision and the organization/relevance of the Product/Sprint Backlog Items.
+* Henrique – ?
+* Pedro – ?
 * Rui – As I mentioned in TPC 5, the team needs to be significantly more communicative and collaborative. Currently, there’s minimal interaction between team members, and everyone seems to be working independently (at least some of us). This lack of synchronization makes tasks take much longer than they should, as we’re often not aligned or working towards the same goals.
 ---
 3. What are things we aren’t sure as of now?
 * Daniel – Right now, I’m not sure how we will be able to integrate our assistant with the general structure, and if it would be possible/interesting to merge PatternPartner with other assistants from the architecture area.
-* Henrique – No comment.
-* Pedro – No comment.
+* Henrique – ?
+* Pedro – ?
 * Rui – I’m still trying to fully understand how the shared backend operates and how we’ll integrate our assistant’s backend with the broader system. These aspects remain unclear and require further exploration.
 ---
 4. What can we work on right at the beginning of Sprint 2?
 * Daniel – I would say that it’s important that communication starts flowing and everyone starts doing their part. When that happens, the integration of our assistant with the general structure would be a massive step forward, considering the lack of content we have to show so far.
-* Henrique – No comment.
-* Pedro – No comment.
+* Henrique – ?
+* Pedro – ?
 * Rui – It’s crucial to prioritize completing the file upload system and ensuring we can get a response from Gemini. Achieving this would give us a glimpse of what the final version of the assistant might look like, which could significantly boost team motivation and provide a clearer direction moving forward.
 
 # Sprint 1 - Happiness Meters
