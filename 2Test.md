@@ -2,7 +2,13 @@
 
 **2Test** is a cutting-edge web platform that uses AI to streamline acceptance test generation. By merging two powerful assistants - **Req2Test** and **Story2Test** - **2Test** offers you recommendations for testing your project's features. This ensures that the test cases are perfectly aligned with your project's **requirements** and **user stories**, keeping the focus on achieving users' goals.
 
-Whether you're dealing with structured user stories or unformatted software requirements, 2Test provides the tools to ensure comprehensive test coverage, improving development workflows and project success.
+Whether you're dealing with structured user stories or unformatted software requirements, **2Test** provides the tools to ensure comprehensive test coverage, improving development workflows and project success.
+
+# Assistants
+
+Click the respective link to check further details about each assitant.
+* **[Req2Test](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T3:-REQ2TEST)** transforms unstructured software requirements into detailed acceptance tests.
+* **[Story2Test](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC07T1:-Story2Test)** is the ultimate tool for Agile teams, converting user stories into acceptance tests. 
 
 # How to Use
 
@@ -10,9 +16,6 @@ Easily toggle between Req2Test and Story2Test using the tool-switch button at th
 
 ![image](https://github.com/user-attachments/assets/f5654e4f-b989-41ad-aea5-43d35cf03b48)
 ![image](https://github.com/user-attachments/assets/1c0d29bf-83cb-4e10-904f-397e4fa38954)
-
-(icon changes colors when mouse hovers over it)
-
 ![image](https://github.com/user-attachments/assets/2f930555-2c46-450c-93a7-f4d142480dcd)
 
 # Contributions
