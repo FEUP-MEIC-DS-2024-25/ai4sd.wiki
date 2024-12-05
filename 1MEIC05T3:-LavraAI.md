@@ -146,7 +146,7 @@ The team understimated themselves and the work to be done, with most of the spri
 
 #### What do we want to do differently?
 
-Next sprint the team will look into increasing the load of work, but still try not to overstimate.
+Next sprint the team will look into increasing the load of work, but still try not to overstimate. Next iteration we must also seek to communicate more often with the other teams in order to develop a more cohesive product.
 
 ### Sprint 2
 
