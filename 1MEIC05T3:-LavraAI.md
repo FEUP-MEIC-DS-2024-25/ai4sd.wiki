@@ -102,7 +102,7 @@ For coding conventions, an approach of pair or sometimes triple programming was 
 
 
 
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
+Explain what a new developer to the project should know in order to develop the system, including how to build, run and test it in a development environment. 
 
 Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
 
@@ -132,7 +132,26 @@ After this, the user will be prompted to choose between either an **Activity Dia
 
 ### Sprint 1
 
-#### "What went well?"
+#### Work done
+
+During sprint 1, development started by building features that allow the user to start having some control over the outpu through a refresh command and a very simple chat.
+Falar do backend stuff aqui
+
+#### Overall feeling
+
+Sprint 1 was good, the dev team managed to complete every item on the sprint backlog before the deadline, with most items tested and reviewed to make sure everything worked fine.
+
+### Sprint 2
+
+#### Work done
+
+During sprint 2, most of the focus went towards improving the chat experience, which now keeps track of the chat context with the user, allowing for much better responses.
+The dev team also focused some time on polishing the existing code by fixing some coding **no-no's**. For example, our code no longer has hard-coded strings - every string is in a **JSON** file which is then used to load each string.
+Seeing as development of our agent was going smoothly, and with little time to implement other features on the **product backlog**, the dev team also worked together with other teams to improve on the idea of the VSCode extensions `merger`, which consists of a single **big** extension containing most of, if not all, of the VSCode AI agents developed by the other teams.
+
+#### Overall Feeling
+
+Much like the previous sprint, sprint 2 was good. Not only was every item in the sprint backlog completed, but work was also put into the development of the AI4SD architecture as a whole.
 
 <!--
 ## Contributions
