@@ -150,6 +150,8 @@ During sprint 2, most of the focus went towards improving the chat experience, w
 
 The dev team also focused some time on polishing the existing code by fixing some coding **no-no's**. For example, our code no longer has hard-coded strings - every string is in a **JSON** file which is then used to load each string.
 
+Before this spring, the extension only accepted one client at a time. Now it has multiple client support with automatic inactive client disconnections.
+
 Seeing as development of our agent was going smoothly, and with little time to implement other features on the **product backlog**, the dev team also worked together with other teams to improve on the idea of the VSCode extensions `merger`, which consists of a single **big** extension containing most of, if not all, of the VSCode AI agents developed by the other teams.
 
 #### Overall Feeling
