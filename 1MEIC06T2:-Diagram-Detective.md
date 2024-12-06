@@ -115,44 +115,15 @@ To be able to run the project, the developer needs to create a `.env` file with 
 # This file contains the environment variables for the project
 # Do not commit this file to the repository
 
-# Database and Django settings
-DATABASE_NAME=
-DATABASE_ROOT_PASSWORD=
-DATABASE_USER=
-DATABASE_USER_PASSWORD=
-DATABASE_HOST=127.0.0.1
-DATABASE_PORT=3307
-
 # React settings
 REACT_APP_API_URL=http://localhost:8000/
 ```
 
-For the `DATABASE_NAME`, `DATABASE_ROOT_PASSWORD`, `DATABASE_USER`, and `DATABASE_USER_PASSWORD` variables, the developer can choose their values as needed.
-
-Django, React and the Docker Compose file will search for this file to get the variable values needed to configure the application's environment.
+React and the Docker Compose file will search for this file to get the variable values needed to configure the application's environment.
 
 ### Setting up the Frontend
 
-Since we are using React.js for the frontend, the developer has to make sure to have Node.js and npm installed.
-
-If it doesn't have Node.js installed, it should follow the instructions on the [Node.js website](https://nodejs.org/en/download/package-manager).
-
-The dependencies for the frontend will be listed in the `package.json` file. To install the dependencies, run the following command in the `frontend` directory:
-```bash
-    npm install
-```
-
-If there are any new dependencies added to the project, the developer can update the `package.json` file by running the following command in the `frontend` directory:
-```bash
-    npm install <package-name>
-```
-
-To run the frontend, run the following command in the `frontend` directory:
-```bash
-    npm start
-```
-
-The frontend will be running at `http://localhost:3000/`.
+The frontend is shared between all assistants. More information about this can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/Running-the-frontend).
 
 ### Setting up the Backend
 
@@ -189,43 +160,7 @@ The server will be running at `http://localhost:8000/`.
 
 ### Setting up the Database
 
-For the database, we will be using MariaDB. The database will be running in a Docker container `mariadb` and will be connected to the backend.
-
-To run the database, make sure to have Docker installed.
-
-Since we are using a Docker compose file to run the database, to run the container, run the following command in the root directory of the project:
-```bash
-    docker-compose -f docker-compose.yml up -d
-```
-The `-f` flag is used to specify the compose file to use. The `-d` flag is used to run the container in detached mode.
-
-The Docker Compose file also includes a container for phpMyAdmin to allow a better visualization of the database and it's content.
-
-The phpMyAdmin instance will be running at `http://localhost:8080`. When accessing this instance you will be prompted to insert a user and password, the user is `root` and the password is the one that is defined in your `.env` file at `DATABASE_ROOT_PASSWORD` (you need to copy it and paste it on the prompt).
-
-Before running the Django project, you need to create a user in the database with the credentials `DATABASE_USER`, `DATABASE_USER_PASSWORD` in the `.env` file. This can be done via phpMyAdmin:
-- login into phpMyAdmin
-- select the database
-- access Privileges
-- Add user account
-- insert the name and password according to the `.env` file
-- make sure that Host name is `Any Host`
-- make sure to have the option `Grant all privileges on database < database name >` selected
-- create the user
-
-Since the database will be connected to Django, these packages are required to make the connection:
-```bash
-    sudo apt-get install python3-dev default-libmysqlclient-dev build-essential pkg-config
-    pip install mysqlclient
-```
-
-To make sure that the database structure is according to the models we created in Django, run the following command in the root directory of the project:
-```bash
-    python manage.py makemigrations
-    python manage.py migrate
-```
-
-The database folder created by running the container should be included in the `.gitignore` file to avoid pushing the database to the repository.
+For the database we are using Firestore along with other assistants that also benefits from a database. More information can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/Infrastructure).
 
 ### Project Structure
 
@@ -237,15 +172,17 @@ To separate the project into microservices, we will have the following component
 
 The backend API will be on the `backend/app` directory, and is going to correspond to the `urls.py` file. In this file we tell Django that, for example, to get the chat history, it needs to access the URL `app/get_chat_history` that will be linked to a function on the `views.py` that deals with that request. It's in the `views.py` file where the communication with the LLM occurs.
 
-On the frontend, if we want to access the chat history, for example, we link the URL to the page using the React component `Route` on file `App.js` and tell Axios to access the backend API that corresponds to the chat history to get the data.
-
 ### Current API
 
 The project's API currently looks like the following:
 - `/admin` : When creating a Django project, it creates an Admin dashboard
 - `/app` : Our homepage, provides a description of the project and allows users to try the app
 - `/get_content` : When the user inputs a repository URL or images, this API is called to send the data to a function in the backend that analyzes the input and sends it to the LLM to be evaluated. It then returns the data generated by the LLM.
-- `/get_chat_history` : Retrieves the chat history from the database and shows it to the user.
+- `/get_chat_history` : Retrieves the chat history from a given session in the database and shows it to the user.
+- `/get_sessions`: Retrieves all sessions stored in the database
+- `/create_session`: Creates a new session to start a new chat
+- `/update_session_name`: Allows for the user to customize the session name
+- `/delete_session`: Deletes a session
 
 ## Security concerns
 Some of the potential security vulnerabilities that could affect this system are the following:
@@ -270,6 +207,8 @@ We first started with a monolithic project, where we only used Django. A Django 
 Then, we faced the challenge of separating the different parts of the project into microservices, which resulted in the current architecture mentioned in this Wiki. We chose to separate the database, backend and frontend and use different technologies for each.
 
 The previous structure is still present in the repository (directory `aad`) since this was the code used to build the prototype. The new architecture can be identified by the directories `backend` and `frontend`, the database folder is purposely missing because it stores sensible content that should not be pushed into the repository, and since we are using Django (it can build the database tables through the file `models.py`) we don't need the .sql file to generate and seed the database.
+
+The assistant's current structure consists on backend (Django), a shared frontend (ReactJs) and a shared online database (Firestore).
 
 ## How to contribute
 Our tool is developed in Django and follows a microservices architecture, decoupled into a Python backend and a React frontend, integrated into the AI4SD ecosystem of tools. To contribute to the project, please contact one of the members below (preferably the Product Owner). Technical details about the code, building, and testing are specified in the Readme included in the tools repository, [here](https://github.com/FEUP-MEIC-DS-2024-25/T06_G02)
