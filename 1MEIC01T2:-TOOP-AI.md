@@ -65,6 +65,30 @@ For the tool we use python for backend and frontend. For the frontend we use QTD
 
 Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
 
+## Sprint Retrospective
+
+### Sprint 1 Retrospective
+
+#### What went well?
+
+We did a great job keeping communication straightforward and clear, which made everything run smoothly. Our discussions about code and architecture were really helpful and led to good solutions. We were also well-prepared and quickly got the right tools in place to make things easier.
+
+#### What went poorly?
+We spoke little in class discord and had a poor understanding of business goal
+
+#### What can we do to improve?
+
+We can focus on establishing a more structured Git versioning workflow with clearly defined branching strategies. Additionally, we should work on adapting our code further to align more closely to our goal (WebApp)
+
+### Sprint 2 Retrospective
+
+#### What went well?
+
+#### What went poorly?
+
+#### What can we do to improve?
+
+
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
