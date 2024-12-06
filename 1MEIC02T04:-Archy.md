@@ -52,7 +52,7 @@ The frontend is built in Typescript, with Webview and ESBundler integration, usi
 ```bash
 npm i
 npm run compile
-code frontend
+code .
 ```
 In the new VSCode window that opens, open "frontend/src/extension.ts". Then press F5, and choose "VSCode Extension Development Host" environment in the opened dropdown. The Archy logo should appear on the left column of extensions. For testing during development, run "Shift + Alt + P" (windows) or "Shift + Cmd + P" (linux) and select "Developer: Open Webview Developer Tools" in the dropdown, for console debugging during development.
 
@@ -70,18 +70,11 @@ The backend is built in Express JS. To run the backend, go inside the folder "ba
 The structure of the backend is described below:
 - "backend/app.js": declare endpoint paths
 - "backend/routes/": define each endpoint
-- "backend/scripts/": API requests and processing of received data in endpoints.
+- "backend/scripts/": API requests and processing of received data in endpoints
 
 ### Conventions
 
-No specific coding conventions are followed?
-
---  
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
-
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
-
-Describe coding conventions and other guidelines adopted by the team(s).
+No specific coding conventions are followed
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
