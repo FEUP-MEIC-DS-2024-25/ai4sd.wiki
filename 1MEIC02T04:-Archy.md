@@ -89,17 +89,35 @@ The extension has a button where you click to infer the architecture, and then i
 This is a simple GIF on how to use the extension
 ![archy_howTo](https://github.com/user-attachments/assets/c19df1eb-d401-4900-985d-7135405b26c3)
 
-## Milestones
+## Sprint retrospective
 
-### Sprint 1 end
+### Sprint 1
+
+* What went well? - We managed to divide the backend and frontend, dockerized our backend, kept with the weekly meetings routine we had established in sprint 0.
+
+* What went poorly? - We didn't manage to accomplish most of our sprint PBI's, we were too optimistic on the effort estimation.
+
+* What can we do to improve? - Better communication of tasks completion and more realistic estimations of PBI's effort.
+
+* What ideas do we have? - Finish the unaccomplished PBI's, integrate with Vault and Google Cloud and try to find a common VS Code frontend with the other teams.  
+
 This is how our product board looked at the end of the sprint 1
 ![imagem](https://github.com/user-attachments/assets/aac5ed2d-799b-4af2-8f61-b9b273f27e3f)
 
-### Sprint 2 beginning
+
+### Sprint 2
+
+* What went well? - Improvement from previous sprint, managed to accomplish all but one PBI we aimed to do. Better communication, we understood what everyone did and could follow each other's progress. Attempt to communicate and establish a common VS Code extension frontend. Started integration with cloud and finished Vault integration.
+
+* What went poorly? - Difficulties in the deployment to the cloud, secrets that lead to the non-deployment to the cloud. We didn't interact with other groups, as much as it was needed.
+
+* What can we do to improve? - Focus more on establishing a good communication with other groups and contribute to global project.
+
+* What ideas do we have? - We want to try to move our idea of a frontend forward, complete the infrastructure integration and continue refining our product.
+
 This is the initial state of the board in the sprint 2
 ![imagem](https://github.com/user-attachments/assets/f7c597a0-8886-4da8-acc7-298488a277b8)
 
-### Sprint 2 end
 This is how our product board looked at the end of the sprint 2
 ![imagem](https://github.com/user-attachments/assets/3304ffd4-1613-48cd-b177-e6aeb321a20e)
 
