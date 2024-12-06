@@ -93,9 +93,15 @@ We decided to implement changes regarding the first aspect, so that Sprint 2 can
 
 ### Sprint 2 Retrospective
 
-![board_sprint2](https://github.com/user-attachments/assets/3eb47c7f-b513-4e83-a019-fe31093b5f5b)
-![board_sprint2_02](https://github.com/user-attachments/assets/1ae1e1de-d9b7-4939-a25c-1eede1e5f7a0)
+
+
+![board_sprint2](https://github.com/user-attachments/assets/ccd1ff99-5314-40ef-9a38-c0ef5c60223a)
+![board_sprint2_02](https://github.com/user-attachments/assets/bec133f4-f06e-46c7-8c07-a9eab26a5be5)
 >Boards at the end of Sprint 2
+
+### Sprint 3
+
+>Boards at the beginning of Sprint 3
 
 ## How to contribute
 
