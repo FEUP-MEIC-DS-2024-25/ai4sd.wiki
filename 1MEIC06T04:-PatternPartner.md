@@ -115,6 +115,7 @@ Team 4
 * [Rui Martins](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/rui_martins.md)
 
 # Sprint 1 - Backlog Items
+
 The first image illustrates the overall view of the Backlog Board, and from images 2 to 5 is the representation of the remaining PBIs.
 
 ![Backlog_v01_1](https://github.com/user-attachments/assets/23670603-5b33-4ea7-9725-b4b26b6498d7)
@@ -254,3 +255,8 @@ This is organized in a list format, with the following scale of satisfaction:
 * Pedro - 0
 * Rui - 5
 ---
+
+# Sprint 3 - Backlog Items (beggining of sprint)
+
+![Backlog_sprint3_start_print01](https://github.com/user-attachments/assets/72d63129-a958-4fb0-a4a8-b60f3ae66b6e)
+![Backlog_sprint3_start_print02](https://github.com/user-attachments/assets/7fc22ddb-1b05-4d0d-ac69-b267a3900509)
