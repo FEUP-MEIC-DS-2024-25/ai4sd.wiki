@@ -185,3 +185,6 @@ This is organized in a list format, with the following scale of satisfaction:
 * Pedro - 0
 * Rui - 4
 ---
+
+# Sprint 2 - Backlog Items (end of sprint)
+
