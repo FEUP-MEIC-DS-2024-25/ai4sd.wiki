@@ -18,7 +18,7 @@ The goal of our AI assistant, named PatternPartner, is to analyze logs from runn
 * [Sprint 2 - Backlog Items (end of sprint)](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-2---backlog-items-end-of-sprint)
 * **[TBD]** [Sprint 2 - Sprint Retrospective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-2---sprint-retrospective)
 * [Sprint 2 - Happiness Meters](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-2---happiness-meters)
-* [Sprint 3 - Backlog Items (beggining of sprint)]https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-3---backlog-items-beggining-of-sprint)
+* [Sprint 3 - Backlog Items (beggining of sprint)](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-3---backlog-items-beggining-of-sprint)
 
 # Vision
 
