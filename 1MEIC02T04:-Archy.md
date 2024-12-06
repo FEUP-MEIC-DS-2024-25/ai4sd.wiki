@@ -106,6 +106,10 @@ This is how our product board looked at the end of the sprint 1
 This is the initial state of the board in the sprint 2
 ![imagem](https://github.com/user-attachments/assets/f7c597a0-8886-4da8-acc7-298488a277b8)
 
+### Sprint 2 end
+This is how our product board looked at the end of the sprint 2
+![imagem](https://github.com/user-attachments/assets/3304ffd4-1613-48cd-b177-e6aeb321a20e)
+
 
 ## How to contribute
 
