@@ -116,6 +116,10 @@ Be sure to have all the needed technologies installed (check them [here](https:/
 
 This section is focused on showing the team's progress based on the teams' Scrum Board status in the end of each sprint.
 
+## Sprint 1
+
+![image](https://github.com/user-attachments/assets/ffc44ebe-ca0f-4005-b42e-ec359e3a9625)
+
 ## Sprint 2
 
 ![sprint-2-final](https://github.com/user-attachments/assets/4d3a6577-b66d-4c25-a0d0-8f163c98922c)
