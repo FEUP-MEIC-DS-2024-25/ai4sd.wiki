@@ -95,8 +95,8 @@ We decided to implement changes regarding the first aspect, so that Sprint 2 can
 
 
 
-![board_sprint2](https://github.com/user-attachments/assets/ccd1ff99-5314-40ef-9a38-c0ef5c60223a)
-![board_sprint2_02](https://github.com/user-attachments/assets/bec133f4-f06e-46c7-8c07-a9eab26a5be5)
+![board_sprint2](https://github.com/user-attachments/assets/ab141d8e-b1d9-47f9-a3fe-bc43759623ca)
+![board_sprint2_02](https://github.com/user-attachments/assets/54ffc2d6-662f-436c-9ac2-499ec1052d8b)
 >Boards at the end of Sprint 2
 
 ### Sprint 3
