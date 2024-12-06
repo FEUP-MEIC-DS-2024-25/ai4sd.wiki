@@ -191,3 +191,66 @@ This is organized in a list format, with the following scale of satisfaction:
 ![Backlog_sprint2_print01](https://github.com/user-attachments/assets/ff7f2c08-c377-4dd2-a595-bb6eeae9a5a1)
 ![Backlog_sprint2_print02](https://github.com/user-attachments/assets/7c5f2a93-4fba-457f-b328-f129ad642d94)
 ![Backlog_sprint2_print03](https://github.com/user-attachments/assets/d35bec8e-0f46-47ec-b808-04d04808649e)
+
+# Sprint 2 - Sprint Retrospective
+
+* Before the individual questions, it is important to note that most of the work accomplished is working only in the team repository, **[T06_G04](https://github.com/FEUP-MEIC-DS-2024-25/T06_G04)**, instead of the general **[ai4sd](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd)**, since the development and testing has been done locally due to complications with deploying everything correctly to the main infrastructure and the cloud.
+---
+---
+1. What did we do well?
+* Daniel – **[Work In Progress]**
+* Henrique – ?
+* Pedro – ?
+* Rui – **[Work In Progress]**
+---
+2. What can we do better?
+* Daniel – **[Work In Progress]**
+* Henrique – ?
+* Pedro – ?
+* Rui – **[Work In Progress]**
+---
+3. What are things we aren’t sure as of now?
+* Daniel – **[Work In Progress]**
+* Henrique – ?
+* Pedro – ?
+* Rui – **[Work In Progress]**
+---
+4. What can we work on right at the beginning of Sprint 2?
+* Daniel – **[Work In Progress]**
+* Henrique – ?
+* Pedro – ?
+* Rui – **[Work In Progress]**
+
+# Sprint 2 - Happiness Meters
+This is organized in a list format, with the following scale of satisfaction:
+* Nothing to Show (0/5)
+* Bad (1/5)
+* Below Average (2/5)
+* Average (3/5)
+* Good (4/5)
+* Very Good (5/5)
+---
+1. Daniel evaluating:
+* Daniel - 5
+* Henrique - 0
+* Pedro - 0
+* Rui - 5
+---
+2. Henrique evaluating:
+* Daniel - ?
+* Henrique - ?
+* Pedro - ?
+* Rui - ?
+---
+3. Pedro evaluating:
+* Daniel - ?
+* Henrique - ?
+* Pedro - ?
+* Rui - ?
+---
+4. Rui evaluating:
+* Daniel - 5
+* Henrique - 0
+* Pedro - 0
+* Rui - 5
+---
