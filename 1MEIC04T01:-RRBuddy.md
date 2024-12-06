@@ -68,16 +68,17 @@ During Sprint 1, we accomplished all the tasks we wanted during this sprint.
 
 ## Sprint 2 Retrospective
 
-During Sprint 2, we failed to accomplish some tasks we proposed to this sprint related to integration.
+During Sprint 2, we failed to accomplish to fully implement some tasks we proposed to this sprint related to integration.
 
 - What went well?
 
    - We successfully implemented most of the features planned which add value to the product.
    - We began the development of a filter system template that will be proposed for adoption to other groups in the future.
+   - We began the development of the communication with the necessary google cloud components.
 
 - What went wrong?
 
-   - The team couldn't get around the integration adversities every team faced.
+   - The team couldn't get around the integration adversities every team faced in time.
 
 - What is still a problem?
 
