@@ -112,6 +112,26 @@ Be sure to have all the needed technologies installed (check them [here](https:/
 - If you have any suggestion or bug report feel free to open an issue!
 - Feel free to contribute by making a Pull Request!
 
+# Sprints
+
+This section is focused on showing the team's progress based on the teams' Scrum Board status in the end of each sprint.
+
+## Sprint 2
+
+![sprint-2-final](https://github.com/user-attachments/assets/4d3a6577-b66d-4c25-a0d0-8f163c98922c)
+
+# Happiness Meter 
+
+Levels (bad to excelent): 🗑 < 🤮 < 🤙 < 👌 < 🥰
+
+|                 | Diogo Fernandes | Hélder Costa | Henrique Gardê | Jaime Fonseca | João Silva |
+| --------------- | --------------- | ------------ | -------------- | ------------- | ---------- |
+| Diogo Fernandes | ❌              | 🥰           | 🥰              | 🥰            | 🥰         | 
+| Hélder Costa    | 🥰              | ❌           | 🥰              | 🥰            | 🥰         |
+| Henrique Gardê  | 🥰              | 🥰           | ❌              | 🥰            | 🥰         |
+| Jaime Fonseca   | 🥰              | 🥰           | 🥰              | ❌            | 🥰         |
+| João Silva      | 🥰              | 🥰           | 🥰              | 🥰            | ❌         |
+
 # Contributions - [Team 3](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/team3.md)
 
 ### Product Owner
