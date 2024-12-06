@@ -74,19 +74,26 @@ Explain the prototype or base implementation that you have implemented in Sprint
 We did a great job keeping communication straightforward and clear, which made everything run smoothly. Our discussions about code and architecture were really helpful and led to good solutions. We were also well-prepared and quickly got the right tools in place to make things easier.
 
 #### What went poorly?
-We spoke little in class discord and had a poor understanding of business goal
+We spoke little in class discord and had a poor understanding of business goal.
 
 #### What can we do to improve?
 
-We can focus on establishing a more structured Git versioning workflow with clearly defined branching strategies. Additionally, we should work on adapting our code further to align more closely to our goal (WebApp)
+We can focus on establishing a more structured Git versioning workflow with clearly defined branching strategies. Additionally, we should work on adapting our code further to align more closely to our goal (WebApp).
 
 ### Sprint 2 Retrospective
 
 #### What went well?
 
+We managed to conclude most of our hard work in the planned time.
+
 #### What went poorly?
 
+We had problems integrating our product in the main infrastructure.
+
 #### What can we do to improve?
+
+We can speak more with the teacher to help us more in some problems that we had related to the integration in the main infrastructure.
+
 
 
 ##  Development guide
