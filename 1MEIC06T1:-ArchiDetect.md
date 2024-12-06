@@ -105,6 +105,10 @@ We decided to implement changes regarding the first aspect, so that Sprint 2 can
 ![board_sprint3_init_02](https://github.com/user-attachments/assets/1bddf92a-0497-4038-8dc2-276c711c9436)
 >Boards at the beginning of Sprint 3
 
+## Happiness Metrics
+
+![metrics](https://github.com/user-attachments/assets/562aaa35-e6aa-4622-b38b-8c36b05a2f6e)
+
 ## How to contribute
 
 Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
