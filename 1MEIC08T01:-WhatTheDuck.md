@@ -195,6 +195,8 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
 
 ##### End
 
+![image](https://github.com/user-attachments/assets/12980737-be06-4cc2-ac2a-9da51f590093)
+
 ##### Retrospectives
 
 * What went well
