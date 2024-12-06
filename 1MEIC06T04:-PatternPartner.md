@@ -188,3 +188,9 @@ This is organized in a list format, with the following scale of satisfaction:
 
 # Sprint 2 - Backlog Items (end of sprint)
 
+* 
+
+* ![Backlog_sprint2_print02](https://github.com/user-attachments/assets/7c5f2a93-4fba-457f-b328-f129ad642d94)
+* ![Backlog_sprint2_print03](https://github.com/user-attachments/assets/d35bec8e-0f46-47ec-b808-04d04808649e)
+
+
