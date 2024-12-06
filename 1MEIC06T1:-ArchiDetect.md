@@ -91,6 +91,12 @@ We decided to implement changes regarding the first aspect, so that Sprint 2 can
 ![board_sprint1_02](https://github.com/user-attachments/assets/edfd869f-28da-4987-8c1d-8cef9c9acb80)
 >Boards at the end of Sprint 1
 
+### Sprint 2 Retrospective
+
+![board_sprint2](https://github.com/user-attachments/assets/3eb47c7f-b513-4e83-a019-fe31093b5f5b)
+![board_sprint2_02](https://github.com/user-attachments/assets/1ae1e1de-d9b7-4939-a25c-1eede1e5f7a0)
+>Boards at the end of Sprint 2
+
 ## How to contribute
 
 Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
