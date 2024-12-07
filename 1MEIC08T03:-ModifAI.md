@@ -168,7 +168,7 @@ Head to the Extensions section in Virtual Studio Code. Search for `ModifAI` and 
 
 - What went well:
   * **Timely Completion**: All US's were completed within the respective time frame.
-  * **Activate/Deactivate Explanation*: A user can activate and deactivate the AI explanation for why the refactor was used.
+  * **Activate/Deactivate Explanation**: A user can activate and deactivate the AI explanation for why the refactor was used.
   * **Accept/Deny Refactor**: A user can now accept or deny inserting the suggested refactor into his code, whether in the webview or through quickpick.
   * **Open Communication**: A decision was made to integrate our assistant with other groups with similar projects. The group discussed whether to agree or disagree with this integration and all members were openly communicative about it, leading to a collaborative decision-making process. The team reached a collective agreement, ensuring alignment and commitment to the decision.
 
