@@ -120,7 +120,7 @@ The language chosen for the frontend was **TypeScript**, for multiple reasons:
 
 In Sprint 0 and 1, we implemented a **fully functional transversal program** that not only validated our technology choices but also highlighted potential challenges for the future and the level of effort required to address them, such as the complexities of accessing private GitHub repositories and the effort required for handling authentication and permissions. 
 
-The project includes options for remote repository analysis and local file analysis. In the first case, SARA **automatically detects** the repository the user has opened in VSCode, fetches the **Python files from the remote** main branch, and sends them to Gemini for analysis. In the latter case, the VSCode workspace files are zipped and sent to SARA's backend.
+The project includes options for remote repository analysis and local file analysis. In the first case, SARA **automatically detects** the repository the user has opened in VSCode fetches the **Python files from the remote** main branch, and sends them to Gemini for analysis. In the latter case, the VSCode workspace files are zipped and sent to SARA's backend.
 These functionalities are exposed via an API, which is called by the front end when the user requests it through the **dropdown menu**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
 
 ![DEMO.GIF](https://github.com/user-attachments/assets/7e018631-332e-486a-ae3f-27e7f0935a37)
@@ -178,6 +178,29 @@ For the next sprint, we should communicate more with other teams to ensure not-s
 #### "What ideas do we have?"
 
 The team suggested the idea of weekly "sprint reviews" to gather feedback on the status of the PBIs in progress and, if needed, to adapt the Scrum Board for this sprint, addressing the needs of time, to ensure that: What we aim is feasible for what we can do.
+
+#### Scrum Board
+
+This is our scrum board status at the end of Sprint 1.
+![imagem](https://github.com/user-attachments/assets/fcb39776-c2ab-4389-8a01-de59010fc9e6)
+
+### Sprint 2
+
+#### "What went well?"
+
+From our perspective, the team highlighted herself as proactive in resolving problems in the AI4SD system, always available to discuss ideas, and contributing to the progress of AI4SD as a whole. Another aspect that the team performed well was accord to the flexibility of working in non-comfort areas, as some developers began working on new areas that they weren't familiar with, they managed to perform well to those adversities.
+
+#### "What went poorly?"
+
+As a "deja vu" of Sprint 1, we lacked one point that decreased the team's performance during the sprint: the development of parallel projects that took effort from the team members, who weren't able to allocate the desired time to the project. A second point that impacted negatively the team was the miscommunication between teams during the teams during Sprint, some episodes happened during the sprint about some design choices for the front-end, that should have been discussed previously when developing the prototype for the X-Men, which led to the team not be able to improve as desired.
+
+#### "What can we do to improve?"
+
+For the next Sprint, we believe that the team should improve the knowledge sharing across the other teams, as a team that is putting its efforts into common components of the AI4SD system, it is a requirement to able to help those who want to collaborate on those components or even integrate one of these components, such as Jarvis, for example.
+
+#### "What ideas do we have?"
+
+We suggested more meetings across all teams to address the problem of miscommunication mentioned before.
 
 #### Scrum Board
 
