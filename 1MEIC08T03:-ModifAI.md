@@ -167,18 +167,18 @@ Head to the Extensions section in Virtual Studio Code. Search for `ModifAI` and 
 #### Retrospectives
 
 - What went well:
- - **Timely Completion**: All US's were completed within the respective time frame.
- - **Activate/Deactivate Explanation*: A user can activate and deactivate the AI explanation for why the refactor was used.
- - **Accept/Deny Refactor**: A user can now accept or deny to insert the suggested refactor into his code, whether in the webview or through quickpick.
- - **Open Communication**: A decision was made to integrate our assistant with other groups with similar projects. The group discussed whether to agree or disagree with this integration and all members were openly communicative about it, leading to a collaborative decision-making process. The team reached a collective agreement, ensuring alignment and commitment to the decision.
+ * **Timely Completion**: All US's were completed within the respective time frame.
+ * **Activate/Deactivate Explanation*: A user can activate and deactivate the AI explanation for why the refactor was used.
+ * **Accept/Deny Refactor**: A user can now accept or deny to insert the suggested refactor into his code, whether in the webview or through quickpick.
+ * **Open Communication**: A decision was made to integrate our assistant with other groups with similar projects. The group discussed whether to agree or disagree with this integration and all members were openly communicative about it, leading to a collaborative decision-making process. The team reached a collective agreement, ensuring alignment and commitment to the decision.
 
 - What went wrong:
- - **Lack of communication in other areas**: While communication was effective in some moments, such as decision-making, there were gaps in other aspects, like code development. The team feels there could be more consistent updates on what each member is working on.
- - **Misunderstanding between teams**: There was a little misunderstanding at the end of the sprint while deciding what each team would integrate, due to the fact that our group already had a couple of features done that would be implemented by us but ended up being done by another team without our knowledge.
- - **Json Response**: Sometimes Gemini returns a badly formatted JSON response, which we worked around by sending a limited number of retries until a correctly formatted response is sent. A real fix is being worked on. This error has been observed more frequently when refactoring HTML code. 
+ * **Lack of communication in other areas**: While communication was effective in some moments, such as decision-making, there were gaps in other aspects, like code development. The team feels there could be more consistent updates on what each member is working on.
+ * **Misunderstanding between teams**: There was a little misunderstanding at the end of the sprint while deciding what each team would integrate, due to the fact that our group already had a couple of features done that would be implemented by us but ended up being done by another team without our knowledge.
+ * **Json Response**: Sometimes Gemini returns a badly formatted JSON response, which we worked around by sending a limited number of retries until a correctly formatted response is sent. A real fix is being worked on. This error has been observed more frequently when refactoring HTML code. 
 
 - What is still a problem:
- - Outside of the JSON Response that has not yet been fixed, there are no other detected errors.
+ * Outside of the JSON Response that has not yet been fixed, there are no other detected errors.
 
 ### Sprint 2
 
