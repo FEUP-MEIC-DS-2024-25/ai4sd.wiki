@@ -68,11 +68,11 @@ The sprint faced delays due to bugs that had not been encountered in previous sp
 ### What Could Be Improved
 For the next sprint, the team anticipates a larger workload per developer and aims to prioritize better task distribution and resource management.
 
-##  Development guide
-[//]: # (Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.Document any APIs, formats and protocols needed for development but don't forget that public APIs should also be accessible from the "How to use" above. Describe coding conventions and other guidelines adopted by the team.)
-
 This is our board at the start of sprint 3:
 ![Sprint 3 Planning](https://github.com/user-attachments/assets/cee35631-797b-477f-b8dc-4d571939828e)
+
+##  Development guide
+[//]: # (Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.Document any APIs, formats and protocols needed for development but don't forget that public APIs should also be accessible from the "How to use" above. Describe coding conventions and other guidelines adopted by the team.)
 
 ### Prerequisites
 
