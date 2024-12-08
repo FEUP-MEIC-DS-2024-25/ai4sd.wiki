@@ -85,10 +85,10 @@ We will be using Google's Gemini API since it's free and capable of processing l
 Our app will receive log files as inputs and after processing all data and acknowledging patterns it will generate an output text on all the patterns recognized during the analysis as well as a description about all of them. The User can also download a Markdown file that contains the output report.
 
 # Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+Identify potential security vulnerabilities classes and explain what the team has done to mitigate them. **[TBD]**
 
 # Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA. **[TBD]**
 
 # How to use
 PatternPartner is an assistant designed with simplicity and usability in mind, making it accessible for developers, students, and tech enthusiasts to understand the architectural patterns within a software system. We’ve prepared a few steps for the user to follow:
@@ -124,7 +124,7 @@ Additional Tips
 
 # How to contribute
 Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment.
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool. **[TBD]**
 
 # Contributions
 Link to the factsheets of each team and of each team-member:
