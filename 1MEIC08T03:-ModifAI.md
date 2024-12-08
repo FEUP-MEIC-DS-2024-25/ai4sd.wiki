@@ -182,24 +182,7 @@ Head to the Extensions section in Virtual Studio Code. Search for `ModifAI` and 
 
 ### Sprint 2
 
-#### Retrospectives
-
-- What went well:
-  * **Good Pace**: The team maintained a steady and effective workflow pace throughout the iteration.
-  * **High-Quality Work**: The work produced was of excellent quality, well-developed, and met the project's standards and expectations.
-- What went wrong:
-  * **PR Management Issues**: Pull Requests (PRs) were not reviewed promptly, causing delays in development. 
-  * **Coordination Challenges**: When three groups merged into one, PRs required approval from other sub-groups, leading to a bottleneck.
-- What is still a problem:
-  * **Approval Workflow**: The dependency on other groups for PR approvals remains an unresolved issue, hindering progress and team collaboration.
-
-### Sprint 3
-
-#### Retrospectives
-
-- What went well:
-- What went wrong:
-- What is still a problem:
+**Deprecated, see**: [WhatTheDuck](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T01:-WhatTheDuck)
 
 ## How to contribute
 
