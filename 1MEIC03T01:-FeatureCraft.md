@@ -53,8 +53,26 @@ During sprint 0, our team built a basic prototype that receives user messages, s
 - Schedule early alignment meetings with other teams in the sprint.
 - Define and document shared components and features for consistency across assistants.
 
+This is our board at the end of sprint 2: 
+![Sprint 2 Review](https://github.com/user-attachments/assets/f6045beb-dd3c-49ca-86a9-ba6dda9c2075)
+
+
+## Sprint 2 Retrospective
+
+### What Went Well
+The team demonstrated strong collaboration and adaptability, making progress on tasks despite encountering new challenges. Team members continued to support each other and maintained focus on completing assigned user stories.
+
+### What Went Poorly
+The sprint faced delays due to bugs that had not been encountered in previous sprints, creating unforeseen obstacles. Additionally, limited availability across the team hindered the ability to allocate extra time to address these issues and complete all the pbis assigned to the sprint.
+
+### What Could Be Improved
+For the next sprint, the team anticipates a larger workload per developer and aims to prioritize better task distribution and resource management.
+
 ##  Development guide
 [//]: # (Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.Document any APIs, formats and protocols needed for development but don't forget that public APIs should also be accessible from the "How to use" above. Describe coding conventions and other guidelines adopted by the team.)
+
+This is our board at the start of sprint 3:
+![Sprint 3 Planning](https://github.com/user-attachments/assets/cee35631-797b-477f-b8dc-4d571939828e)
 
 ### Prerequisites
 
