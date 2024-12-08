@@ -46,7 +46,7 @@ There are several existing tools used for mutation testing, some of the most not
 
 ![TwisterAI Component Diagram](https://github.com/user-attachments/assets/9188d283-a39d-452f-aa11-d3f72c491898)
 
-This tool is built around three components: **WebApp**, which is the front-end, **Mutation testing tool**, which (for now) is one of mutmut (for Python) and Stryker (for JavaScript), and **Gemini** which is an AI that will be used to choose the most pertinent mutation tests.
+This tool is built around three components: **WebApp**, which is the front-end, **Mutation testing tool**, which (for now) is one of MutPy (for Python) and Stryker (for JavaScript), and **Gemini** which is an AI that will be used to choose the most pertinent mutation tests.
 
 ### Risks and choices
 
@@ -56,11 +56,13 @@ This tool is built around three components: **WebApp**, which is the front-end, 
 
 ## Technologies
 
-Since the client didn't impose any restrictions, we explored existing mutation testing tools for Python and JavaScript, choosing the most well-known and widely used ones so we could have as much information and community support as possible.
+Since the client didn't impose any restrictions, we explored existing mutation testing tools for Python and JavaScript, choosing the most well-known and widely used ones so we could have as much information and community support as possible. Later, we also implemented this tool for Java.
 
-To run the mutation tests in Python, we made use of mutmut, since this seemed like one of the most used tools for this language.
+To run the mutation tests in Python, we made use of MutPy, since this seemed like one of the most used tools for this language.
 
 We used NodeJs as our environment in JavaScript and Stryker was the tool chosen to run mutation testing.
+
+Our implementation in Java didn't make use of any external libraries.
 
 To ensure a good understanding of our product, we designed mockups using Figma, since this is a complete and easy to use tool that also allows us to make prototypes to navigate between different pages.
 
@@ -75,7 +77,7 @@ The following image is one of our mockups:<br>
 
 There are some dependencies you should be aware of in order to develop our project:
 
-- For tests in Python: **mutmut**.
+- For tests in Python: **MutPy**.
 
 - For tests in JavaScript: **Node.js** and **Stryker**.
 
@@ -88,25 +90,16 @@ We are following some standard **coding conventions**:
 - **PascalCase** for classes
 
 ## Security concerns
+
 Some people may be working on confidential code, so it's important to make sure the code submitted to our tool isn't accessible by anyone else.
 
 ## Quality assurance
 
-As the project is currently in a prototype phase, quality control has not been fully implemented yet, however, the development team is manually testing the product to try to find and fix any errors.
+The development team is manually testing the product to try to find and fix any errors. Additionally, every pull request is reviewed by someone other than the code author, to assure the quality of the code is up to standard.
 
 ## How to use
 
-For now, to run the project, you should clone the repository [T07_G05](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05) and follow the instructions in each README in our repository to run the different components:
-
-How to run the front-end: [Instructions for front-end](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/frontend/webapp)
-
-How to setup and work with Gemini in this project: [Instructions for Gemini](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/gemini)
-
-How to run the project in Python: [Instructions for Python](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/python)
-
-How to run the project in JavaScript: [Instructions for JavaScript](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/javascript)
-
-How to run the project in Java: [Instructions for Java](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/tree/main/java)
+Very soon, you will be able to run our project in the shared repository, however, for now, you can run the project by cloning the repository [T07_G05](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05) and following the instructions in the README. You can also run and test each individual component by opening each directory and following the instructions in its README.
 
 ## How to contribute
 
