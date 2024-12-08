@@ -236,7 +236,7 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
 
 ##### End
 
-
+![image](https://github.com/user-attachments/assets/9603a760-e49b-4e83-ad84-b67652986e81)
 
 ##### Retrospectives
 
