@@ -219,7 +219,7 @@ This is organized in a list format, with the following scale of satisfaction:
 ---
 ---
 1. What did we do well?
-* Daniel – In this second sprint there was a good progress towards "making it happen" when it comes to the functionalities expected from our assistant. Despite the absence of both Henrique and Pedro, I was still able to get feedback on improvements about the ranking and overall classification of the backlog items. I think the overall collaboration between me and Rui was good, and I managed to clarify what functionalities I expect our product to have, as well as communicate with the client on how to proceed on several development aspects.
+* Daniel – In this second sprint there was a good progress towards "making it happen" when it comes to the functionalities expected from our assistant. Despite the absence of both Henrique and Pedro, I was still able to get feedback on improvements about the ranking and overall classification of the backlog items. I think the overall collaboration between me and Rui was good, and I managed to clarify what functionalities I expect our product to have, as well as communicate with our APO on how to proceed regarding several development aspects.
 * Henrique – ?
 * Pedro – ?
 * Rui – **[Work In Progress]**
