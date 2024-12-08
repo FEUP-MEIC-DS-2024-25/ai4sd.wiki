@@ -185,13 +185,13 @@ Head to the Extensions section in Virtual Studio Code. Search for `ModifAI` and 
 #### Retrospectives
 
 - What went well:
-  * Good Pace: The team maintained a steady and effective workflow pace throughout the iteration.
-  * High-Quality Work: The work produced was of excellent quality, well-developed, and met the project's standards and expectations.
+  * **Good Pace**: The team maintained a steady and effective workflow pace throughout the iteration.
+  * **High-Quality Work**: The work produced was of excellent quality, well-developed, and met the project's standards and expectations.
 - What went wrong:
-  * PR Management Issues: Pull Requests (PRs) were not reviewed promptly, causing delays in development. 
-  * Coordination Challenges: When three groups merged into one, PRs required approval from other sub-groups, leading to a bottleneck.
+  * **PR Management Issues**: Pull Requests (PRs) were not reviewed promptly, causing delays in development. 
+  * **Coordination Challenges**: When three groups merged into one, PRs required approval from other sub-groups, leading to a bottleneck.
 - What is still a problem:
-  * Approval Workflow: The dependency on other groups for PR approvals remains an unresolved issue, hindering progress and team collaboration.
+  * **Approval Workflow**: The dependency on other groups for PR approvals remains an unresolved issue, hindering progress and team collaboration.
 
 ### Sprint 3
 
