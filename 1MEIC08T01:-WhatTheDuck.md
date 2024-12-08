@@ -221,12 +221,14 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
 
 ##### Retrospectives
 
- * What went well
-    * 
-  * What went wrong
-    * 
-  * What is still a problem
-    * 
+- What went well:
+  * **Good Pace**: The team maintained a steady and effective workflow pace throughout the iteration.
+  * **High-Quality Work**: The work produced was of excellent quality, well-developed, and met the project's standards and expectations.
+- What went wrong:
+  * **PR Management Issues**: Pull Requests (PRs) were not reviewed promptly, causing delays in development. 
+  * **Coordination Challenges**: When three groups merged into one, PRs required approval from other sub-groups, leading to a bottleneck.
+- What is still a problem:
+  * **Approval Workflow**: The dependency on other groups for PR approvals remains an unresolved issue, hindering progress and team collaboration.
 
 #### Team 8.4.
 
@@ -257,6 +259,14 @@ This project is being equally developed by:
    * [Sofia Pinto](https://github.com/SofiaViP) (SM)
    * [Tomás Gaspar](https://github.com/Tomas-Gaspar)
    * [Tomás Palma](https://github.com/tomaspalma)
+
+ * [Team 3](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic08t3)
+   * [Diogo Silveira Viana](https://github.com/DSV8) (PO)
+   * [Gonçalo Martins](https://github.com/gcsam11)
+   * [Sofia Minnemann](https://github.com/Lauranea) (SM)
+   * [João Silva](https://github.com/jpvds1)
+   * [Bernardo Pinto](https://github.com/bernardoup31)
+   * [Bruno Machado](https://github.com/brunomac3)
 
  * [Team 4](https://github.com/FEUP-MEIC-DS-2024-25/T08_G04)
    * [João Coelho](https://github.com/Jcoelho13) (PO)
