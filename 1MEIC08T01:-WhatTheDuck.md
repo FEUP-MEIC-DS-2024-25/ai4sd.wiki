@@ -155,6 +155,12 @@ However, keep in mind that there are some aspects which you may be asked to do:
  - [Consolidate Duplicate Conditionals](https://refactoring.guru/consolidate-duplicate-conditional-fragments)
  - [Remove Nested Conditionals](https://refactoring.guru/replace-nested-conditional-with-guard-clauses)
 
+It also features capabilities that allow the user to analyze/refactor:
+ - Multiple Files;
+ - Space Complexity;
+ - Time Complexity;
+ - Highlight Expensive Operations, such as Nested Loops;
+
 Moreover, it is possible to preview **WhatTheDuck**'s changes before applying them to your code! You can then accept or reject those changes. Below, we present a preview of **WhatTheDuck**'s capabilities so far:
 
 ![Example](https://github.com/user-attachments/assets/7c727736-e86f-44ea-bd17-4b5bddab7dd7)
@@ -226,16 +232,20 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
 
 ##### Begin
 
+![image](https://github.com/user-attachments/assets/ac03d424-a1d1-47ee-a1a9-ac1ff28135a2)
+
 ##### End
+
+
 
 ##### Retrospectives
 
  * What went well
-    * 
+    * Managed to complete all USs and Work Items
   * What went wrong
-    * 
+    * Had some issues with pull requests, as the new code depended on old code that was altered as the project progressed
   * What is still a problem
-    * 
+    * Slight bugs in the implementations
 
 ## Contributions
 
@@ -247,3 +257,11 @@ This project is being equally developed by:
    * [Sofia Pinto](https://github.com/SofiaViP) (SM)
    * [Tomás Gaspar](https://github.com/Tomas-Gaspar)
    * [Tomás Palma](https://github.com/tomaspalma)
+
+ * [Team 4](https://github.com/FEUP-MEIC-DS-2024-25/T08_G04)
+   * [João Coelho](https://github.com/Jcoelho13) (PO)
+   * [Vasco Oliveira](https://github.com/up202108881) (SM)
+   * [João Mota](https://github.com/Joao-Mota)
+   * [Pedro Oliveira](https://github.com/PedroOliveira021)
+   * [Ricardo Vieira](https://github.com/sxneca44)
+   * [David Castro]()
