@@ -219,25 +219,25 @@ This is organized in a list format, with the following scale of satisfaction:
 ---
 ---
 1. What did we do well?
-* Daniel – **[Work In Progress]**
+* Daniel – In this second sprint there was a good progress towards "making it happen" when it comes to the functionalities expected from our assistant. Despite the absence of both Henrique and Pedro, I was still able to get feedback on improvements about the ranking and overall classification of the backlog items. I think the overall collaboration between me and Rui was good, and I managed to clarify what functionalities I expect our product to have, as well as communicate with the client on how to proceed on several development aspects.
 * Henrique – ?
 * Pedro – ?
 * Rui – **[Work In Progress]**
 ---
 2. What can we do better?
-* Daniel – **[Work In Progress]**
+* Daniel – I believe that attempting to estabilish communication with other teams would be benefitial to get things flowing more easily, especially regarding the whole process of integration our assistant with the cloud architecture. It would also be ideal if both Henrique and Pedro could put effort into helping with the development and integration of our assistant, since this is not an easy task to accomplish with only 2 members actively working.
 * Henrique – ?
 * Pedro – ?
 * Rui – **[Work In Progress]**
 ---
 3. What are things we aren’t sure as of now?
-* Daniel – **[Work In Progress]**
+* Daniel – Currently, despite a lot of clarifications with our APO, I still find that integrating our assistant in the cloud is not going to be an easy task, and we will probably find some unknown setbacks during that process.
 * Henrique – ?
 * Pedro – ?
 * Rui – **[Work In Progress]**
 ---
-4. What can we work on right at the beginning of Sprint 2?
-* Daniel – **[Work In Progress]**
+4. What can we work on right at the beginning of Sprint 3?
+* Daniel – There are some minor things to address with the logic of the assistant so it can perform better and in a more appealing way. Also, I would say that the process of integrating our assistant with the cloud is a very important but difficult step to achieve, and that it would make the whole team proud of all the accomplished work if we manage to make it work.
 * Henrique – ?
 * Pedro – ?
 * Rui – **[Work In Progress]**
