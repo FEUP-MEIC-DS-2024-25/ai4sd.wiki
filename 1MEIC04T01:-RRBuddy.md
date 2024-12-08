@@ -87,7 +87,7 @@ During Sprint 2, we failed to accomplish to fully implement some tasks we propos
 ## Sprint 2 Review
 
 <p align="center" id="Backlog-Sprint2">
-    <img src="https://github.com/user-attachments/assets/da8516cd-e9f7-4aae-8b18-6563176b4777">
+    <img src="https://github.com/user-attachments/assets/b9a27ec6-3067-4849-b444-43d0822fb86e">
     <p align="center">Figure 4: Final Backlog in Sprint 2</p>
 </p>
 
