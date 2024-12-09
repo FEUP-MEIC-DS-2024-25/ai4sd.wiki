@@ -175,7 +175,16 @@ In Figure 5, there is a board for tracking questions at the end of Sprint 1.
 
 At the beginning of Sprint 2, as shown in Figure 6, our board was updated to reflect the new priorities and tasks for the sprint.
 
-| *Figure 6: Questions Tracker* |
+| *Figure 6: Scrum Board at the beginning of Sprint 2* |
+| :----------:|
+| ![image](https://github.com/user-attachments/assets/ab1c791b-4ae8-402d-9b5d-faecd25c6fcf) |
+
+| *Figure 7: Scrum Board at the end of Sprint 2* |
+| :----------:|
+| <img width="1085" alt="Screenshot 2024-12-09 at 11 11 46" src="https://github.com/user-attachments/assets/7b117c02-3f25-471b-a631-c3a33e1f38ff"> |
+
+
+| *Figure 8: Questions Tracker* |
 | :----------:|
 | <img width="1082" alt="Screenshot 2024-11-26 at 16 56 50" src="https://github.com/user-attachments/assets/33e96b95-f5ae-4b8b-a884-8df45d4b1be3"> |
 
