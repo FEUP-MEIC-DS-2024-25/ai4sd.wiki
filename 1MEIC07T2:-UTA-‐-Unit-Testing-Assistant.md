@@ -101,6 +101,7 @@ With most of the Avengers integration completed, the work for Sprint 3 should be
 
 ### Where can the work be seen?
 A video demonstrating the current product can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint2_demo.mp4).
+
 As stated before in the **Running the Code** section of this wiki, the code can also be executed through the main branch of AI4SD.
 
 # Contributions
