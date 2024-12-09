@@ -146,9 +146,11 @@ We also explored the use of a vectorial database (chromaDB) to give the LLM some
 We had the dream to build a service (vectorial database) that would receive as a query an architectural pattern small description based on a repository code. It would return some context and a UML diagram code template to give better context to the GenAi tool (Ultron) and make Ultron build better diagrams without many errors. Still, we failed to gather that kind of data/documentation during this sprint, so it was postponed to Sprint 2. The main challenge was finding sources with the necessary data and documentation during this sprint.
 
 **What can we do to improve?**
+
 Our communication and organization improved, with clearer task distribution helping everyone stay aligned and avoid overlapping or missed responsibilities.
 
 **What ideas do we have?**
+
 For the postponed task, the team will prioritize gathering the necessary data and documentation early in Sprint 2 to move forward with developing the vectorial database service.
 To improve our workflow, we plan to hold check-ins every three days to review progress and quickly address any challenges that arise.
 
@@ -197,6 +199,7 @@ At the beginning of Sprint 2, as shown in Figure 6, our board was updated to ref
 
 **What ideas do we have?**
 
+By the end of Sprint 2, our Scrum Board reflected the following status, as shown in Figure 8:
 
 | *Figure 8: Questions Tracker* |
 | :----------:|
