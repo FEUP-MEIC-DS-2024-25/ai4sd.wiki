@@ -64,7 +64,7 @@ As can be seen, most common tools, although offering rich features and different
 
 ## Domain Analysis
 
-This domain analysis aims to provide a clear understanding of the system's core concepts and their interactions within SARA's final product. Further details on the current project state are outlined in the next section. In this context, _Nexus_ refers to a database that collects GitHub repositories, and _Ultron_ refers to the LLM chosen by the user in the front end. For the cases where _Ultron_ is not referred, the LLMs the user may choose are for now assumed to be only two, ChatGPT and Gemini.
+This domain analysis aims to provide a clear understanding of the system's core concepts and their interactions within SARA's final product. Further details on the current project state are outlined in the next section. In this context, _Nexus_ refers to a database that collects GitHub repositories, and _Ultron_ refers to the LLM chosen by the user in the front end. For the cases where _Ultron_ is not referred, the LLMs the user may choose are for Gemini and GroqCloud models.
 
 ### Domain Model
 
@@ -80,7 +80,7 @@ The diagram illustrates the step-by-step interaction between components in the S
 
 ## Architecture and design
 
-The component diagram below details the envisioned architecture for SARA's final product. Currently, the components _User Options_, _Local SLM_ and _Nexus_ are not yet implemented or integrated, while the remaining architecture is already operational. 
+The component diagram below details the envisioned architecture for SARA's final product. Currently, the components _Local SLM_ and _Nexus_ are not yet implemented or integrated, while the remaining architecture is already operational. 
 
 ![image](https://github.com/user-attachments/assets/d6ae7c43-a158-46a1-af95-742120e25f55)
 
@@ -118,14 +118,14 @@ The language chosen for the frontend was **TypeScript**, for multiple reasons:
 
 ## Current State Overview
 
-In Sprint 0 and 1, we implemented a **fully functional transversal program** that not only validated our technology choices but also highlighted potential challenges for the future and the level of effort required to address them, such as the complexities of accessing private GitHub repositories and the effort required for handling authentication and permissions. 
+In Sprint 0 through 2, we implemented a **fully functional transversal program** that not only validated our technology choices but also highlighted potential challenges for the future and the level of effort required to address them, such as the complexities of accessing private GitHub repositories and the effort required for handling authentication and permissions. 
 
-The project includes options for remote repository analysis and local file analysis. In the first case, SARA **automatically detects** the repository the user has opened in VSCode fetches the **Python files from the remote** main branch, and sends them to Gemini for analysis. In the latter case, the VSCode workspace files are zipped and sent to SARA's backend.
+The project includes options for remote repository analysis and local file analysis. In the first case, SARA **automatically detects** the repository the user has opened in VSCode fetches the **Python files from the remote** main branch, and sends them to the chosen Language Model for analysis. In the latter case, the VSCode workspace files are zipped and sent to SARA's backend. Currently, SARA supports analysis with Gemini or [GroqCloud models](https://console.groq.com/docs/models).
 These functionalities are exposed via an API, which is called by the front end when the user requests it through the **dropdown menu**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
 
 ![DEMO.GIF](https://github.com/user-attachments/assets/7e018631-332e-486a-ae3f-27e7f0935a37)
 
-The code for our [AI4SD frontend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/frontend) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) are available on FEUP-MEIC-DS-2024-25 repositories.
+The code for our [AI4SD frontend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/ai4sd-analysers) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) are available on FEUP-MEIC-DS-2024-25 repositories. Within X-Men, SARA is categorized as an `Analyser`.
 
 ## Security concerns
 
@@ -148,16 +148,19 @@ API_ENDPOINT="remote"
 ```
 KEY_DIR='key'
 FILES_DIR='files'
+PROMPT_DIR='prompt_feedback'
 GITHUB_APP_ID='1031054'
 GITHUB_PRIVATE_KEY_FILENAME='ds-sara.private-key.pem'
 GEMINI_PRIVATE_KEY='XXXXXXXXXXXXX'
+GROQ_PRIVATE_KEY='XXXXXXXXXXXXX'
+
 ```
 
-Make sure to **request the GitHub App private key file** (`ds-sara.private-key.pem`) from the developers to properly set the `GITHUB_PRIVATE_KEY_FILENAME` in the backend `.env` file. Additionally, add your **Gemini private key** to `GEMINI_PRIVATE_KEY`.
+Make sure to **request the GitHub App private key file** (`ds-sara.private-key.pem`) from the developers to properly set the `GITHUB_PRIVATE_KEY_FILENAME` in the backend `.env` file. Additionally, add your **Gemini** and **GroqCloud private keys** to `GEMINI_PRIVATE_KEY` and `GROQ_PRIVATE_KEY`, respectively.
 
 To run the backend, navigate to the backend directory and execute `make run`. 
 
-To run the frontend, open the frontend project in the folder `/x-men/frontend` in a new VSCode window. Then, run `npm install` and press F5. This will launch a new window where the AI4SD VSCode extension will be active. In this window, open any GitHub remote repository with Python files. Then, press Ctrl+Shift+P, and search for the command `AI4SD: Artificial Intelligence for Software Development`. Select `SARA`, and choose from the dropdown menu if you'd like your local, or remote repo files analyzed. Finally, wait for the results to appear in a markdown file!
+To run the frontend, open the frontend project in the folder `/x-men/ai4sd-analysers` in a new VSCode window. Then, run `npm install` and press F5. This will launch a new window where the AI4SD VSCode extension will be active. In this window, open any GitHub remote repository with Python files. Then, press Ctrl+Shift+P, and search for the command `AI4SD: Artificial Intelligence for Software Development`. Select `SARA`, and choose from the dropdown menu if you'd like your local, or remote repo files analyzed, and which model will analyse them. Finally, wait for the results to appear in a markdown file!
 
 ## Sprint Retrospective
 
@@ -188,15 +191,15 @@ This is our scrum board status at the end of Sprint 1.
 
 #### "What went well?"
 
-From our perspective, the team highlighted herself as proactive in resolving problems in the AI4SD system, always available to discuss ideas, and contributing to the progress of AI4SD as a whole. Another aspect that the team performed well was accord to the flexibility of working in non-comfort areas, as some developers began working on new areas that they weren't familiar with, they managed to perform well to those adversities.
+From our perspective, the team highlighted herself as proactive in resolving problems in the AI4SD system, always available to discuss ideas, and contributing to the progress of AI4SD as a whole. Another aspect that the team performed well was the flexibility of working in non-comfort areas. As some developers began working on new areas that they weren't familiar with, they managed to perform well in those adversities.
 
-#### "What went poorly?"
+### "What went poorly?"
 
-As a "deja vu" of Sprint 1, we lacked one point that decreased the team's performance during the sprint: the development of parallel projects that took effort from the team members, who weren't able to allocate the desired time to the project. A second point that impacted negatively the team was the miscommunication between teams during the teams during Sprint, some episodes happened during the sprint about some design choices for the front-end, that should have been discussed previously when developing the prototype for the X-Men, which led to the team not be able to improve as desired.
+Similar to Sprint 1, one key issue negatively impacted the team's performance during this sprint: the development of parallel projects that diverted effort from team members, preventing them from dedicating the desired time to the project. Another factor that hindered the team was miscommunication between teams. During the sprint, there were instances of disagreement about design choices for the front end, which should have been addressed earlier during the prototype development for the X-Men. This misalignment prevented the team from improving as quickly as we had hoped.
 
-#### "What can we do to improve?"
+### "What can we do to improve?"
 
-For the next Sprint, we believe that the team should improve the knowledge sharing across the other teams, as a team that is putting its efforts into common components of the AI4SD system, it is a requirement to able to help those who want to collaborate on those components or even integrate one of these components, such as Jarvis, for example.
+For the next sprint, the team should focus on improving knowledge sharing with other teams. As a group contributing to common components of the AI4SD system, it is essential to support those who want to collaborate on or integrate with these components, such as Jarvis, for instance.
 
 #### "What ideas do we have?"
 
@@ -210,7 +213,7 @@ This is our scrum board status at the end of Sprint 1.
 
 ## Contributions
 
-Link to the factsheets of each team and of each team-member. For example:
+Link to the factsheets of each team and of each team member. For example:
 
  * [Team 2](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic02t2)
    * [João Fernandes](https://github.com/JocaFerna) (PO)
