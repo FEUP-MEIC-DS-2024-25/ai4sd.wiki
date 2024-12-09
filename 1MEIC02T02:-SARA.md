@@ -100,11 +100,11 @@ We used the **GitHub API** to fetch repository Python files by developing SARA a
 
 ### Gemini API for Architecture Analysis
 
-The **Gemini API** was used to analyse the contents of Python files and generate a detailed description of the architectural patterns detected in each code section. Although we had multiple AI models to choose from, such as OpenAI and VertexAI, we decided on Gemini due to its comprehensive and easy-to-understand documentation, which simplified the integration process. Additionally, Gemini's higher prompt token limit allowed us to upload larger code files without hitting rate limits. We also took into consideration the free plans available and the client's recommendation, making Gemini the adequate choice for the magnitude of this initial prototype.
+The **Gemini API** was used to analyse the contents of Python files and generate a detailed description of the architectural patterns detected in each code section. Although we had multiple AI models to choose from, such as OpenAI and VertexAI, we decided on Gemini due to its comprehensive and easy-to-understand documentation, which simplified the integration process. Additionally, Gemini's higher prompt token limit allowed us to upload larger code files without hitting rate limits. We also took into consideration the free plans available and the client's recommendation, making Gemini the adequate choice for the magnitude of this project.
 
 ### GroqCloud API for Architectural Analysis
 
-The [**GroqCloud API**](https://console.groq.com/playground) is an API which contains several LLMs, which we use, as the Gemini API, to analyse the contents of Python files and generate a detailed description of the architectural patterns detected in each code section. We decided to choose this API because of its variety of models, which allows the user a major variety on his analyses, and also due to his free plan, which is always attractive to not spend any money. It has the disadvantage of a not-so-high limit of tokens per request when compared to Gemini API.
+The **[GroqCloud API](https://console.groq.com/playground)** is an API that hosts several LLMs, which we use, like the Gemini API, to analyze the contents of Python files and generate detailed descriptions of the architectural patterns detected in each code section. We chose this API because of its variety of models, which provides users with greater flexibility in their analyses, and its free plan, which is always appealing for avoiding costs. However, it has the drawback of a lower token limit per request compared to the Gemini API.
 
 ### API with Flask
 
