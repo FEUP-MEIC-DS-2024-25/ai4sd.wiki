@@ -113,7 +113,7 @@ Firstly, you should have knowledge about testing on the language you want to con
 
 - What went wrong:
    * **Pull request issues**: PRs were not reviewed quickly, causing delays in development.
-   * **Communication problems**: Communication between groups was slow and unclear, meaning it wasn't clear which direction the project was going in, making the development ineffective and cumbersome.
+   * **Communication problems**: Communication between teams was slow and unclear, meaning it wasn't clear which direction the project was going in, making the development ineffective and cumbersome.
 
 - Main problems to address:
    * **Communication**: Communication needs to be open and clear in the future, to make sure we all understand our roles and what we want to do as a group.
