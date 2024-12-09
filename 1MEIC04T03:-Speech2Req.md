@@ -149,6 +149,15 @@ Describe which tools are used for quality assurance and link to relevant resourc
 In this sprint we managed to complete all the items planned in the sprint planning, not needing to add or remove items from the sprint backlog, the members of the development team together with the PO continued to decide the direction to take and the most interesting features, in our opinion, for the development of our assistant. 
 In short, the sprint was completed successfully
 
+### Sprint Restrspective 2
+
+In this sprint, we successfully completed all the items planned during sprint planning. However, we faced several challenges in understanding the integration process, and our team communication could have been better.
+
+### Sprint planing 3
+
+![image](https://github.com/user-attachments/assets/5165388a-efa8-445d-ba98-264e190a6fb2)
+
+
 ## How to contribute
 
 Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
