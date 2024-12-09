@@ -80,6 +80,21 @@ The team still needs to carry out more frequent checks. More meetings need to be
 ## Security concerns
 ## Quality assurance
 ## How to use
+### Example Usage With an External Call For Code Evaluation 
+#### Simple Code Input
+![1 SimpleCode - Feito com Clipchamp](https://github.com/user-attachments/assets/04e7f05a-f7b3-4ccc-bcf4-f98917c9866b)
+
+#### Error Message
+![2 ErrorMessage - Feito com Clipchamp](https://github.com/user-attachments/assets/d1f1059e-d51f-405d-a28b-2e1d0a02aee8)
+
+#### Insecure Code Input
+![3 InsecureCode](https://github.com/user-attachments/assets/ae70f3b7-9c49-40ec-aca1-f1223ee381f4)
+
+#### Evaluation of Input File
+![4 InputFile - Feito com Clipchamp](https://github.com/user-attachments/assets/63b74c63-e422-45f5-9938-aac409da43c5)
+
+
+
 ## How to contribute
 ## Contributions
 
