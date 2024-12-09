@@ -98,6 +98,13 @@ We were able to achieve the planned tasks for this sprint.
 ### Improvements to be made
 - **Pair Programming**: Despite recognizing its value, the team has yet to implement pair programming. Efforts should focus on integrating this practice to enhance collaboration and knowledge sharing.
 
+We were able to achieve the planned tasks for this sprint.
+
+<p align="center" id="Backlog-Sprint2">
+    <img src="https://github.com/user-attachments/assets/15bdca50-9a95-4c97-9bc6-946ed85e3702">
+    <p align="center">Figure 5: Final Backlog in Sprint 2</p>
+</p>
+
 ##  Development guide 
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.  
  
