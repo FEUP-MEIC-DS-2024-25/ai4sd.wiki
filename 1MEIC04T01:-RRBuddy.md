@@ -92,6 +92,14 @@ During Sprint 2, we failed to accomplish to fully implement some tasks we propos
 </p>
 
 
+## Sprint 3 Planning
+
+<p align="center" id="Backlog-Sprint3">
+    <img src="https://github.com/user-attachments/assets/705b84ac-f196-4a67-9134-0d9bfc1b2499">
+    <p align="center">Figure 5: Initial Backlog in Sprint 3</p>
+</p>
+
+
 ## Technologies
 
 ### Client-Imposed Restrictions
