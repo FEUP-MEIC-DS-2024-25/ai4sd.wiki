@@ -222,7 +222,7 @@ This is organized in a list format, with the following scale of satisfaction:
 * Daniel – In this second sprint there was a good progress towards "making it happen" when it comes to the functionalities expected from our assistant. Despite the absence of both Henrique and Pedro, I was still able to get feedback on improvements about the ranking and overall classification of the backlog items. I think the overall collaboration between me and Rui was good, and I managed to clarify what functionalities I expect our product to have, as well as communicate with our APO on how to proceed regarding several development aspects.
 * Henrique – ?
 * Pedro – ?
-* Rui – **[Work In Progress]**
+* Rui – I believe this sprint went as planned in terms of getting the work done. As a dev I could finally implement and work on some features that I have been studying during the whole semester. When it comes to communication it was also an incredible sprint both in relation to communication between me and Daniel (PO) and communication with members of other groups. It was great to learn new things from different members of this course.
 ---
 2. What can we do better?
 * Daniel – I believe that attempting to estabilish communication with other teams would be benefitial to get things flowing more easily, especially regarding the whole process of integration our assistant with the cloud architecture. It would also be ideal if both Henrique and Pedro could put effort into helping with the development and integration of our assistant, since this is not an easy task to accomplish with only 2 members actively working.
