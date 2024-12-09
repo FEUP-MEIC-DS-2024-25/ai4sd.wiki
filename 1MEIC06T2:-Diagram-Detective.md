@@ -286,6 +286,7 @@ Reasons: Bugs that arose during development. The 3 user stories are currently un
 - There is a way for the user to now get an explanation from the AI on how it inferred the patterns that it inferred.
 - The provision of literature for identified patterns and the issueing of rate limit warnings as completed reviewing and is now properly integrated.
 
+![Demo](https://github.com/user-attachments/assets/99f64b50-76c0-4c13-9984-06ec282a06d1)
 
 
 ### Sprint Retrospective
