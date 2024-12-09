@@ -192,6 +192,7 @@ The task of building a service (vectorial database) that processes architectural
 
 
 **What can we do to improve?**
+
 To improve as a team, we can focus on the following:
 
 - Clearer Sprint Goals: Ensure every team member understands the sprint goals to stay aligned.
@@ -207,7 +208,6 @@ Integrating the assistant with "Nexus" to fetch repositories for analysis and en
 
 
 By the end of Sprint 2, our Scrum Board reflected the following status, as shown in Figure 7:
-
 
 | *Figure 7: Scrum Board at the end of Sprint 2* |
 | :----------:|
