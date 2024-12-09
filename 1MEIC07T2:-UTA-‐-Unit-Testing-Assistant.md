@@ -64,7 +64,7 @@ The following are the necessary commands to run the program.
 ```
 docker-compose up -d 
 ```
-- Secondly, to the run th frontend, it's necessary to access avengers/frontend/webapp and execute
+- Secondly, to the run the frontend, it's necessary to access avengers/frontend/webapp and execute
 ```
 docker-compose up -d 
 ```
@@ -83,8 +83,8 @@ During Sprint 1, some much needed quality of life features were added. For insta
 # Retrospective for Sprint 2
 This sprint was marked by some milestones:
 - The full integration of the product's frontend into AI4SD Avengers (found at https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/avengers/frontend/webapp/src/app/assistants/uta)
-- The full integration of the products backend into AI4SD Avengers (in the Docker file at https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/blob/main/avengers/backend/Dockerfile)
-- The assistant now supports tests for all coding languages (before it was limited to Python)
+- The full integration of the products backend into AI4SD Avengers (found at https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/superheroes/superhero-07-02)
+- The assistant now supports tests for all coding languages (it was previously limited to Python)
 - The assistant now provides reviews for the user's current unit tests and tips them on how to improve them
 
 ### Merging with other teams
@@ -101,6 +101,7 @@ With most of the Avengers integration completed, the work for Sprint 3 should be
 
 ### Where can the work be seen?
 A video demonstrating the current product can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint2_demo.mp4).
+As stated before in the **Running the Code** section of this wiki, the code can also be executed through the main branch of AI4SD.
 
 # Contributions
 [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
