@@ -88,9 +88,10 @@ In Sprint 0, we developed a system prototype. We created a web page where the us
 ### What Is Still a Problem?
 - The integration with the main project repository remains unfinished. We need to streamline the merging process and tackle conflicts more efficiently to avoid similar roadblocks in upcoming sprints.
 
-![Final Backlog Sprint 2](https://github.com/user-attachments/assets/0fa2131c-eff1-4a85-803b-3db0b654dd03)
-*Figure 1: Final Backlog Sprint 2*
-
+<p align="center" id="Backlog-Sprint2">
+    <img src="https://github.com/user-attachments/assets/0fa2131c-eff1-4a85-803b-3db0b654dd03">
+    <p align="center">Figure 1: Final Backlog in Sprint 2</p>
+</p>
 
 
 
