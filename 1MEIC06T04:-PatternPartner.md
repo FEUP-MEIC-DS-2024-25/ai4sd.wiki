@@ -222,25 +222,25 @@ This is organized in a list format, with the following scale of satisfaction:
 * Daniel – In this second sprint there was a good progress towards "making it happen" when it comes to the functionalities expected from our assistant. Despite the absence of both Henrique and Pedro, I was still able to get feedback on improvements about the ranking and overall classification of the backlog items. I think the overall collaboration between me and Rui was good, and I managed to clarify what functionalities I expect our product to have, as well as communicate with our APO on how to proceed regarding several development aspects.
 * Henrique – ?
 * Pedro – ?
-* Rui – I believe this sprint went as planned in terms of getting the work done. As a dev I could finally implement and work on some features that I have been studying during the whole semester. When it comes to communication it was also an incredible sprint both in relation to communication between me and Daniel (PO) and communication with members of other groups. It was great to learn new things from different members of this course.
+* Rui – I believe this sprint went as planned in terms of getting the work done. As a dev I could finally implement and work on some features that I have been studying during the whole semester. When it comes to communication it was also an incredible sprint both in relation to communication between me and Daniel (PO) and communication between me and members of other groups. It was great to learn new things from different members of this course.
 ---
 2. What can we do better?
 * Daniel – I believe that attempting to estabilish communication with other teams would be benefitial to get things flowing more easily, especially regarding the whole process of integration our assistant with the cloud architecture. It would also be ideal if both Henrique and Pedro could put effort into helping with the development and integration of our assistant, since this is not an easy task to accomplish with only 2 members actively working.
 * Henrique – ?
 * Pedro – ?
-* Rui – **[Work In Progress]**
+* Rui – We should focus mainly on the essential features that compose our assistant and that make the user's experience way more interesting and engaging. It would be better to test the assistant in different scenarios as well since we have always used the same log files. 
 ---
 3. What are things we aren’t sure as of now?
 * Daniel – Currently, despite a lot of clarifications with our APO, I still find that integrating our assistant in the cloud is not going to be an easy task, and we will probably find some unknown setbacks during that process.
 * Henrique – ?
 * Pedro – ?
-* Rui – **[Work In Progress]**
+* Rui – As Daniel mentioned I think the integration in the cloud will be the hardest part. I have already an idea on how to execute everything however some issues might occur during the process.
 ---
 4. What can we work on right at the beginning of Sprint 3?
 * Daniel – There are some minor things to address with the logic of the assistant so it can perform better and in a more appealing way. Also, I would say that the process of integrating our assistant with the cloud is a very important but difficult step to achieve, and that it would make the whole team proud of all the accomplished work if we manage to make it work.
 * Henrique – ?
 * Pedro – ?
-* Rui – **[Work In Progress]**
+* Rui – For now we should try to fix some issues or inefficient parts of the assistant before we go ahead and try to properly integrate the assistante in the cloud. 
 
 # Sprint 2 - Happiness Meters
 This is organized in a list format, with the following scale of satisfaction:
