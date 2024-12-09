@@ -318,7 +318,7 @@ Sofia:
 - Tomás - 😁
 - David - 😁
 
-Sofia:
+Tomás:
 - Eva - 😁
 - Manuel - 😁
 - Sofia - 😁
