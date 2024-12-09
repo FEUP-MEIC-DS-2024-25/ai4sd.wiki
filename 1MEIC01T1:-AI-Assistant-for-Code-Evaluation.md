@@ -59,6 +59,21 @@ Adopting pair programming and more regular check-ins to enhance teamwork and com
 #### Scrum Board
 ![Sprint_1_end](https://github.com/user-attachments/assets/a39f6c41-e79d-4b34-83c0-c4aed1dd8e59)
 
+### Sprint 2
+#### What went well?
+Communication within the team improved significantly compared to the previous Sprint, facilitating better collaboration and more effective use of the resources provided. The progress made on the project indicates that tasks were being completed and some objectives were achieved.
+
+#### What went poorly?
+Despite user stories being either done or close to being done, the lack of integration between the current application and the struggles tring to  solve a bug is a rather severe hit against the overall effectiveness of this Sprint.
+
+#### What can we do to improve?
+It can be crucial to introduce more flexibility into team roles, allowing members to take on different tasks with different code partners, which can boost productivity and feel at ease with the project, depending on our objectives.
+
+#### What ideas do we have?
+The team still needs to carry out more frequent checks. More meetings need to be held, even short ones, to “synchronize” the team on the tasks carried out, in progress and to be carried out. This could eliminate some of the inertia that exists due to the frustration of some blockage in the progress of the Sprint.
+
+#### Scrum Board
+
 
 ##  Development guide
 ## Security concerns
