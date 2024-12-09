@@ -48,7 +48,7 @@ A new developer should have some basic programming skills in the Python language
 Right now, the team isn't focusing on security, since they trust the new Avengers infrastructure to ensure a certain level of security. However, some measures may be added if needed.
 
 # Quality assurance
-During Sprint 0 the team focused on experimenting with ideas and concepts and during Sprint 1, the team focused spent most time trying to integrate the product into the provided frontend, so the method for quality assurance wasn't the biggest priority. However, there are plans to test the usefulness of the product with some open sources applications, one of them being the UNI app.
+Quality assurance hasn't been the biggest priority during Sprint 0 and 1. During Sprint 2, since the focus was on integrating the code into Avengers, there was a lot more care put into assuring quality, since the assistant stopped existing in a vaccuum. It was crucial to do some testing in other to make sure UTA did not break any work from the other teams that shared the web app. There are also plans to test the usefulness of the product with some open sources applications, one of them being the UNI app.
 
 # How to use
 Below is the Figma prototype done during Sprint 0, which aims to illustrate how the user would take advantage of the 3 main functions of the product.
@@ -97,7 +97,7 @@ Knowing the other 2 teams could take care of some features, the team was able to
 The team faced several challenges in order to successfully integrate the product into Avengers AI4SD, since there was plenty of confusion around some of its tools. In addition, communication wasn't ideal between the 3 teams at first, which led to some misunderstandings on the plan for the product.
 
 ### What plans does the team have for improving?
-With most of the Avengers integration completed, the work for Sprint 3 should be a smoother experience. As for the cooperation with other teams, there are plans for more frequent communication in order to ensure that everytime one team gets a feature done, everyone is aware of it, and no work is repeated or wasted.
+With most of the Avengers integration completed, the work for Sprint 3 should be a smoother experience. As for the cooperation with other teams, there are plans for more frequent communication in order to ensure that every time one team gets a feature done, everyone is aware of it, and no work is repeated or wasted.
 
 ### Where can the work be seen?
 A video demonstrating the current product can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint2_demo.mp4).
