@@ -249,6 +249,55 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
   * What is still a problem
     * Slight bugs in the implementations
 
+### Sprint 3
+
+#### Team 8.1.
+
+##### Begin
+
+![image](https://github.com/user-attachments/assets/fa5c48a3-5b48-474f-9551-00518947e151)
+
+##### End
+
+##### Retrospectives
+
+ * What went well
+    * 
+  * What went wrong
+    * 
+  * What is still a problem
+    * 
+
+#### Team 8.3.
+
+##### Begin
+
+##### End
+
+##### Retrospectives
+
+ * What went well
+    * 
+  * What went wrong
+    * 
+  * What is still a problem
+    * 
+
+#### Team 8.4.
+
+##### Begin
+
+##### End
+
+##### Retrospectives
+
+ * What went well
+    * 
+  * What went wrong
+    * 
+  * What is still a problem
+    * 
+
 ## Contributions
 
 This project is being equally developed by:
