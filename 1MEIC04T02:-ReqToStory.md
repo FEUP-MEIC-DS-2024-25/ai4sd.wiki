@@ -75,6 +75,20 @@ In Sprint 0, we developed a system prototype. We created a web page where the us
 - The team's strong performance highlights the potential for continued success with effective collaboration and planning.
 - Exploring new methods and refining processes will help the team sustain its momentum and adaptability as future challenges arise.
 
+## Sprint 2 Retrospective
+
+### What Went Well?
+- Most of the planned features were successfully implemented, providing valuable additions to the product.
+- Work began on establishing communication with the necessary Google Cloud components, setting the stage for future integrations.
+
+### What Went Wrong?
+- Integration challenges, especially during the process of merging our repository with the main project repository, caused delays in completing some tasks.
+- Despite our efforts, the team was unable to fully resolve the integration issues in time, which impacted the completion of certain user stories.
+
+### What Is Still a Problem?
+- The integration with the main project repository remains unfinished. We need to streamline the merging process and tackle conflicts more efficiently to avoid similar roadblocks in upcoming sprints.
+
+
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
 
