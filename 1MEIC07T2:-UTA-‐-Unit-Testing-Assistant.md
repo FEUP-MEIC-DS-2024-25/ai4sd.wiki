@@ -88,13 +88,13 @@ This sprint was marked by some milestones:
 - The assistant now provides reviews for the user's current unit tests and tips them on how to improve them
 
 ### Merging with other teams
-Since the team discovered other projects that shared a lot of features to UTA, it was decided to start working on "Project Madame Web". This consists in the fusion of teams 2 (UTA), 3 (TeXes, which focuses on test explanations) and 5 (Twister AI which focuses on generating mutation tests) from class 7. This integration hasn't been executed yet, but it's planned for Sprint 3.
+Since the team discovered other projects that shared a lot of features to UTA, it was decided to start working on "Project Madame Web". This consists in the fusion of teams 2 (UTA), 3 (TeXes, which focuses on test explanations) and 5 (Twister AI, which focuses on generating mutation tests) from class 7. This integration hasn't been executed yet, but it's planned for Sprint 3. This merger would allow for an intuitive page that handles both unit and mutation testing. This interface would offer a variety of features, from code/test evaluations, suggestions on areas to do more testing and explanations for what each test does, as well as conviently change these changes in the user's computer.
 
 ### What went right?
-Knowing the other 2 teams could take care of some features, the team was able to be more focused on it's main features.
+Knowing the other 2 teams could take care of some features, the team was able to be more focused on it's main features and be more productive.
 
 ### What went wrong?
-The team faced several challenges in order to successfully integrate the product into Avengers AI4SD, since there was plenty of confusion around some of its tools. In addition, at first communication wasn't ideal between the 3 teams at first, which led to some misunderstandings on the plan for the product.
+The team faced several challenges in order to successfully integrate the product into Avengers AI4SD, since there was plenty of confusion around some of its tools. In addition, communication wasn't ideal between the 3 teams at first, which led to some misunderstandings on the plan for the product.
 
 ### What plans does the team have for improving?
 With most of the Avengers integration completed, the work for Sprint 3 should be a smoother experience. As for the cooperation with other teams, there are plans for more frequent communication in order to ensure that everytime one team gets a feature done, everyone is aware of it, and no work is repeated or wasted.
