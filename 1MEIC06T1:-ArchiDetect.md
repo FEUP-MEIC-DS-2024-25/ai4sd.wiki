@@ -1,4 +1,20 @@
-The primary goal of this product is to develop an analysis tool that assesses the probability of specific architectural patterns existing within a software repository by examining various data points from GitHub. The end product will support decision-making by analyzing GitHub data, flagging possible patterns, and generating reports that highlight findings for developers, architects, and project managers. More information can be found along this page.
+# Overview
+
+The primary goal of this product is to develop an analysis tool that assesses the probability of specific architectural patterns existing within a software repository by examining various data points from GitHub. The end product will support decision-making by analyzing GitHub data, flagging possible patterns, and generating reports that highlight findings for developers, architects, and project managers. Below, you can find an index to quickly browse this page.
+
+* [Vision](#vision)
+* [Research](#research)
+* [Domain Analysis](#domain-analysis)
+* [Architecture and design](#architecture-and-design)
+* [Technologies](#technologies)
+* [Development guide](#development-guide)
+* [Security concerns](#security-concerns)
+* [Quality assurance](#quality-assurance)
+* [How to use](#how-to-use)
+* [Process of Development](#process-of-development)
+* [Happiness Metrics](#happiness-metrics)
+* [How to contribute](#how-to-contribute)
+* [Contributions](#contributions)
 
 ## Vision
 
