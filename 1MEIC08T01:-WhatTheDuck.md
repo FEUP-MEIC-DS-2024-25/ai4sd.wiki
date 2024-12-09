@@ -209,7 +209,7 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
   * The Java Conventions are now taken into account
 * What went wrong
   * We had troubles with the integration of WhatTheDuck
-  * We couldn't do the User Story to add specific input to be taken account into account in the refactoring
+  * We couldn't do the User Story to add specific input to be taken account into account in the refactoring and finish the User Story to generate a new refactoring suggestion
 * What is still a problem
   * The lack of secrets in the integration
 
