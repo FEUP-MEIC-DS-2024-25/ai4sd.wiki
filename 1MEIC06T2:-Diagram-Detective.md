@@ -315,7 +315,7 @@ Manuel:
 - Eva - 😁
 - Sofia - 😁
 - Tomás - 😁
-- Manuel - 😁
+- David - 😁
 
 ## Sprint 3
 ### Initial Scrum Board
