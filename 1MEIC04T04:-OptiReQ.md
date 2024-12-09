@@ -69,7 +69,7 @@ This base implementation will guide the subsequent sprints by highlighting areas
 
 ## Sprint 1 Retrospective
 
-### What went well?
+### What went well
 - **Communication and Collaboration**: Communication within the team was effective during the meetings in class, where everyone was able to express ideas and align expectations.
 
 ### What went wrong
@@ -86,16 +86,16 @@ We were able to achieve the planned tasks for this sprint.
     <p align="center">Figure 4: Final Backlog in Sprint 1</p>
 </p>
 
-## Retrospective of Sprint 2
+## Sprint 2 Retrospective
 
-**What Went Well**  
+### What went well
 - **Meeting Realization**: The team successfully organized and held a meeting, providing an opportunity to align objectives and clarify tasks.  
 - **Task Planning**: Task distribution and prioritization were well-executed, which streamlined the development process.
 
-**What Went Wrong**  
+### What went wrong 
 - **Communication Issues**: Instances of miscommunication led to minor flaws in task execution and coordination, which could have been avoided with clearer exchanges.
 
-**Improvements to Be Made**  
+### Improvements to be made
 - **Pair Programming**: Despite recognizing its value, the team has yet to implement pair programming. Efforts should focus on integrating this practice to enhance collaboration and knowledge sharing.
 
 ##  Development guide 
