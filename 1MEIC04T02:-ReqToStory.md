@@ -79,7 +79,7 @@ In Sprint 0, we developed a system prototype. We created a web page where the us
 
 ### What Went Well?
 - Most of the planned features were successfully implemented, providing valuable additions to the product.
-- Work began on establishing communication with the necessary Google Cloud components, setting the stage for future integrations.
+- Continue the strong collaboration and teamwork that allowed us to complete all user stories successfully.
 
 ### What Went Wrong?
 - Integration challenges, especially during the process of merging our repository with the main project repository, caused delays in completing some tasks.
