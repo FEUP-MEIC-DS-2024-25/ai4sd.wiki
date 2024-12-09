@@ -60,12 +60,15 @@ Below is the Figma prototype done during Sprint 0, which aims to illustrate how 
 ![Chatting](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot3.gif)
 ## Running the code
 The following are the necessary commands to run the program.
+- Firstly, to run the backend, it's necessary to access superheroes/superhero-07-02 and execute
 ```
-pip install Flask python-dotenv google-generativeai
-echo "GEMINI_API_KEY=your_api_key_here" > .env
-python bot.py
+docker-compose up -d 
 ```
-![Demo](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/code_demo.gif)
+- Secondly, to the run th frontend, it's necessary to access avengers/frontend/webapp and execute
+```
+docker-compose up -d 
+```
+- Finally, to access the page in the browser, the user just needs to access http://localhost:3000/assistants/uta
 
 # How to contribute
 Right now the team is still working on adapting the initial product into the provided frontend framework and many specifics aren't fully defined yet. So if someone wants to contribute, there aren't many rules to follow, as long as it contributes to the overall goal of improving the experience of unit testing. More instructions on how to contribute should be given in later Sprints, when the product is further along in development.
@@ -96,6 +99,7 @@ The team faced several challenges in order to successfully integrate the product
 ### What plans does the team have for improving?
 With most of the Avengers integration completed, the work for Sprint 3 should be a smoother experience. As for the cooperation with other teams, there are plans for more frequent communication in order to ensure that everytime one team gets a feature done, everyone is aware of it, and no work is repeated or wasted.
 
+### Where can the work be seen?
 A video demonstrating the current product can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint2_demo.mp4).
 
 # Contributions
