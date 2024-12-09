@@ -134,10 +134,10 @@ We also explored the use of a vectorial database (chromaDB) to give the LLM some
 ### Sprint 1
 
 **What went well?**
-1. **Application Containerization**
+Application Containerization
    - We completed this task during the sprint, setting up the application to make deployment and integration more efficient.
 
-2. **API Development**
+API Development
    - An API was developed as planned, ensuring compatibility with the Avengers system and similar future services.
 
 
