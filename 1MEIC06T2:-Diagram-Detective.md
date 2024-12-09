@@ -57,11 +57,6 @@ The **sequence diagram** of the main functionality of our system is presented be
 
 ## Architecture and design
 
-Describe the architecture and design of the tool. Use component/deployment diagrams. If needed, resort to package diagrams to organize them into more manageable parts. 
-
-Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
-Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
-
 ![DS_diagrama](https://github.com/user-attachments/assets/f58aa5d5-58aa-487f-8057-12be3e7574af)
 
 * **Frontend**: This container is responsible for providing a client interface, handling user interactions, communicating the backend API and is composed of 4 components: 
@@ -321,6 +316,12 @@ Sofia:
 - Eva - 😁
 - Manuel - 😁
 - Tomás - 😁
+- David - 😁
+
+Sofia:
+- Eva - 😁
+- Manuel - 😁
+- Sofia - 😁
 - David - 😁
 
 ## Sprint 3
