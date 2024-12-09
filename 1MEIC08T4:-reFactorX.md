@@ -1,3 +1,5 @@
+**Deprecated, see**: [WhatTheDuck](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T01:-WhatTheDuck)
+
 Our product leverages AI to provide intelligent refactoring suggestions. By integrating the LiveRef plugin, it enhances the process with a pre-visualization of the proposed code changes, along with detailed comparisons to the existing code, including metrics like time and space complexity.
 
 <div align="center">
@@ -186,6 +188,10 @@ Time management was a big problem. Additionally, we wero not able to deploy to t
 ### What is still a problem:
 
 We still need to ensure that the backlog is continuously updated with the right priorities as other groups work on their respective tasks. Additionally, while we’re merged the plugins, further coordination may be necessary to ensure smooth integration across the entire system.
+
+## Sprint 2
+
+**Deprecated, see**: [WhatTheDuck](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T01:-WhatTheDuck)
 
 ## Contributions
 
