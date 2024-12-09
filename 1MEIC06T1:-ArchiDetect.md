@@ -93,13 +93,17 @@ We decided to implement changes regarding the first aspect, so that Sprint 2 can
 
 ### Sprint 2 Retrospective
 
+In this Sprint, the team feels the planning was too optimistic, and, with more work pilling up from other courses, the time management was a little chaotic.
+
+For Sprint 3, we are implementing team meetings more often, so there is a closer objective to work towards. 
+
 ![board_sprint2](https://github.com/user-attachments/assets/b0d85427-e89b-482b-9e61-41c194562990)
 ![board_sprint2_02](https://github.com/user-attachments/assets/bfd0c8f7-7470-485d-9905-c04f62056bf9)
 >Boards at the end of Sprint 2
 
 ### Sprint 3
 
-
+This is how the workload of our team is looking like at the beginning of the last Sprint of this project. We noticed that the Product Backlog had an item that was already in progress (Issue #11), so we moved it into the "In Progress" board.
 
 ![board_sprint3_init](https://github.com/user-attachments/assets/13283f4c-4557-476f-a59a-585fe4b2dcd3)
 ![board_sprint3_init_02](https://github.com/user-attachments/assets/1bddf92a-0497-4038-8dc2-276c711c9436)
