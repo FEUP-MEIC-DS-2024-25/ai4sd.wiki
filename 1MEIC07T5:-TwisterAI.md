@@ -105,6 +105,20 @@ Very soon, you will be able to run our project in the shared repository, however
 
 Firstly, you should have knowledge about testing on the language you want to contribute to. Then, if you want to contribute, clone the repository, create a branch containing commits with clear messages and create a pull request. For any further information, feel free to contact our Scrum Master, [Ema Martins](https://github.com/ema-12-martins).
 
+## Sprint 2 Retrospective
+
+- What went well:
+   * **Quality work**: All the features implemented were high-quality and fully functional, meeting the team's standards and expectations.
+   * **Appropriate pace**: The team maintained a steady pace throughout the sprint, completing issues in a timely manner.
+
+- What went wrong:
+   * **Pull request issues**: PRs were not reviewed quickly, causing delays in development.
+   * **Communication problems**: Communication between groups was slow and unclear, meaning it wasn't clear which direction the project was going in, making the development ineffective and cumbersome.
+
+- Main problems to address:
+   * **Communication**: Communication needs to be open and clear in the future, to make sure we all understand our roles and what we want to do as a group.
+   * **PR Reviews**: We should be faster in reviewing pull requests, so we don't have bottlenecks in development.
+
 ## Contributions
 * [Team 5](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic07t5)
    * [Máximo Pereira](https://github.com/maxbper) (PO)
