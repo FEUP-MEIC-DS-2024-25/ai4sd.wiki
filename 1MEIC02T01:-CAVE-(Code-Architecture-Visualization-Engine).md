@@ -184,7 +184,7 @@ At the beginning of Sprint 2, as shown in Figure 6, our board was updated to ref
 
 **What went well?**
 
-
+During this sprint, the user story to create a visual interface for the CAVE assistabt in the Avengers WebApp was completed successfully. Additionally, the deployment of the current version of the superuser on AI4sd was successfully carried out.
 
 **What went poorly?**
 
