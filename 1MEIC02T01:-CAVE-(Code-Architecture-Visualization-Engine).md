@@ -185,15 +185,28 @@ At the beginning of Sprint 2, as shown in Figure 6, our board was updated to ref
 **What went well?**
 
 
+
 **What went poorly?**
+
+The task of building a service (vectorial database) that processes architectural pattern descriptions from repository code and generates context with a UML diagram code template was postponed once again. This was due to a combination of limited time left in the sprint and challenges in gathering the required data and documentation. However, we are committed to ensuring this task is completed and ready for the final sprint.
 
 
 **What can we do to improve?**
+To improve as a team, we can focus on the following:
+
+- Clearer Sprint Goals: Ensure every team member understands the sprint goals to stay aligned.
+
+- Improve Communication: Have daily check-ins to ensure everyone knows the progress and challenges.
+
+- Regular Feedback: Conduct short retrospectives at the end of each sprint to discuss what worked and what can improve.
 
 
 **What ideas do we have?**
 
-By the end of Sprint 2, our Scrum Board reflected the following status, as shown in Figure 8:
+Integrating the assistant with "Nexus" to fetch repositories for analysis and enabling users to select repositories from a list for diagram generation is a priority. Migrating the database to Firestore will improve scalability.
+
+
+By the end of Sprint 2, our Scrum Board reflected the following status, as shown in Figure 7:
 
 
 | *Figure 7: Scrum Board at the end of Sprint 2* |
