@@ -86,6 +86,18 @@ We were able to achieve the planned tasks for this sprint.
     <p align="center">Figure 4: Final Backlog in Sprint 1</p>
 </p>
 
+## Retrospective of Sprint 2
+
+**What Went Well**  
+- **Meeting Realization**: The team successfully organized and held a meeting, providing an opportunity to align objectives and clarify tasks.  
+- **Task Planning**: Task distribution and prioritization were well-executed, which streamlined the development process.
+
+**What Went Wrong**  
+- **Communication Issues**: Instances of miscommunication led to minor flaws in task execution and coordination, which could have been avoided with clearer exchanges.
+
+**Improvements to Be Made**  
+- **Pair Programming**: Despite recognizing its value, the team has yet to implement pair programming. Efforts should focus on integrating this practice to enhance collaboration and knowledge sharing.
+
 ##  Development guide 
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.  
  
