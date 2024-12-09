@@ -45,7 +45,7 @@ The statements below are subjected to change in the future.
 A new developer should have some basic programming skills in the Python language, as well as knowing how to work with Next.js for web development, since that will be the basis for the product to interact with the Gemini API. It's also crucial to understand how testing code works, more specifically how unit testing can improve a product. This guide should be expanded in future Sprints.
 
 # Security concerns
-Security measures haven't started being considered as of the end of Sprint 1, since that will require much work to coordinate with the other groups that share our frontend.
+Right now, the team isn't focusing on security, since they trust the new Avengers infrastructure to ensure a certain level of security. However, some measures may be added if needed.
 
 # Quality assurance
 During Sprint 0 the team focused on experimenting with ideas and concepts and during Sprint 1, the team focused spent most time trying to integrate the product into the provided frontend, so the method for quality assurance wasn't the biggest priority. However, there are plans to test the usefulness of the product with some open sources applications, one of them being the UNI app.
@@ -70,12 +70,33 @@ python bot.py
 # How to contribute
 Right now the team is still working on adapting the initial product into the provided frontend framework and many specifics aren't fully defined yet. So if someone wants to contribute, there aren't many rules to follow, as long as it contributes to the overall goal of improving the experience of unit testing. More instructions on how to contribute should be given in later Sprints, when the product is further along in development.
 
-# The product as of Sprint 0
+# Retrospective for Sprint 0
 During Sprint 0, most of the product's concept was concieved and a lot of brainstorming was done. Most of the work consisted on laying the groundwork for things to come, so the initial prototype came out in a very basic state, where users copy pasted some code, and then the AI would respond with the bare text for the unit tests.
 
-# The product as of Sprint 1
+# Retrospective for Sprint 1
 During Sprint 1, some much needed quality of life features were added. For instance, the code that the AI assistant provides is now indented with color for better understanding and it's also properly commented. In addition, instead of copy pasting code, the user can select their files directly from file explorer and can also directly save the result into a file on their computer. Besides that, work was done in order to integrate the product into the frontend, but this task is not fully completed yet. A video demonstrating of the code is available
 [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint1_demo.mp4).
+
+# Retrospective for Sprint 2
+This sprint was marked by some milestones:
+- The full integration of the product's frontend into AI4SD Avengers (found at https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/avengers/frontend/webapp/src/app/assistants/uta)
+- The full integration of the products backend into AI4SD Avengers (in the Docker file at https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/blob/main/avengers/backend/Dockerfile)
+- The assistant now supports tests for all coding languages (before it was limited to Python)
+- The assistant now provides reviews for the user's current unit tests and tips them on how to improve them
+
+### Merging with other teams
+Since the team discovered other projects that shared a lot of features to UTA, it was decided to start working on "Project Madame Web". This consists in the fusion of teams 2 (UTA), 3 (TeXes, which focuses on test explanations) and 5 (Twister AI which focuses on generating mutation tests) from class 7. This integration hasn't been executed yet, but it's planned for Sprint 3.
+
+### What went right?
+Knowing the other 2 teams could take care of some features, the team was able to be more focused on it's main features.
+
+### What went wrong?
+The team faced several challenges in order to successfully integrate the product into Avengers AI4SD, since there was plenty of confusion around some of its tools. In addition, at first communication wasn't ideal between the 3 teams at first, which led to some misunderstandings on the plan for the product.
+
+### What plans does the team have for improving?
+With most of the Avengers integration completed, the work for Sprint 3 should be a smoother experience. As for the cooperation with other teams, there are plans for more frequent communication in order to ensure that everytime one team gets a feature done, everyone is aware of it, and no work is repeated or wasted.
+
+A video demonstrating the current product can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint2_demo.mp4).
 
 # Contributions
 [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
