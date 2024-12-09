@@ -70,9 +70,6 @@ docker-compose up -d
 ```
 - Finally, to access the page in the browser, the user just needs to access http://localhost:3000/assistants/uta
 
-# How to contribute
-Right now the team is still working on adapting the initial product into the provided frontend framework and many specifics aren't fully defined yet. So if someone wants to contribute, there aren't many rules to follow, as long as it contributes to the overall goal of improving the experience of unit testing. More instructions on how to contribute should be given in later Sprints, when the product is further along in development.
-
 # Retrospective for Sprint 0
 During Sprint 0, most of the product's concept was concieved and a lot of brainstorming was done. Most of the work consisted on laying the groundwork for things to come, so the initial prototype came out in a very basic state, where users copy pasted some code, and then the AI would respond with the bare text for the unit tests.
 
@@ -103,6 +100,9 @@ With most of the Avengers integration completed, the work for Sprint 3 should be
 A video demonstrating the current product can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint2_demo.mp4).
 
 As stated before in the **Running the Code** section of this wiki, the code can also be executed through the main branch of AI4SD.
+
+# How to contribute
+Right now the team is working on merging their work with teams 3 and 5 in class 7 for "Project Madame Web". So if someone thinks their product would fit well with this collaboration, they should contact these teams so a merger can be debated. There aren't many rules to follow or requirements imposed, as long as it contributes to the overall goal of improving the experience of unit/mutation testing.
 
 # Contributions
 [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
