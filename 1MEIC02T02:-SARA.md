@@ -123,7 +123,7 @@ In Sprint 0 through 2, we implemented a **fully functional transversal program**
 The project includes options for remote repository analysis and local file analysis. In the first case, SARA **automatically detects** the repository the user has opened in VSCode fetches the **Python files from the remote** main branch, and sends them to the chosen Language Model for analysis. In the latter case, the VSCode workspace files are zipped and sent to SARA's backend. Currently, SARA supports analysis with Gemini or [GroqCloud models](https://console.groq.com/docs/models).
 These functionalities are exposed via an API, which is called by the front end when the user requests it through the **dropdown menu**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
 
-![DEMO.GIF](https://github.com/user-attachments/assets/7e018631-332e-486a-ae3f-27e7f0935a37)
+![DEMO.GIF](https://github.com/user-attachments/assets/8fd928f6-6008-48ae-b71e-5d7870781a5e)
 
 The code for our [AI4SD frontend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/ai4sd-analysers) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) are available on FEUP-MEIC-DS-2024-25 repositories. Within X-Men, SARA is categorized as an `Analyser`.
 
