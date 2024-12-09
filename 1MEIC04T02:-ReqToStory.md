@@ -88,6 +88,8 @@ In Sprint 0, we developed a system prototype. We created a web page where the us
 ### What Is Still a Problem?
 - The integration with the main project repository remains unfinished. We need to streamline the merging process and tackle conflicts more efficiently to avoid similar roadblocks in upcoming sprints.
 
+<img width="1439" alt="Screenshot 2024-12-09 at 11 45 28" src="https://github.com/user-attachments/assets/34c30f68-8d15-4ff6-bebc-4e7bf04b4437">
+
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
