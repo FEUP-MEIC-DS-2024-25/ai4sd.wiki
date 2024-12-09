@@ -111,6 +111,10 @@ This is how the workload of our team is looking like at the beginning of the las
 
 ## Happiness Metrics
 
+Here we have a table representing the level of happiness between the team members. The vertical axis has the member evaluating, and the horizontal axis the member who is being evaluated.
+
+We use 🤠 as the best possible evaluation!
+
 ![metrics](https://github.com/user-attachments/assets/562aaa35-e6aa-4622-b38b-8c36b05a2f6e)
 
 ## How to contribute
