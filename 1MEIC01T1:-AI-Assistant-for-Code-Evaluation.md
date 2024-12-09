@@ -73,6 +73,7 @@ It can be crucial to introduce more flexibility into team roles, allowing member
 The team still needs to carry out more frequent checks. More meetings need to be held, even short ones, to “synchronize” the team on the tasks carried out, in progress and to be carried out. This could eliminate some of the inertia that exists due to the frustration of some blockage in the progress of the Sprint.
 
 #### Scrum Board
+![DS_Sprint2_END](https://github.com/user-attachments/assets/46868f19-86bc-4f8c-ae10-7c3293e94ae6)
 
 
 ##  Development guide
