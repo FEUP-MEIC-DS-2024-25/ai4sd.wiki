@@ -207,8 +207,9 @@ We suggested more meetings across all teams to address the problem of miscommuni
 
 #### Scrum Board
 
-This is our scrum board status at the end of Sprint 1.
-![imagem](https://github.com/user-attachments/assets/fcb39776-c2ab-4389-8a01-de59010fc9e6)
+This is our scrum board status at the end of Sprint 2.
+![imagem](https://github.com/user-attachments/assets/99d06aad-a835-4690-affb-bc7df255abbc)
+
 
 
 ## Contributions
