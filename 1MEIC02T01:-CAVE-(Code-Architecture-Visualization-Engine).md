@@ -179,9 +179,22 @@ At the beginning of Sprint 2, as shown in Figure 6, our board was updated to ref
 | :----------:|
 | ![image](https://github.com/user-attachments/assets/ab1c791b-4ae8-402d-9b5d-faecd25c6fcf) |
 
+
+
 | *Figure 7: Scrum Board at the end of Sprint 2* |
 | :----------:|
 | <img width="1085" alt="Screenshot 2024-12-09 at 11 11 46" src="https://github.com/user-attachments/assets/7b117c02-3f25-471b-a631-c3a33e1f38ff"> |
+
+**What went well?**
+
+
+**What went poorly?**
+
+
+**What can we do to improve?**
+
+
+**What ideas do we have?**
 
 
 | *Figure 8: Questions Tracker* |
