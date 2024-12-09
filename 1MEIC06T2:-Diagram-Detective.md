@@ -258,3 +258,59 @@ Reasons: Bugs that arose during development. The 3 user stories are currently un
 ![sprint2_initial_1](https://github.com/user-attachments/assets/9fd73b10-a4a3-47f5-b75a-692c5296520b)
 ![sprint2_initial_2](https://github.com/user-attachments/assets/56987f2d-8da5-48b3-95c0-65143f3ec26f)
 
+### Final Scrum Board
+![s2_final_backlog_1](https://github.com/user-attachments/assets/5d75d2f3-44fb-44cf-a112-16edeace8881)
+![s2_final_backlog_2](https://github.com/user-attachments/assets/3801391c-ab35-4b56-afd7-70257f533a1e)
+
+* Items left in progress, were passed to sprint three's backlog.
+
+### Backlog Refinement
+![backlog_refinement_1](https://github.com/user-attachments/assets/f419cbb7-1776-40a3-a198-938cbdd6a9a6)
+
+* Subdivided the work item 'AI4SD Integration', into 4 more granular work items, for organizational purposes, and to be able to better accomodate the timing of some cloud pipeline decisions/developments (integration of secrets).
+
+### Documentation
+![backlog_item](https://github.com/user-attachments/assets/2434099f-a7d3-413c-a542-6164007624ff)
+
+- All backlog items beeing worked on were converted to issues.
+- Every User Story has acceptance tests.
+
+### AI4SD Integration/Contributions
+- Frontend has been integrated.
+- Successfully migrated from our database system to firestore.
+- Completed an initial super-hero build.
+- Joined discussions and planning regarding Jarvis.
+
+### Assistant Specific Increment
+- Made several improvements to the frontend look, taking into account aesthetics, intuitiveness and cohesion with the overall frontend look, between 'web app' assistants. 
+- There is a way for the user to now get an explanation from the AI on how it inferred the patterns that it inferred.
+- The provision of literature for identified patterns and the issueing of rate limit warnings as completed reviewing and is now properly integrated.
+
+
+
+### Sprint Retrospective
+1. What Went Well? 🎉
+- Improved communication between team members.
+- Better involvement with other teams, and with the overall project.
+- Better estimation of what we were able to achieve during the sprint.
+
+2. What Didn’t Go Well? ❌
+- Technical debt (secret integration) impacted new feature implementation.
+- Test features more thoroughly, and make sure to review code carefully and soon.
+
+3. What Can We Improve? 🚀
+- Allocate time to address technical debt during each sprint.
+- Schedule a mid-sprint review to catch delays early/have more time to adjust.
+- Testing and code review.
+
+### Happiness Meters (😔 -> 😐 -> 😁)
+David:
+- Eva - 😁
+- Sofia - 😁
+- Tomás - 😁
+- Manuel - 😁
+
+## Sprint 3
+### Initial Scrum Board
+![s3_initial_backlog_1](https://github.com/user-attachments/assets/55ec8544-df22-4985-a8cb-31016a0f73f2)
+![s3_initial_backlog_2](https://github.com/user-attachments/assets/a85e55bc-075a-49a1-9242-91ad4aa3dd2d)
