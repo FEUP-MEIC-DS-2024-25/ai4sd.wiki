@@ -111,7 +111,7 @@ Multiple features were added including:
 - Scalable and modular server architecture that can be executed in Docker containers and deployed to cloud environments
 
 
- What went well?
+What went well?
 
 The teams communication and collaboration alongside incremental coding that ensured clear and quality code.
 
@@ -127,13 +127,27 @@ https://github.com/user-attachments/assets/66737eff-1616-45f0-849d-457e21c1e290
 
 ## Sprint 2 Retrospective
 
-Multiple tasks were carried out including:
+Accomplishments:
 
-- Backend code pushed to the merged server
-- Documentation function by function is supported, instead of just whole file documentation
-- Supports languages similar to C such as C++ and C#
-- Users can now host their own LLMs using openAI API
-- Overall documentation of the project
+- Successfully pushed backend code to the merged server.
+- Introduced function-level documentation, improving clarity and accessibility (instead of just whole file documentation instantly).
+- Extended support to languages similar to C, including C++ and C#.
+- Enabled users to host their own LLMs using the OpenAI API.
+- Improved overall documentation for the project.
+
+What went well:
+
+All planned tasks for the sprint were successfully completed, and key milestones were achieved.
+
+What didn't go as planned:
+
+Integration with other projects created several challenges, leading to confusion and some doubts during the process.
+
+What can we do to improve:
+
+Ensure smoother integration with external projects by refining processes and communication.
+Prioritize resolving any bugs or issues with the extension to enhance stability.
+Improve clarity in coordination and setup for smoother handoffs during integration.
 
 ## Security concerns
 
