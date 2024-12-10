@@ -324,6 +324,12 @@ Tomás:
 - Sofia - 😁
 - David - 😁
 
+Eva :
+- David- 😁
+- Manuel - 😁
+- Sofia - 😁
+- Tomás - 😁
+
 ## Sprint 3
 ### Initial Scrum Board
 ![s3_initial_backlog_1](https://github.com/user-attachments/assets/55ec8544-df22-4985-a8cb-31016a0f73f2)
