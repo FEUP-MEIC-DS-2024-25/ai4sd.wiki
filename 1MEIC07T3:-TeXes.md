@@ -90,6 +90,8 @@ For the next sprint we need to improve our communication, our lack of it has led
 
 ## Sprint 2 Retrospective
 
+During this sprint, we achieved several important milestones. We successfully implemented a progress indicator, which enhanced the user experience by providing real-time feedback on task completion. Additionally, we enabled the assistant to receive suggestions for missing test scenarios, improving its adaptability and robustness. Another significant accomplishment was allowing users to send tests, which facilitates better collaboration and flexibility in testing. Lastly, we ensured that the answers provided by the AI are now visible to users, increasing transparency and fostering trust in the system.
+
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
