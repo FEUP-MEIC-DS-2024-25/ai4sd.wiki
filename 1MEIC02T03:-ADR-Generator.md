@@ -141,6 +141,74 @@ When we click on it, the extension opens and looks like this
 Enter the url and the architectural patterns as in the following image. The result is what ADR shows on the right.
 ![extension-result](https://github.com/user-attachments/assets/938f2aaf-0631-4e93-8526-b1b803ebd823)
 
+## Sprint Retrospective
+
+### Sprint 1
+
+- What Went Well?
+
+One teammate took the time to learn how to build VSCode extensions, which will be super important for the front end of our system. This sets us up nicely for future work.
+
+- What Went Poorly?
+
+None of the sprint tasks got done because we had to focus on other projects.
+
+It felt like we didn’t have enough room to balance this project with everything else going on.
+
+- What Can We Do to Improve?
+
+Plan better during sprints so we can juggle priorities more effectively.
+
+Build in some breathing room for unexpected tasks so we don’t lose all progress on the sprint.
+
+Communicate earlier when priorities shift, so everyone’s on the same page.
+
+- What Ideas Do We Have?
+
+Let’s have a quick session where the teammate who learned about VSCode extensions can share what they’ve picked up.
+
+Try a staggered approach to sprint planning, so not everyone is tied up in the same sprint tasks at once.
+
+### Sprint 2
+
+- What Went Well?
+
+The visual interface for the VS Code extension was completed by the two assigned team members.
+
+The backend containerization was also successfully finished.
+
+Tasks were clearly assigned at the start, which helped everyone know what they were responsible for.
+
+- What Went Poorly?
+
+The interface and the backend are not communicating yet, leaving integration work for the next sprint.
+
+Even though PRs were made before the end of the sprint, we couldn’t merge them into the main branch in time.
+
+The main functionality improvement task is still in progress and wasn’t finished as planned.
+
+- What Can We Do to Improve?
+
+Set earlier deadlines for PR submissions, leaving more time for reviews and fixes.
+
+Add some buffer time in the sprint schedule to account for integration and merging delays.
+
+- What Ideas Do We Have?
+
+Plan an integration-focused task for the next sprint to connect the interface and backend.
+
+Consider having a mid-sprint checkpoint for critical tasks to identify blockers earlier.
+
+### Scrum Board
+
+- Start of Sprint 2
+
+![image](https://github.com/user-attachments/assets/ab88ce95-eb34-4596-9161-553fee65a372)
+
+- End of Sprint 2
+
+![image](https://github.com/user-attachments/assets/2e5d0848-9671-453c-bdd8-f9802470a112)
+
 ## How to contribute
 
 To contribute to the project, you can [fork](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) our repository and then submit a pull request. You can also create an issue on GitHub (for potential errors or bugs) or request a feature that you think is necessary.
