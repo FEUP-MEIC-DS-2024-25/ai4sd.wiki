@@ -127,6 +127,13 @@ https://github.com/user-attachments/assets/66737eff-1616-45f0-849d-457e21c1e290
 
 ## Sprint 2 Retrospective
 
+Multiple tasks were carried out including:
+
+- Backend code pushed to the merged server
+- Documentation function by function is supported, instead of just whole file documentation
+- Supports languages similar to C such as C++ and C#
+- Users can now host their own LLMs using openAI API
+- Overall documentation of the project
 
 ## Security concerns
 
