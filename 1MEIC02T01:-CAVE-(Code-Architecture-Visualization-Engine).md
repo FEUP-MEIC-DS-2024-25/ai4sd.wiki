@@ -184,11 +184,19 @@ At the beginning of Sprint 2, as shown in Figure 6, our board was updated to ref
 
 **What went well?**
 
-During this sprint, the user story to create a visual interface for the CAVE assistabt in the Avengers WebApp was completed successfully. Additionally, the deployment of the current version of the superuser on AI4sd was successfully carried out.
+As communication between team members increased, we managed to complete more user stories than before, which made it possible to deploy the current version of the superhero backend as well as the respective user interface into the Avengers WebApp.
+
+Some problems appeared during the deployment process and nevertheless, we found a way to bypass or even found a solution to it, which made the work more agile.
 
 **What went poorly?**
 
-The task of building a service (vectorial database) that processes architectural pattern descriptions from repository code and generates context with a UML diagram code template was postponed once again. This was due to a combination of limited time left in the sprint and challenges in gathering the required data and documentation. However, we are committed to ensuring this task is completed and ready for the final sprint.
+Even though the communication between the team members was better, there was still misinterpretation about a user story which led to the postponement of it once again.
+
+Also, there was a lack of invested time which made the work process occur next to the sprint deadline, and this contributed to the work not being well distributed and saturated some members.
+
+We failed to communicate with other teams as much as was needed, this didn't lead to many consequences for the superhero itself, but maybe it limited the development of the whole project since we didn't contribute much to it.
+
+Some technical issues arose, like storing and accessing secrets which made the superhero much limited in its functionalities.
 
 
 **What can we do to improve?**
@@ -197,14 +205,14 @@ To improve as a team, we can focus on the following:
 
 - Clearer Sprint Goals: Ensure every team member understands the sprint goals to stay aligned.
 
-- Improve Communication: Have daily check-ins to ensure everyone knows the progress and challenges.
+- Improve Communication: Have daily check-ins to ensure everyone knows the progress and challenges, and if everyone is dedicating the right amount of time to the tasks.
 
-- Regular Feedback: Conduct short retrospectives at the end of each sprint to discuss what worked and what can improve.
+- Regular Feedback: Conduct short retrospectives at the end of each week to know if every team member is satisfied with the distribution of work.
 
 
 **What ideas do we have?**
 
-Integrating the assistant with "Nexus" to fetch repositories for analysis and enabling users to select repositories from a list for diagram generation is a priority. Migrating the database to Firestore will improve scalability.
+We need to continue integrating the assistant with the project and meet with the Avengers to handle general frontend bugs.
 
 
 By the end of Sprint 2, our Scrum Board reflected the following status, as shown in Figure 7:
@@ -213,11 +221,6 @@ By the end of Sprint 2, our Scrum Board reflected the following status, as shown
 | :----------:|
 | <img width="1085" alt="Screenshot 2024-12-09 at 11 11 46" src="https://github.com/user-attachments/assets/7b117c02-3f25-471b-a631-c3a33e1f38ff"> |
 
-In Figure 8, there is a board for tracking questions at the end of Sprint 2.
-
-| *Figure 8: Questions Tracker* |
-| :----------:|
-| <img width="1082" alt="Screenshot 2024-11-26 at 16 56 50" src="https://github.com/user-attachments/assets/33e96b95-f5ae-4b8b-a884-8df45d4b1be3"> |
 
 ## Development Guide
 
@@ -236,8 +239,8 @@ In Figure 8, there is a board for tracking questions at the end of Sprint 2.
 
 ### Using docker
 ```
-docker-compose build
-docker-compose up
+make build
+make run
 ```
 
 ## Security concerns
