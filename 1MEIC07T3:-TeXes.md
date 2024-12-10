@@ -88,6 +88,8 @@ During this first sprint we did a thorough research for the homework and tried t
 
 For the next sprint we need to improve our communication, our lack of it has led us to some rushed work such as our presentation. We also need to improve the way we keep up with the work. Some of the members of the group only work if they are reminded that there are deadlines and even then, they do the bare minimum.
 
+## Sprint 2 Retrospective
+
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
