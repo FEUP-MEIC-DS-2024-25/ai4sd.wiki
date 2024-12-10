@@ -125,6 +125,7 @@ In the next sprint more planned features will be implemented in order to maximiz
 
 https://github.com/user-attachments/assets/66737eff-1616-45f0-849d-457e21c1e290
 
+## Sprint 2 Retrospective
 
 
 ## Security concerns
