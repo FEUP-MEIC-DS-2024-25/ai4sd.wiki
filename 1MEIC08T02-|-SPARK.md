@@ -121,11 +121,16 @@ The good performance of the team was maintained as well as fluid, open and effic
 
 For Sprint 2 we aim to start developing the overall: AI4SD project with a focus on the Jarvis component. 
 
+### Sprint 2
+At the end of Sprint 2, SPARK is already fully functional in terms of features, but in this sprint we were unable to implement the frontend.
+
+During this sprint, the team suffered a few setbacks, with a member leaving, which made work a little difficult during this period, but quickly, after a conversation, we came up with a strategic plan to get back to good work.
+
 ## Contributions
 This work was carried out equally by all members.
 * [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/T08_G02)
   * [Catarina Felgueiras](https://github.com/catarina0903) (PO)
-  * [Daniel Gago](https://github.com/danielgago) (SM)
+  * [Daniel Gago](https://github.com/danielgago)
   * [João Alves](https://github.com/joaoalvesss)
   * [João Padrão](https://github.com/JoaoPadrao)
-  * [José Veiga](https://github.com/kikoveiga)
+  * [José Veiga](https://github.com/kikoveiga) (SM)
