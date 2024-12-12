@@ -118,3 +118,61 @@ If you have already built the images/containers before you can simply run:
 ```bash
 docker compose up
 ```
+
+
+## Sprint Retrospective
+
+### Sprint 1
+
+#### Begin
+
+![image](https://github.com/user-attachments/assets/fa5c48a3-5b48-474f-9551-00518947e151)
+
+#### End
+
+#### Retrospectives
+
+ * What went well
+    * 
+  * What went wrong
+    * 
+  * What is still a problem
+    * 
+
+
+### Sprint 2
+
+#### Begin
+
+![image](https://github.com/user-attachments/assets/fa5c48a3-5b48-474f-9551-00518947e151)
+
+#### End
+
+#### Retrospectives
+
+ * What went well
+    * 
+  * What went wrong
+    * 
+  * What is still a problem
+    * 
+
+
+
+### Sprint 3
+
+#### Begin
+
+![sprint3_board_begin](https://github.com/user-attachments/assets/8bff8b7a-34a2-4950-b3a3-2de59fd755a8)
+
+#### End
+
+#### Retrospectives
+
+ * What went well
+    * 
+  * What went wrong
+    * 
+  * What is still a problem
+    * 
+
