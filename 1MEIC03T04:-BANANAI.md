@@ -103,6 +103,11 @@ In this sprint, we successfully completed all the planned user stories except fo
 
 One major challenge was organization at the start of the sprint, causing delays that could have been used for implementation. Addressing this will be a key focus in the next sprint to streamline our workflow and maximize productivity.
 
+Sprint 2 Restrospective
+
+Like the sprint before, we perfomed all planned user stories except for one, "Implement the application in the AI4SD". The user story went to review but because of some errors it needed more refinement so it was pushed back to the sprint backlog of sprint 3.
+
+This sprint organization was similar in which we only started working on user-stories mid-sprint. Communication with the other groups also is minimal as since we are a online team connecting with the other members needs to be by discord. This next sprint we will try communicate with the other groups so we can get up to speed with them. 
 
 ## Contributions
 
