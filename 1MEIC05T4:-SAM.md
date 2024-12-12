@@ -2,6 +2,10 @@
 
 Sam is your personal AI assistant for code generation that empowers yourself. The goal of SAM is to support developers in building better coding practices by providing structured, AI-generated guidance for implementing GitHub issues, helping users engage in the coding process while avoiding reliance on automated code completion. SAM promotes responsible AI use and skill development, making it an educational tool embedded directly within the VSCode environment.
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/ea1b774b-97e9-4428-8e94-0f9703d1bf27"/>
+</div>
+
 ## Vision
 
 SAM is a VSCode extension that connects to the user’s GitHub account, retrieves user stories and issues, and presents them in a convenient sidebar. Users can select an issue to receive AI-generated, natural-language guidance that outlines structured steps for implementing the solution. **SAM’s primary focus** is on enhancing learning and promoting responsible AI use by guiding users through the development process without doing all the work for them, while also promoting good software engineering practices.
@@ -71,7 +75,11 @@ cd frontend
 npm install
 ```
 
-After this you need to open the entire project folder in **VSCode**. Inside VSCode, run the ```npx esbuild ./src/extension.ts --bundle --platform=node --outfile=./dist/extension.js --external:vscode``` command and press **F5** (or go to **Run and Debug > Start Debugging**) to start the front-end as an extension in a new VSCode window. This will open a separate instance of VSCode where SAM’s extension will be active, allowing you to interact with it as a user would.
+After this you need to open the entire project folder in **VSCode**. In the root directory, run 
+```bash
+npx esbuild ./src/extension.ts --bundle --platform=node --outfile=./dist/extension.js --external:vscode
+``` 
+Then, inside VSCode, open `extension.ts` and press **F5** (or go to **Run and Debug > Start Debugging**) to start the front-end as an extension in a new VSCode window. This will open a separate instance of VSCode where SAM’s extension will be active, allowing you to interact with it as a user would.
 
 #### Back-end (Go Server)
 ```bash
@@ -96,11 +104,11 @@ The API documentation for the back-end, coding conventions and general guideline
 
 ## Security concerns
 
-At this stage, we have not identified any security vulnerabilities, as the project is still in its early development phase. Nevertheless, we remain vigilant and will document any such issues here should they come up in the future.
+Our extension just reads the repository name and owner and sends it to the backend, after this all the work is processed in the server. This does mean that the extension just works for public GitHub repositories, as we deemed GitHub authentication could be a potential attack vector if not properly handled. The only concern a user may have is that, if they are working in a private repository, the server will receive a message containing the name of that repository, but nothing more, which is acceptable.
 
 ## Quality assurance
 
-In this prototyping phase we still do not have meaningful tests nor test metrics to show, but these will be added soon.
+Quality is assured through extensive testing of all the functionality of SAM, both manual and automated. We also have setup a build and test (acceptance tests) pipeline using GitHub Actions for our Go server, ensuring that we do not push breaking code to production.
 
 ## How to use
 
@@ -111,17 +119,13 @@ So what is SAM and how to use this AI companion? SAM is designed to provide AI-a
 1. **Install the Extension**:
    - First, ensure you have SAM installed in your VSCode. You can find the extension in the VSCode Marketplace by searching for "SAM" and clicking **Install**.
 
-2. **Sign In with GitHub**:
-   - After installing, sign in with your GitHub account. SAM requires access to your repositories to fetch and display issues.
-   - Once you are signed in, SAM will automatically connect to your GitHub account and retrieve information from your open folder’s GitHub repository.
-
-3. **Open a Git Repository**:
+2. **Open a Git Repository**:
    - Make sure the project folder you have open in VSCode is a Git repository with a linked GitHub remote. This lets SAM access the issues associated with your project.
 
 #### Using SAM
 
 1. **Fetching Issues**:
-   - SAM will connect to your GitHub remote and automatically fetch the list of issues associated with your repository.
+   - SAM will connect to your GitHub remote and automatically fetch the list of issues associated with the repository.
    - The issues will appear in a sidebar in VSCode, allowing you to browse through them quickly.
 
 2. **Selecting and Requesting Help on an Issue**:
@@ -131,6 +135,63 @@ So what is SAM and how to use this AI companion? SAM is designed to provide AI-a
 3. **Interactive Chat for Additional Questions**:
    - If you need further clarification or have additional questions, a chat interface will open within VSCode.
    - SAM is designed to answer follow-up questions, provide more details, and help you understand the issue in depth while avoiding giving you the solution immediately, encouraging you to learn and implement solutions yourself.
+
+## Features
+
+**SAM** is capable of:
+
+ - Listing the open issues in the GitHub repository of an open project
+ - Receiving the project source code as context
+ - Analyzing a given issue and, given the project context, formulate natural language guidelines to implement the feature or solve the problem
+ - Chatting with the user to further clarify any doubts they may have about the help given
+
+[example]
+
+## Sprint Retrospective
+
+### Sprint 1
+
+#### Board at the beginning
+ 
+![image](https://github.com/user-attachments/assets/ecc11ad9-3903-4ccd-a62b-9aa7574b1cd6)
+
+#### Board at the end
+
+![image](https://github.com/user-attachments/assets/d48659b5-53f0-476f-82ef-bef1678150e2)
+
+#### Retrospective
+
+ * What went well
+    * The work was well distributed among team members
+    * Everyone was able to complete everything successfully, apart from a detail in the extension UI (this is why one of the issues did not go from Done to Done Done Done)
+    * PO made a good estimation on what was achievable in this sprint
+    * Scrum Master and Devs did a great job implementing the issues proposed
+   
+  * What went wrong
+    * The requirements/specification for the Extension UI should have been elaborated more clearly. The lack of detail regarding this ended up blocking one of the Devs and we did not end up getting the result we wanted
+
+### Sprint 2
+
+#### Board at the beginning
+
+![image](https://github.com/user-attachments/assets/83eb5b7f-b20f-4e9d-9954-ec1232757687)
+
+#### Board at the end
+
+![image](https://github.com/user-attachments/assets/70c3629e-db3f-4788-afd8-a2dc6673b706)
+
+#### Retrospective
+
+ * What went well
+    * We were able to complete everything we planned successfully
+    * We were able to upload our code to AI4SD repo and develop SAM to Google Cloud!
+    * We improved on the Extension UI and moved it from Done (in the last sprint) to Done Done Done
+    * PO made a good estimation for this sprint, although it maybe was a bit more conservative than what it needed to be
+    * Scrum Master and Devs were able to complete the implementations planned for sprint 2
+   
+  * What went wrong
+    * SAM in Google Cloud could not access his secret key, which must be corrected (because SAM won't do anything useful without the key)
+    * Maybe we could have completed more work this sprint if we planned on doing more, because we were able to complete things relatively fast
 
 ## How to contribute
 
