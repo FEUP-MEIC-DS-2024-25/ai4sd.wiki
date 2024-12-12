@@ -76,6 +76,14 @@ During this sprint, we were able to integrate VSCode Gemini and develop a script
  
 On the next sprint, we expect to maintain the positive practises that helped the team until now, and complete the tasks left from this sprint (integration on main and feature testing). We also count on advancing in more features development, but only after ensuring everything already started is done and acessing the time we may have left.
 
+## Sprint 2 Retrospective
+
+The team has kept the habit, started before sprint 1, of having weekly meetings to discuss progress, assign tasks and encourage the discussion of ideas with the group. These meetings always have a fun and informal tone and environment which promotes team building. All of this had supported a productive workflow and a positive team dynamic.
+
+During this sprint, we were able to start integrating the extension on the main branch and some features testing. Due to the heavy work load, we did not implement any new features.
+
+On the next sprint, we expect to maintain the positive practises that helped the team until now, and complete the tasks left from this sprint. We will be completing and refining what we already have focusing, prioritizing the quality of the product instead of the quantity of fetaures.
+
 
 
 ## Contributions
