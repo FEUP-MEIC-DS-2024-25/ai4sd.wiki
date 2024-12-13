@@ -104,12 +104,12 @@ Step 2: Input Logs
 
 Step 3: Initiate the Analysis
 1. Click the "Upload File" button to begin the process. PatternPartner will use Google’s Gemini API to detect and analyze patterns within the logs.
-2. **[TBD]** During analysis, you may see a Loading Indicator showing that the app is still processing the request.
+2. During analysis, you may see a Loading Indicator showing that the app is still processing the request.
 
 Step 4: View and Download Results
 1. Once analysis is complete, PatternPartner generates a Markdown report that categorizes detected patterns and includes a description for each.
 2. You can review the report directly within the application or (**[TBD]**) download it to keep a record of the analysis.
-3. **[TBD]** Use the Download Report button to save the Markdown file locally, allowing you to revisit the insights whenever needed.
+3. Use the Download Report button to save the Markdown file locally, allowing you to revisit the insights whenever needed.
 4. **[TBD]** If desired, view the Graphs section to check the model's confidence level in the detected patterns.
 
 Step 5: Interpret Results and Plan Next Steps
