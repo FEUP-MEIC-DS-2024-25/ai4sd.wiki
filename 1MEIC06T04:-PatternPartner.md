@@ -108,7 +108,7 @@ Step 3: Initiate the Analysis
 
 Step 4: View and Download Results
 1. Once analysis is complete, PatternPartner generates a Markdown report that categorizes detected patterns and includes a description for each.
-2. You can review the report directly within the application or (**[TBD]**) download it to keep a record of the analysis.
+2. You can review the report directly within the application or download it to keep a record of the analysis.
 3. Use the Download Report button to save the Markdown file locally, allowing you to revisit the insights whenever needed.
 4. **[TBD]** If desired, view the Graphs section to check the model's confidence level in the detected patterns.
 
