@@ -144,14 +144,50 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ---
 
-### Sprint Restrspective 1
+Here’s a rewritten and completed version of your sprint retrospective:
 
-In this sprint we managed to complete all the items planned in the sprint planning, not needing to add or remove items from the sprint backlog, the members of the development team together with the PO continued to decide the direction to take and the most interesting features, in our opinion, for the development of our assistant. 
-In short, the sprint was completed successfully
+---
+
+**Sprint 1 Retrospective**
+
+**Keep Doing**  
+- Continue the strong collaboration and teamwork that enabled the completion of all planned user stories.  
+- Maintain focus and efficiency to ensure timely delivery of all tasks.  
+- Preserve the organized approach that kept everyone aligned on sprint goals and expectations.  
+
+**Do Differently**  
+- **Experiment with new methods:** Explore techniques like pair programming to encourage knowledge sharing and foster teamwork.  
+- **Refine task assignment:** Introduce a more balanced allocation method for user stories to prevent overloading specific team members. This could include assigning tasks more dynamically rather than waiting for members to finish their current workload.  
+- **Enhance task ownership:** Encourage proactive task completion and equitable workload distribution to ensure consistent progress across the team.  
+
+**General Insights**  
+- The sprint's success underlines the effectiveness of the team's collaboration and planning.  
+- Exploring innovative methods and refining existing processes will sustain the team’s momentum and prepare them for more complex challenges in upcoming sprints.  
+- The involvement of both the development team and the Product Owner in deciding priorities and features has proven to be a key factor in aligning the sprint outcomes with the overall product vision.  
 
 ### Sprint Restrspective 2
+Here’s a revised and completed version of your Sprint 2 Retrospective:
 
-In this sprint, we successfully completed all the items planned during sprint planning. However, we faced several challenges in understanding the integration process, and our team communication could have been better.
+---
+
+**Sprint 2 Retrospective**
+
+**Keep Doing**  
+- Continue delivering all planned sprint items successfully, demonstrating strong commitment to sprint goals.  
+- Maintain the focus and determination that ensures tasks are completed on time.  
+- Preserve the proactive approach to identifying and addressing challenges as they arise.  
+
+**Do Differently**  
+- **Enhance communication:** Establish regular check-ins or daily stand-ups to ensure better synchronization across the team and avoid miscommunication.  
+- **Improve integration understanding:** Schedule focused sessions to enhance the team’s knowledge and skills related to the integration process, possibly with guidance from subject matter experts or technical leads.  
+- **Document learning:** Create detailed documentation for the integration process to serve as a reference and reduce confusion during future tasks.  
+
+**General Insights**  
+- Despite the challenges, the team showcased resilience by completing all sprint items.  
+- Improved communication practices and a better grasp of integration complexities will not only boost efficiency but also reduce bottlenecks in upcoming sprints.  
+- A focus on continuous learning and knowledge sharing will strengthen the team’s ability to tackle more complex processes moving forward.  
+
+--- 
 
 ### Sprint planing 3
 
