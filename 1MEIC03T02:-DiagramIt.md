@@ -117,6 +117,55 @@ Explain what a new developer should know in order to develop the tool, including
 
 Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
+---
+
+Here’s a rewritten and completed version of your sprint retrospective:
+
+---
+
+## Sprint 1 Retrospective
+
+**What Went Well**  
+- Maintain the strong collaboration and teamwork that allowed the successful completion of all planned user stories.   
+- Maintain the organized approach that kept everyone aligned with sprint goals and expectations. 
+- Maintain good communication, allowing us to know everything that happens during labs and lectures and be on time when we need to work.
+
+**What Could Be Improved**  
+- **Communication:** Active interactions with other groups were limited, potentially delaying collaborative opportunities.  
+- **Assigning user stories:** Instead of waiting for members to complete their current tasks before starting new ones, implement a more balanced allocation method to avoid overloading specific team members. 
+
+**General Insights**  
+- The sprint's success underlines the effectiveness of the team's collaboration and planning.  
+- Exploring new methods and refining existing processes will help the team maintain its current state and prepare them for more complex challenges in the coming sprints.  
+
+---
+
+## Sprint 2 Retrospective
+
+**What Went Well**  
+- Maintain the strong collaboration and teamwork that allowed the successful completion of most planned user stories.    
+- Maintain the focus and determination required to complete tasks on time.
+- Preserve the proactive approach to identifying and addressing challenges as they arise.  
+
+**What Could Be Improved**  
+- **Communication:** Establish regular check-ins or daily stand-ups to ensure better synchronization across the team and avoid miscommunication.  
+- **Organization:** Despite our efforts, the team was unable to fully resolve the integration issues in time, which impacted the completion of certain user stories.
+ 
+**General Insights**  
+- Focusing on continuous learning and knowledge sharing will help the team handle more complex processes in the future.  
+  
+**Sprint 2 Review** 
+
+![Sprint_2_review](https://github.com/user-attachments/assets/8949d472-39a4-4342-b1b9-00b5d1e23445)
+--- 
+
+## Sprint 3 Retrospective
+
+**Sprint 3 Planning**
+
+![Sprint_3_planing](https://github.com/user-attachments/assets/96f93f61-e24a-4dc0-9cf2-f491df443294)
+---
+
 ## Contributions
 Team 2
 + Hugo Hovhannessian 
