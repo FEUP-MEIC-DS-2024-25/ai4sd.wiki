@@ -142,11 +142,6 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 3. **Download Results**: Copy or save the transcribed text as needed.
 
----
-
-Here’s a rewritten and completed version of your sprint retrospective:
-
----
 
 **Sprint 1 Retrospective**
 
@@ -166,11 +161,7 @@ Here’s a rewritten and completed version of your sprint retrospective:
 - The involvement of both the development team and the Product Owner in deciding priorities and features has proven to be a key factor in aligning the sprint outcomes with the overall product vision.  
 
 ### Sprint Restrspective 2
-Here’s a revised and completed version of your Sprint 2 Retrospective:
 
----
-
-**Sprint 2 Retrospective**
 
 **Keep Doing**  
 - Continue delivering all planned sprint items successfully, demonstrating strong commitment to sprint goals.  
@@ -193,9 +184,6 @@ Here’s a revised and completed version of your Sprint 2 Retrospective:
 
 ![image](https://github.com/user-attachments/assets/5165388a-efa8-445d-ba98-264e190a6fb2)
 
-Here is the **Sprint 3 Retrospective** considering it is the **final sprint**:
-
----
 
 **Sprint 3 Retrospective**
 
