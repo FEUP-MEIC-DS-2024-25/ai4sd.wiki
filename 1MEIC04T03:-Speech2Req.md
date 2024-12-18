@@ -193,6 +193,30 @@ Here’s a revised and completed version of your Sprint 2 Retrospective:
 
 ![image](https://github.com/user-attachments/assets/5165388a-efa8-445d-ba98-264e190a6fb2)
 
+Here is the **Sprint 3 Retrospective** considering it is the **final sprint**:
+
+---
+
+**Sprint 3 Retrospective**
+
+**Keep Doing**  
+- **Delivering with quality focus:** The team maintained a high standard of delivery, ensuring all features added significant value to the final product.  
+- **Organized Sprint Backlog:** Clear prioritization and alignment with user needs allowed for the successful implementation of essential functionalities.  
+- **Effective collaboration:** Strong communication between the development team and the PO ensured the most relevant and impactful features were delivered.
+
+**Do Differently**  
+- **Time and effort estimation:** Complex tasks, such as application integration and technical features, could have been better anticipated to reduce challenges and avoid delays.  
+- **Greater focus on final validation:** Allocate more time for testing and validating completed features to ensure quality and alignment with the project’s overall goals.  
+- **Comprehensive documentation:** Finalize detailed documentation for all developed features to facilitate future maintenance or integrations.  
+
+**General Insights**  
+- **Value Delivered:** The team successfully achieved the sprint goals, delivering critical functionalities. Features such as application integration, audio download capabilities, and organized documentation provide tangible benefits to end users.  
+- **Resilience and Adaptability:** Despite technical challenges, the team demonstrated focus, collaboration, and maturity, showcasing a strong commitment to delivering a successful final product.  
+- **Future Readiness:** The successful conclusion of this final sprint reflects the team's ability to deliver a robust product. The finalized documentation and continuous process improvements lay a solid foundation for future development or project expansion.  
+
+**Final Conclusion**  
+The project was completed successfully, meeting all proposed objectives and delivering a valuable, functional product. The team's collaborative spirit, adaptability, and user-focused delivery were key factors in achieving success in this final sprint.
+
 
 ## How to contribute
 
