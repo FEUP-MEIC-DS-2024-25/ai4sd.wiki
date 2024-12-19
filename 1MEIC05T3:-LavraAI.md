@@ -176,13 +176,19 @@ In the next iteration, we must reduce the workload. As for the main AI4SD reposi
 
 #### Work Done
 
+We tried to incorporate secrets within our backend, but were forced to backtrack and place the key hard-coded. We also developed a new modular system for adding new extensions to the common AI4SD X-Men.
+
 #### What we did well
+
+We managed to integrate our system within AI4SD's X-Men and have a complete, working extension.
 
 #### What didn't go well
 
-Some issues out of our control arived when trying to add secrets, so we wasted time.
+Some issues out of our control arived when trying to add secrets, so we wasted time. We also didn't finish as soon as we wanted to, which left things in the end to be slightly rushed. We also developed the new modular system for the extension of AI4SD X-Men, which couldn't be merged as early as we would've wanted since we had to handle concurrent changes from other groups from time to time.
 
 #### What do we want to do differently?
+
+
 
 ## Contributions
 
