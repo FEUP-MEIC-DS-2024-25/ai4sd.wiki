@@ -172,6 +172,17 @@ Unlike in Sprint 1, we slightly overestimated the workload this time. While we m
 
 In the next iteration, we must reduce the workload. As for the main AI4SD repository, we should have taken the initiative earlier regarding general aspects of AI4SD. In the upcoming sprint, we aim to address this by starting sooner.
 
+### Sprint 3
+
+#### Work Done
+
+#### What we did well
+
+#### What didn't go well
+
+Some issues out of our control arived when trying to add secrets, so we wasted time.
+
+#### What do we want to do differently?
 
 ## Contributions
 
