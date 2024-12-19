@@ -100,17 +100,20 @@ In the sprint planning we had a few more user stories for this sprint, that we e
 ## Sprint 2 - Retrospective
 
 what went well?
-This sprint was focused on integrating our tool and features in main, finishing the database and implementing
+In this sprint, we were able to integrate our tool and features in main, finish the database and implement the backend with the firestore locally, as planned.
+We were also able to merge our tool with another group's tool, because it made sense based on our assistants, creating 2Test.
 
 What didn't go well?
+We thought by now we would have everything working on the cloud, so that next sprint we could focus on more cool features, but we did not manage to do that. 
+We should improve our sprint planning, as for this sprint we had many incompleted PBIs due to unrealistic expectations.
 
 ## Sprint 3 - Retrospective
 
 what went well?
-
+We were finally able to get everything working on the cloud, which was the main thing planned for this sprint. We also did something else for the collective effort: we did the employment of the AI4SD Avengers so we were able to contribute for it to be now live and operational!
 
 What didn't go well?
-
+Initially we thought we would be able to implement authentication related features in our tool, but unfortunately there was not enought time to do that, as getting everything working on the cloud took a lot longer than we expected.
 
 ## Contributions
 
