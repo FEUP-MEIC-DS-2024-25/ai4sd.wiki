@@ -101,7 +101,7 @@ In the sprint planning we had a few more user stories for this sprint, that we e
 
 what went well?
 In this sprint, we were able to integrate our tool and features in main, finish the database and implement the backend with the firestore locally, as planned.
-We were also able to merge our tool with another group's tool, because it made sense based on our assistants, creating 2Test.
+We were also able to merge our tool with another group's tool, because it made sense based on our assistants, creating 2Test. https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/2Test
 
 What didn't go well?
 We thought by now we would have everything working on the cloud, so that next sprint we could focus on more cool features, but we did not manage to do that. 
