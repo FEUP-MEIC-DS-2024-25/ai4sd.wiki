@@ -124,20 +124,40 @@ docker compose up
 
 ### Sprint 1  
 
-Sprint 1 marked a strong start to the project, with several foundational features successfully implemented. GeraldAI can now maintain context between chats, providing a smoother and more intuitive user experience. We also integrated the Gemini API, expanding Gerald's capabilities, and added the ability to upload files directly to Gerald for seamless data input. Notably, we enabled audio file conversion to text, which opens up new possibilities for processing meeting data and similar use cases. In addition, we created mockups for the chat page, laying the groundwork for an effective and user-friendly interface. Overall, Sprint 1 set a solid foundation for further development and feature integration.  
+**What Went Well**  
+Sprint 1 marked a strong start, with foundational features successfully implemented. GeraldAI can now maintain context between chats, making interactions smoother and more intuitive. The integration of the Gemini API expanded Gerald's capabilities, and the ability to upload files directly to Gerald was added, streamlining data input. We also enabled audio file conversion to text, opening up new possibilities for processing meeting data. Additionally, mockups for the chat page were completed, providing a solid vision for the user interface.  
+
+**What Went Wrong**  
+While progress was significant, some early-stage challenges arose with defining the overall scope of Gerald's features and ensuring that all integrations worked seamlessly together.  
+
+**What Is Still a Problem**  
+At this stage, some feature refinements, such as the full integration of user data from files and audio, required more time to ensure robustness and usability.  
+
+---
 
 ### Sprint 2  
 
-Sprint 2 was challenging due to limited time, which impacted our ability to achieve significant improvements. Despite this, we made meaningful progress on key features, including starting the implementation of GitHub login functionality to allow Gerald to access users' repositories. We also extended the usage of audio files by enabling conversion to text and file saving, adding practical value to Gerald's capabilities. Mockups for the Projects page were completed, providing a clear vision for managing and navigating projects within the platform.  
+**What Went Well**  
+Progress was made in starting GitHub login functionality, enabling Gerald to access users' repositories. We extended audio file usage by implementing conversion to text and file saving. Additionally, mockups for the Projects page were completed, setting the stage for better project organization.  
 
-This sprint also provided important lessons for the team. We realized that assigning too much work or tasks that we were unsure of completing was counterproductive. By understanding that less is better, we refined our approach to focus on delivering smaller, achievable improvements in future sprints.  
+**What Went Wrong**  
+Time constraints significantly impacted this sprint, limiting the scope of improvements. Work assigned exceeded what could realistically be accomplished, leading to a lack of clarity and focus.  
+
+**What Is Still a Problem**  
+A more realistic approach to task assignment and sprint planning needs to be established. The GitHub login feature remained incomplete at the end of the sprint, requiring further work in the next iteration.  
+
+---
 
 ### Sprint 3  
 
-Sprint 3 was focused on finalizing and delivering essential features, but it presented its own set of challenges. The GitHub login functionality was completed, granting Gerald full access to users' repositories for seamless project integration. File-saving functionality for uploaded files was also implemented, ensuring data persistence and accessibility. The Chat Page was finished and is now fully operational, providing a user-friendly interface for engaging with Gerald. Additionally, we created the Projects Page, enabling users to select and manage their projects easily.  
+**What Went Well**  
+Critical features were completed, including GitHub login functionality, granting Gerald access to users' repositories. File-saving functionality for uploaded files was implemented successfully. The Chat Page was finished and is now fully operational, while the Projects Page was created to allow users to select and manage projects.  
 
-However, due to a high volume of deliveries and commitments, much of the work was pushed to the end of the sprint. This limited our ability to refine and polish everything to the level of quality we had aimed for. Despite this, the sprint successfully consolidated earlier efforts, delivering key functionality and positioning the project for continued growth.  
+**What Went Wrong**  
+With multiple deadlines and commitments, much of the work was delayed to the end of the sprint. This limited the team's ability to refine and polish features to the desired level of quality.  
 
-For future work, we identified two key areas of development. First, an "About" page can be created to provide users with an overview of Gerald and its features. Second, we need to find a way for Gerald to perform a fast and efficient analysis of GitHub projects, offering immediate and actionable insights to users. These additions will further enhance Gerald's value and usability in upcoming iterations.  
+**What Is Still a Problem**  
+The rushed nature of the sprint left some features less refined than planned. Moving forward, we need to ensure better pacing throughout the sprint to avoid last-minute bottlenecks.  
 
-
+**Future Work**  
+To build on Sprint 3, we plan to develop an "About" page for Gerald to provide users with an overview of its features. Additionally, we need to explore ways for Gerald to conduct a fast and efficient analysis of GitHub projects, delivering actionable insights to users.  
