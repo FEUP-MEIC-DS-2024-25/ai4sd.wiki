@@ -287,16 +287,20 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
 
 ##### Begin
 
+![beginning](https://github.com/user-attachments/assets/257d1683-16c0-4453-a24d-3d3890510a6d)
+
 ##### End
+
+![end](https://github.com/user-attachments/assets/f383e3ef-77d0-4b5f-ad8d-d952efa19519)
 
 ##### Retrospectives
 
  * What went well
-    * 
+    * Managed to implement all USs
   * What went wrong
-    * 
+    * Lack of git flow made it difficult to merge pull requests
   * What is still a problem
-    * 
+    * Some features could still be refined/improved
 
 ## Contributions
 
