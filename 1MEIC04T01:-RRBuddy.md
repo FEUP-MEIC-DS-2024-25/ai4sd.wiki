@@ -99,6 +99,31 @@ During Sprint 2, we failed to accomplish to fully implement some tasks we propos
     <p align="center">Figure 5: Initial Backlog in Sprint 3</p>
 </p>
 
+## Sprint 3 Retrospective
+
+During Sprint 3, we finally completed the integration with the cloud.
+
+- What went well?
+
+   - The team dealt well with pressure during this final sprint.
+   - The team was even more united than usual.
+   - The team started developing and contributing to the project common components.
+
+- What went wrong?
+
+   - The team failed to estimate the workload of some backlog items.
+
+- What is still a problem?
+
+   - No pressing issues.
+
+## Sprint 3 Review
+
+<p align="center" id="Backlog-Sprint3">
+    <img src="https://github.com/user-attachments/assets/abf0eb0f-0c6e-428f-89a9-59e6afbbdeb8">
+    <p align="center">Figure 6: Final Backlog in Sprint 3</p>
+</p>
+
 
 ## Technologies
 
