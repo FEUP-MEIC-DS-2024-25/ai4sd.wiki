@@ -105,7 +105,7 @@ We were also able to merge our tool with another group's tool, because it made s
 
 What didn't go well?
 We thought by now we would have everything working on the cloud, so that next sprint we could focus on more cool features, but we did not manage to do that. 
-We should improve our sprint planning, as for this sprint we had many incompleted PBIs due to unrealistic expectations.
+We should improve our sprint planning, as for this sprint we had many incomplete PBIs due to unrealistic expectations.
 
 ## Sprint 3 - Retrospective
 
