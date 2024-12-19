@@ -109,7 +109,7 @@ The best approach to install `docker-compose` is to follow the offical guide [he
 
 #### Development
 
-Firstly you must build a dev server. 
+First, you'll need to build a dev server. 
 
 ```bash
 docker compose build
@@ -122,57 +122,22 @@ docker compose up
 
 ## Sprint Retrospective
 
-### Sprint 1
+### Sprint 1  
 
-#### Begin
+Sprint 1 marked a strong start to the project, with several foundational features successfully implemented. GeraldAI can now maintain context between chats, providing a smoother and more intuitive user experience. We also integrated the Gemini API, expanding Gerald's capabilities, and added the ability to upload files directly to Gerald for seamless data input. Notably, we enabled audio file conversion to text, which opens up new possibilities for processing meeting data and similar use cases. In addition, we created mockups for the chat page, laying the groundwork for an effective and user-friendly interface. Overall, Sprint 1 set a solid foundation for further development and feature integration.  
 
-![image](https://github.com/user-attachments/assets/fa5c48a3-5b48-474f-9551-00518947e151)
+### Sprint 2  
 
-#### End
+Sprint 2 was challenging due to limited time, which impacted our ability to achieve significant improvements. Despite this, we made meaningful progress on key features, including starting the implementation of GitHub login functionality to allow Gerald to access users' repositories. We also extended the usage of audio files by enabling conversion to text and file saving, adding practical value to Gerald's capabilities. Mockups for the Projects page were completed, providing a clear vision for managing and navigating projects within the platform.  
 
-#### Retrospectives
+This sprint also provided important lessons for the team. We realized that assigning too much work or tasks that we were unsure of completing was counterproductive. By understanding that less is better, we refined our approach to focus on delivering smaller, achievable improvements in future sprints.  
 
- * What went well
-    * 
-  * What went wrong
-    * 
-  * What is still a problem
-    * 
+### Sprint 3  
 
+Sprint 3 was focused on finalizing and delivering essential features, but it presented its own set of challenges. The GitHub login functionality was completed, granting Gerald full access to users' repositories for seamless project integration. File-saving functionality for uploaded files was also implemented, ensuring data persistence and accessibility. The Chat Page was finished and is now fully operational, providing a user-friendly interface for engaging with Gerald. Additionally, we created the Projects Page, enabling users to select and manage their projects easily.  
 
-### Sprint 2
+However, due to a high volume of deliveries and commitments, much of the work was pushed to the end of the sprint. This limited our ability to refine and polish everything to the level of quality we had aimed for. Despite this, the sprint successfully consolidated earlier efforts, delivering key functionality and positioning the project for continued growth.  
 
-#### Begin
+For future work, we identified two key areas of development. First, an "About" page can be created to provide users with an overview of Gerald and its features. Second, we need to find a way for Gerald to perform a fast and efficient analysis of GitHub projects, offering immediate and actionable insights to users. These additions will further enhance Gerald's value and usability in upcoming iterations.  
 
-![image](https://github.com/user-attachments/assets/fa5c48a3-5b48-474f-9551-00518947e151)
-
-#### End
-
-#### Retrospectives
-
- * What went well
-    * 
-  * What went wrong
-    * 
-  * What is still a problem
-    * 
-
-
-
-### Sprint 3
-
-#### Begin
-
-![sprint3_board_begin](https://github.com/user-attachments/assets/8bff8b7a-34a2-4950-b3a3-2de59fd755a8)
-
-#### End
-
-#### Retrospectives
-
- * What went well
-    * 
-  * What went wrong
-    * 
-  * What is still a problem
-    * 
 
