@@ -97,7 +97,7 @@ The development team is manually testing the product to try to find and fix any 
 
 ## How to use
 
-Our assistant is available in the shared repository, so you can look for our assistant: `TwisterAI` there. Another way to run the project is by cloning the repository [T07_G05](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05) and following the instructions in the README. You can also run and test each individual component by opening each directory and following the instructions in its README.
+Our assistant is available in the shared repository, so you can look for our tool: `TwisterAI` there. Another way to run the project is by cloning the repository [T07_G05](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05) and following the instructions in the README. You can also run and test each individual component by opening each directory and following the instructions in its README.
 
 ## How to contribute
 
