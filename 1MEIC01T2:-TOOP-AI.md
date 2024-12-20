@@ -142,5 +142,5 @@ Link to the factsheets of each team and of each team-member. For example:
  * [Team 2](factsheets/team2.md)
    * [Lucas Nakajima](factsheets/lucas_nakajima.md) (PO)
    * [Tomás Macedo](factsheets/tomas_macedo.md) (SM)
-   * [Rodrigo Pinheiro](factsheets/rodrigo_pinheiro.md)
-   * [Ilies Sghiar](factsheets/ilies_sghiar.md)
+   * [Rodrigo Pinheiro](factsheets/rodrigo_pinheiro.md) (DEV)
+   * [Ilies Sghiar](factsheets/ilies_sghiar.md) (DEV)
