@@ -46,7 +46,7 @@ There are several existing tools used for mutation testing, some of the most not
 
 ![TwisterAI Component Diagram](https://github.com/user-attachments/assets/9188d283-a39d-452f-aa11-d3f72c491898)
 
-This tool is built around three components: **WebApp**, which is the front-end, **Mutation testing tool**, which (for now) is one of MutPy (for Python) and Stryker (for JavaScript), and **Gemini** which is an AI that will be used to choose the most pertinent mutation tests.
+This tool is built around three components: **WebApp**, which is the front-end, **Mutation testing tool**, which could be in Python, Java, or JavaScript, and **Gemini** which is an AI that will be used to choose the most pertinent mutation tests.
 
 ### Risks and choices
 
@@ -60,9 +60,9 @@ Since the client didn't impose any restrictions, we explored existing mutation t
 
 To run the mutation tests in Python, we made use of MutPy, since this seemed like one of the most used tools for this language.
 
-We used NodeJs as our environment in JavaScript and Stryker was the tool chosen to run mutation testing.
+We used NodeJs as our environment.
 
-Our implementation in Java didn't make use of any external libraries.
+Our implementation in Java and JavaScript didn't make use of any external libraries.
 
 To ensure a good understanding of our product, we designed mockups using Figma, since this is a complete and easy to use tool that also allows us to make prototypes to navigate between different pages.
 
@@ -77,9 +77,7 @@ The following image is one of our mockups:<br>
 
 There are some dependencies you should be aware of in order to develop our project:
 
-- For tests in Python: **MutPy**.
-
-- For tests in JavaScript: **Node.js** and **Stryker**.
+- **MutPy** and **Node.js**.
 
 Full instructions on how to run the project are available in the READMEs in the repository.
 
@@ -99,7 +97,7 @@ The development team is manually testing the product to try to find and fix any 
 
 ## How to use
 
-Very soon, you will be able to run our project in the shared repository, however, for now, you can run the project by cloning the repository [T07_G05](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05) and following the instructions in the README. You can also run and test each individual component by opening each directory and following the instructions in its README.
+Our assistant is available in the shared repository, so you can look for our assistant: `TwisterAI` there. Another way to run the project is by cloning the repository [T07_G05](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05) and following the instructions in the README. You can also run and test each individual component by opening each directory and following the instructions in its README.
 
 ## How to contribute
 
@@ -118,6 +116,18 @@ Firstly, you should have knowledge about testing on the language you want to con
 - Main problems to address:
    * **Communication**: Communication needs to be open and clear in the future, to make sure we all understand our roles and what we want to do as a group.
    * **PR Reviews**: We should be faster in reviewing pull requests, so we don't have bottlenecks in development.
+
+## Sprint 3 Retrospective
+
+- What went well:
+   * **Quality work**: All the features implemented were high-quality and fully functional, meeting the team's standards and expectations.
+   * **Good adaptability**: The team was tasked with interacting with a lot of new things in the infrastructure, but we were able to implement what we needed.
+   * **PR Reviews**: The team was faster and more efficient reviewing pull requests, without compromising the quality of the work implemented.
+
+- What went wrong:
+   * **Communication problems**: Again, communication between teams was slow and unclear, meaning it wasn't clear which direction the project was going in, making the development ineffective and cumbersome.
+   * **Inter-team coordination**: It was very hard to coordinate everything that needed to be done with the other teams, until it got to the point that the teams seemed to give up on trying to coordinate, and just went about their business independently.
+   * **Lack of compromise**: When trying to integrate this work with other teams, everyone is reliant on each other, however, lack of compromise, slow development, and lack of accountability from the other teams slowed everyone down, meaning we had a lot of extra work at the end of the Sprint, since we couldn't implement what we needed earlier on.
 
 ## Contributions
 * [Team 5](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic07t5)
