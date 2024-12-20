@@ -145,9 +145,29 @@ Integration with other projects created several challenges, leading to confusion
 
 What can we do to improve:
 
-Ensure smoother integration with external projects by refining processes and communication.
-Prioritize resolving any bugs or issues with the extension to enhance stability.
-Improve clarity in coordination and setup for smoother handoffs during integration.
+We are very satisfied with the developed functionalities for the extension, in the future we could improve it by increasing the number of supported coding languages.
+
+## Sprint 3 Retrospective
+
+Accomplishments:
+
+- Successfully pushed backend code to the merged server.
+- Introduced function-level documentation, improving clarity and accessibility (instead of just whole file documentation instantly).
+- Extended support to languages similar to C, including C++ and C#.
+- Enabled users to host their own LLMs using the OpenAI API.
+- Improved overall documentation for the project.
+
+What went well:
+
+All planned tasks in order to deliver the project with all the desired features were successfully done
+
+What didn't go as planned:
+
+Integration with other projects still created some challenges. This problem was eventually resolved. 
+
+What can we do to improve:
+
+
 
 ## Security concerns
 
