@@ -156,7 +156,7 @@ Accomplishments:
 
 - Integrated the extension on the X-Men so that it can be used by everyone.
 - Ability to choose which parts of the code should be documented and which parts shouldn't
-- Added the language Flutter
+- Added the option to generate documentation for Flutter
 
 What went well:
 
