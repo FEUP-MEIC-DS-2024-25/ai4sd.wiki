@@ -151,11 +151,9 @@ We are very satisfied with the developed functionalities for the extension, in t
 
 Accomplishments:
 
-- Successfully pushed backend code to the merged server.
-- Introduced function-level documentation, improving clarity and accessibility (instead of just whole file documentation instantly).
-- Extended support to languages similar to C, including C++ and C#.
-- Enabled users to host their own LLMs using the OpenAI API.
-- Improved overall documentation for the project.
+- Integrated the extension on the X-Men so that it can be used by everyone.
+- Ability to choose which parts of the code should be documented and which parts shouldn't
+- Added the language Flutter
 
 What went well:
 
