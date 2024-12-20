@@ -95,6 +95,22 @@ We had problems integrating our product in the main infrastructure.
 We can speak more with the teacher to help us more in some problems that we had related to the integration in the main infrastructure.
 
 
+### Sprint 3 Retrospective
+
+#### What went well?
+
+We managed to conclude the integration with main infraestructure without major issues. 
+
+We resolved some problems by communicating with other teams.
+
+#### What went poorly?
+
+We struggled to integrate our api in the cloud.
+
+#### What can we do to improve?
+
+Do not rely only on the teachers for information and try to seek it by other means. 
+
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
