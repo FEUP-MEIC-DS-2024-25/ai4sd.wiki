@@ -145,7 +145,10 @@ Integration with other projects created several challenges, leading to confusion
 
 What can we do to improve:
 
-We are very satisfied with the developed functionalities for the extension, in the future we could improve it by increasing the number of supported coding languages.
+Ensure smoother integration with external projects by refining processes and communication.
+Prioritize resolving any bugs or issues with the extension to enhance stability.
+Improve clarity in coordination and setup for smoother handoffs during integration.
+
 
 ## Sprint 3 Retrospective
 
@@ -165,7 +168,7 @@ Integration with other projects still created some challenges. This problem was 
 
 What can we do to improve:
 
-
+We are very satisfied with the developed functionalities for the extension, in the future we could improve it by increasing the number of supported coding languages.
 
 ## Security concerns
 
