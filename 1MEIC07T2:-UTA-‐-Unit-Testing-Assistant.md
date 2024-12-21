@@ -70,7 +70,7 @@ docker-compose up -d
 docker-compose up -d 
 ```
 - Finally, to access the page in the browser, the user just needs to access http://localhost:3000/assistants/uta
-2nd Option
+### 2nd Option
 Just click this link: http://104.155.4.93/assistants/uta
 
 
