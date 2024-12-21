@@ -60,7 +60,7 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+In order to use our assistent, the user must open VScode on the access-ai folder. Then, on the command linecommand line run "cd src/gemini" and "python app.py", then press F5 on the keyboard. This commands will open a new VScode window in which the user must press the CTRL+SHIFT+P keys and search for Access-ai onthe search bar.
 
 ## How to contribute
 
