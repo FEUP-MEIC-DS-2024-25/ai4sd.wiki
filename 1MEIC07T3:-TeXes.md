@@ -94,9 +94,15 @@ During this sprint, we achieved several important milestones. We successfully im
 
 ## Sprint 3 Retrospective
 
-During this final sprint, we achieved a significant milestone by deploying the AI assistant and all its features into a shared cloud environment where all projects were merged. This integration marks the culmination of our work, enabling seamless collaboration and interaction between different components of the system. The deployment into a shared cloud environment represents a major step forward, ensuring that all components are interoperable and accessible, while also enabling streamlined testing and real-time updates. This setup allows for improved scalability and adaptability, aligning with the overarching goals of delivering a transformative tool for software testing.
-However, the sprint was not without its challenges. Communication issues between teams persisted, creating difficulties in ensuring that all contributions aligned with the shared project goals.Coordination between teams during the merging process proved complex.This lack of integration during earlier stages resulted in some last-minute efforts to resolve conflicts and align the projects.
-As this marks the conclusion of the project, these challenges highlight critical lessons for future initiatives. Establishing clearer communication protocols and prioritizing early collaboration during integration phases would have reduced friction and last-minute workloads.Despite these obstacles, the final result is a significant achievement.The project stands as a testament to the team’s dedication and hard work, successfully delivering on its ambitious vision.
+Things that went well:
+
+
+Things that went worng:
+We had some dificulties in the implementation of the gcloud secret versions 
+Also the communication between teams is always a challange with the coordination between everyone and could be better
+
+Conclusion:
+Dispite these hurdles, we think that we achieved a good final outcome and we grew up as a team during the semester. 
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
