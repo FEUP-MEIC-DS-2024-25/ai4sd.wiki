@@ -103,7 +103,7 @@ Things that went worng:
 * Also the communication between teams is always a challange with the coordination between everyone and could be better
 
 Conclusion:
-*Dispite these hurdles, we think that we achieved a good final outcome and we grew up as a team during the semester. 
+* Dispite these hurdles, we think that we achieved a good final outcome and we grew up as a team during the semester. 
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
