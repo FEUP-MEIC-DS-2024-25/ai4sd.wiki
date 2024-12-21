@@ -99,6 +99,10 @@ To Run:
 4. Run `npm run dev`
 5. In the webpage, add `/assistants/superhero-01-01` to the link to open the assistant
 ## How to use
+### Example Usage Of the assistant
+![HowToUse-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/8f4b3a3e-30dd-4349-b2c2-fd04b752958b)
+
+
 ### Example Usage With an External Call For Code Evaluation 
 #### Simple Code Input
 ![1 SimpleCode - Feito com Clipchamp](https://github.com/user-attachments/assets/04e7f05a-f7b3-4ccc-bcf4-f98917c9866b)
