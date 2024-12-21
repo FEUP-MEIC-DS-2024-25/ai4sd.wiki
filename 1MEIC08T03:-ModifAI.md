@@ -180,7 +180,7 @@ Head to the Extensions section in Virtual Studio Code. Search for `ModifAI` and 
 - What is still a problem:
   * Outside of the JSON Response that has not yet been fixed, there are no other detected errors.
 
-### Sprint 2
+### Sprint 2 & 3
 
 **Deprecated, see**: [WhatTheDuck](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T01:-WhatTheDuck)
 
