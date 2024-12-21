@@ -7,8 +7,6 @@ The goal of our AI assistant, named PatternPartner, is to analyze logs from runn
 * [Architecture & Design](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#architecture--design)
 * [Technologies](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#technologies)
 * [Development Guide](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#development-guide)
-* [Security Concerns](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#security-concerns)
-* [Quality Assurance](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#quality-assurance)
 * [How to Use](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#how-to-use)
 * [How to Contribute](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#how-to-contribute)
 * [Contributions](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#contributions)
@@ -54,7 +52,6 @@ Backend (Node.js):
 Frontend (React):
 * User Interface: a responsive and user-friendly UI for inserting logs and starting the execution of the process with the click of a button.
 * Data Output: the output will be displayed to the user in the format of a Markdown file, ready for download with a single click of a button that allows the user to keep track of this information locally.
-* Data Certainty Visualization: an indicator will be displayed that informs the user of the level of certainty the LLM has about the given output.
 
 ## Prototype
 
@@ -84,12 +81,6 @@ We will be using Google's Gemini API since it's free and capable of processing l
 ### Formats:
 Our app will receive log files as inputs and after processing all data and acknowledging patterns it will generate an output text on all the patterns recognized during the analysis as well as a description about all of them. The User can also download a Markdown file that contains the output report.
 
-# Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them. **[TBD]**
-
-# Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA. **[TBD]**
-
 # How to use
 PatternPartner is an assistant designed with simplicity and usability in mind, making it accessible for developers, students, and tech enthusiasts to understand the architectural patterns within a software system. We’ve prepared a few steps for the user to follow:
 
@@ -110,7 +101,6 @@ Step 4: View and Download Results
 1. Once analysis is complete, PatternPartner generates a Markdown report that categorizes detected patterns and includes a description for each.
 2. You can review the report directly within the application or download it to keep a record of the analysis.
 3. Use the Download Report button to save the Markdown file locally, allowing you to revisit the insights whenever needed.
-4. **[TBD]** If desired, view the Graphs section to check the model's confidence level in the detected patterns.
 
 Step 5: Interpret Results and Plan Next Steps
 1. Review the report’s architectural breakdown to assess your system’s alignment with established best practices.
@@ -119,7 +109,6 @@ Step 5: Interpret Results and Plan Next Steps
 Additional Tips
 * Iterate: Regularly run PatternPartner as your system evolves to maintain a current understanding of your architectural patterns.
 * Explore Different Logs: Upload logs from various sources to gain a comprehensive view of your system’s architecture.
-* **[TBD]** Check Certainty Levels: Use the Graphs section to gauge the model’s confidence, helping you decide where further review may be beneficial.
 
 
 # How to contribute
@@ -280,3 +269,39 @@ This is organized in a list format, with the following scale of satisfaction:
 
 ![Backlog_sprint3_start_print01](https://github.com/user-attachments/assets/72d63129-a958-4fb0-a4a8-b60f3ae66b6e)
 ![Backlog_sprint3_start_print02](https://github.com/user-attachments/assets/7fc22ddb-1b05-4d0d-ac69-b267a3900509)
+
+# Sprint 3 - Backlog Items (end of sprint)
+**TBD**
+
+# Sprint 3 - Sprint Retrospective
+
+* Before the individual questions, it is important to note that most of the work accomplished is working only in the team repository, **[T06_G04](https://github.com/FEUP-MEIC-DS-2024-25/T06_G04)**, instead of the general **[ai4sd](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd)**, since the development and testing has been done locally due to complications with deploying everything correctly to the main infrastructure and the cloud.
+---
+---
+1. What did we do well?
+* Daniel – In this last sprint we tried to deploy what we had in the cloud, as well as refine the assistant itself. The first point was not properly achieved since the team has a severe shortage of members, and despite having good internal communication we tried to reach out to other colleagues for help but got no success. Regarding the refinement, there was progress but not as much as we wanted to. Overall things could have gone better, but I think it was not too bad.
+
+* Rui – ?
+---
+2. What could we have done better?
+* Daniel – While we did have good internal communication, we tried but failed to reach out to other colleagues for help. Despite that, I failed to bring our complications to our APO sooner, which made our assistant not be integrated in the cloud, which was an important part of the project.
+
+* Rui – ?
+
+# Sprint 3 - Happiness Meters
+This is organized in a list format, with the following scale of satisfaction:
+* Nothing to Show (0/5)
+* Bad (1/5)
+* Below Average (2/5)
+* Average (3/5)
+* Good (4/5)
+* Very Good (5/5)
+---
+1. Daniel evaluating:
+* Daniel - 3
+* Rui - 4
+---
+2. Rui evaluating:
+* Daniel - ?
+* Rui - ?
+---
