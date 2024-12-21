@@ -112,8 +112,6 @@ To Run:
 ![4 InputFile - Feito com Clipchamp](https://github.com/user-attachments/assets/63b74c63-e422-45f5-9938-aac409da43c5)
 
 
-
-## How to contribute
 ## Contributions
 
  * [Team 1](factsheets/team1.md)
