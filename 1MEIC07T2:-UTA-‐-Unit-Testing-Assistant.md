@@ -45,10 +45,10 @@ The statements below are subjected to change in the future.
 A new developer should have some basic programming skills in the Python language, as well as knowing how to work with Next.js for web development, since that will be the basis for the product to interact with the Gemini API. It's also crucial to understand how testing code works, more specifically how unit testing can improve a product. This guide should be expanded in future Sprints.
 
 # Security concerns
-Right now, the team isn't focusing on security, since they trust the new Avengers infrastructure to ensure a certain level of security. However, some measures may be added if needed.
+The team didn't focus too much on security, since they trust the new Avengers infrastructure to ensure a certain level of security. However, some measures may be added if needed.
 
 # Quality assurance
-Quality assurance hasn't been the biggest priority during Sprint 0 and 1. During Sprint 2, since the focus was on integrating the code into Avengers, there was a lot more care put into assuring quality, since the assistant stopped existing in a vaccuum. It was crucial to do some testing in other to make sure UTA did not break any work from the other teams that shared the web app. There are also plans to test the usefulness of the product with some open sources applications, one of them being the UNI app.
+Quality assurance hasn't been the biggest priority during Sprint 0 and 1. During Sprint 2 and 3, since the focus was on integrating the code into Avengers and the Cloud Build, there was a lot more care put into assuring quality, since the assistant stopped existing in a vaccuum. It was crucial to do some testing in other to make sure UTA did not break any work from the other teams that shared the web app.
 
 # How to use
 Below is the Figma prototype done during Sprint 0, which aims to illustrate how the user would take advantage of the 3 main functions of the product.
@@ -115,15 +115,14 @@ In order to deliver UTA on time, some planned quality of life features had to be
 If the team were to keep working on this project, the scrapped features would definitely be added. This would include the ability to specifically choose which tests are saved to the computer, multiple chat tabs and of course, the merger with the other "Madame Web" assistants.
 
 ### Where can the work be seen?
-The current state of UTA can be observed in the GIF below:
+The final state of UTA can be observed in the GIF below:
 ![Final Demo](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/final_uta.gif)
 To see this demo with a better image quality, there's a video that can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint3_demo.mp4).
-
 
 As stated before in the **Running the Code** section of this wiki, the code can also be executed through the main branch of AI4SD.
 
 # How to contribute
-Right now the team is working on merging their work with teams 3 and 5 in class 7 for "Project Madame Web". So if someone thinks their product would fit well with this collaboration, they should contact these teams so a merger can be debated. There aren't many rules to follow or requirements imposed, as long as it contributes to the overall goal of improving the experience of unit/mutation testing.
+At this point of the semester the project should be done. The team was working on merging their work with teams 3 and 5 in class 7 for "Project Madame Web", so if someone thinks their product would fit well with this collaboration, they could try to merge these with their assistant if they wished. There aren't many rules to follow or requirements imposed, as long as it contributes to the overall goal of improving the experience of unit/mutation testing.
 
 # Contributions
 [Team 2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
