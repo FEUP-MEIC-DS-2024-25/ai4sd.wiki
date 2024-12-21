@@ -86,8 +86,9 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 The extension has a button where you click to infer the architecture, and then it analyses the repository. After a short time, there is an output of the Markdown file with the answer, which you can save to your computer.
 
-This is a simple GIF on how to use the extension
-![archy_howTo](https://github.com/user-attachments/assets/c19df1eb-d401-4900-985d-7135405b26c3)
+This is a simple GIF on how to use the extension  
+![archy](https://github.com/user-attachments/assets/2f9541da-8ead-4a2a-b5e7-e2668eeb2942)
+
 
 ## Sprint retrospective
 
@@ -115,11 +116,26 @@ This is how our product board looked at the end of the sprint 1
 
 * What ideas do we have? - We want to try to move our idea of a frontend forward, complete the infrastructure integration and continue refining our product.
 
-This is the initial state of the board in the sprint 2
+This is the initial state of the board in sprint 2
 ![imagem](https://github.com/user-attachments/assets/f7c597a0-8886-4da8-acc7-298488a277b8)
 
-This is how our product board looked at the end of the sprint 2
+This is how our product board looked at the end of sprint 2
 ![imagem](https://github.com/user-attachments/assets/3304ffd4-1613-48cd-b177-e6aeb321a20e)
+
+### Sprint 3
+
+* What went well? - We were able to deploy fully to the cloud, including the use of secrets, integration to the global extension frontend. Also made use of the firestore component from cloud.
+
+* What went poorly? - Since the main focus of this sprint was to refine what we already had and make sure it was well deployed, new features were left behind.
+
+* What can we do to improve? - Learn more about extension development and all the required components, as to expedite our overall development.
+
+* What ideas do we have? - Refine the overall frontend and deploy the extension into the VS Code marketplace.
+
+
+This is how our product board looked at the end of sprint 3
+![imagem](https://github.com/user-attachments/assets/831a5a90-a2fa-4124-b21e-b9fba5c088b9)
+
 
 
 ## How to contribute
