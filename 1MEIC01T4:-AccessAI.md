@@ -84,7 +84,11 @@ During this sprint, we were able to start integrating the extension on the main 
 
 On the next sprint, we expect to maintain the positive practises that helped the team until now, and complete the tasks left from this sprint. We will be completing and refining what we already have focusing, prioritizing the quality of the product instead of the quantity of fetaures.
 
+## Sprint 3 Retrospective
 
+During this sprint, we were able to complete and refine what we had planned for this spint. We integrated the extension on my and implemneted and test the features we thought would be most useful to potential users.
+
+Due to time constraints, the weekly meetings that were done in the last to sprints did not happen, which at first create some communication problems. However, the team was able to overcome those problems in order to assure the progress of the project.
 
 ## Contributions
 
