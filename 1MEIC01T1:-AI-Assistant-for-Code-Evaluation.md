@@ -10,13 +10,12 @@ In the realm of V&V, Pylint, SonarQube, and Codacy are actually a very strong to
 In contrast, our solution, using Gemini's ability to understand the code's logic and intent allows for more intelligent suggestions and potential improvements.
 
 ## Domain Analysis
-![DS_classes](https://github.com/user-attachments/assets/f8bf23ef-8b58-4bc7-9622-df67035d03b0)
+![DS_classes](https://github.com/user-attachments/assets/491074e9-8b98-4976-800c-f271cf1aff17)
 
 [comment]: <> (Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate activity, sequence, etc...)
 
 ## Architecture and design
-
-![DS_Architecture_withBackground](https://github.com/user-attachments/assets/d2c62cc2-7669-40d5-925b-435df7b58ff1)
+![DS_Architecture_withBackground](https://github.com/user-attachments/assets/440bfdde-a34b-4e8b-bc30-c921e205d60c)
 
 
 ## Technologies
@@ -77,7 +76,14 @@ The team still needs to carry out more frequent checks. More meetings need to be
 
 
 ##  Development guide
+To Run:
 
+1. Go to `superheroes/superhero-01-01/backend`
+2. Run `docker compose up`
+3. Go to `avengers/frontend/webapp` 
+4. Run `npm run dev`
+
+In the webpage, add /assistants/superhero-01-01 to the link to open the assistant
 ## How to use
 ### Example Usage With an External Call For Code Evaluation 
 #### Simple Code Input
