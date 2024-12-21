@@ -68,7 +68,7 @@ The main ai4sd frontend is written in JS and uses React.js logic to operate. If 
 
 The backend we developed is under "[superheroes/superhero-06-04](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/assistant/patternpartner/superheroes/superhero-06-04)". It contains all the logic that was tested in our own repository, [T06_G04](https://github.com/FEUP-MEIC-DS-2024-25/T06_G04) (see [Sprint 3: Retrospective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-3---sprint-retrospective) for details why it's like this instead of testing in main), and it uses Next.js to operate.
 
-Our assistant uses Gemini API to make the user be able to have the logs they inserted to be sent to an LLM, that will together with our code break it down into some chunks and perform the analysis regarding software architectural patterns, delivering to the user the final results without the need of taking time into doing prompt engineering.
+Our assistant uses Gemini API, allowing the logs inserted by the user to be sent to an LLM. It, together with our code, breaks it down into smaller chunks and perform the analysis regarding software architectural patterns, delivering to the user the final results without the need of taking time into doing prompt engineering.
 
 Commenting how the functions work in the code was also a focus and successfully achieved, improving the readability of the whole code and allowing for future maintenance to be more straightforward. There was also concern about styling (such as proper spacing and line breaks) and naming functions and variables in a way that would make it easier to understand the logic implemented.
 
