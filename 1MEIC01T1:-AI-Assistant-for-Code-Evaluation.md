@@ -88,8 +88,10 @@ The team still needs to carry out more frequent checks. More meetings need to be
 
 
 ##  Development guide
-To Run:
+- All code regarding the backend must be created inside of `superhero-01-01/backend`
+- All code regarding the frontend must be created in `avengers/frontend/assistants/superhero-01-01`
 
+To Run:
 1. Go to `superheroes/superhero-01-01/backend`
 2. Run `docker compose up`
 3. Go to `avengers/frontend/webapp` 
