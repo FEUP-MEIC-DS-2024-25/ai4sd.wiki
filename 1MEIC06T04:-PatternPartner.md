@@ -285,12 +285,12 @@ This is organized in a list format, with the following scale of satisfaction:
 1. What did we do well?
 * Daniel – In this last sprint we tried to deploy what we had in the cloud, as well as refine the assistant itself. The first point was not properly achieved since the team has a severe shortage of members, and despite having good internal communication we tried to reach out to other colleagues for help but got no success. Regarding the refinement, there was progress but not as much as we wanted to. Overall things could have gone better, but I think it was not too bad.
 
-* Rui – ?
+* Rui – In this third and last sprint we focused mainly on the key features and general optimization of the assistant. Fortunately, we implemented almost every feature we planned eventhough the assistant was not deployed succesfully. Overall, DS was a great opportunity to learn different tools and interact with new colleagues. 
 ---
 2. What could we have done better?
 * Daniel – While we did have good internal communication, we tried but failed to reach out to other colleagues for help. Despite that, I failed to bring our complications to our APO sooner, which made our assistant not be integrated in the cloud, which was an important part of the project.
 
-* Rui – ?
+* Rui – Honestly we could have avoided some major issues regarding the group and the product itself by communicating a lot more with other teams and members of this course. Despite being a smaller group compared to the others, we had the potential to achieve a better product. 
 
 # Sprint 3 - Happiness Meters
 This is organized in a list format, with the following scale of satisfaction:
@@ -306,6 +306,6 @@ This is organized in a list format, with the following scale of satisfaction:
 * Rui - 4
 ---
 2. Rui evaluating:
-* Daniel - ?
-* Rui - ?
+* Daniel - 4
+* Rui - 4
 ---
