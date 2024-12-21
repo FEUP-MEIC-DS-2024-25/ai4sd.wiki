@@ -99,6 +99,8 @@ The development team is manually testing the product to try to find and fix any 
 
 Our assistant is available in the shared repository, so you can look for our tool: `TwisterAI` there. Another way to run the project is by cloning the repository [T07_G05](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05) and following the instructions in the README. You can also run and test each individual component by opening each directory and following the instructions in its README.
 
+You can see a short demo of what our product does here: [demo](https://github.com/FEUP-MEIC-DS-2024-25/T07_G05/blob/main/multimidia/ds_mini_demo.webm)
+
 ## How to contribute
 
 Firstly, you should have knowledge about testing on the language you want to contribute to. Then, if you want to contribute, clone the repository, create a branch containing commits with clear messages and create a pull request. For any further information, feel free to contact our Scrum Master, [Ema Martins](https://github.com/ema-12-martins).
