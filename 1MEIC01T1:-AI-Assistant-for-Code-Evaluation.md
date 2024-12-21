@@ -82,8 +82,7 @@ To Run:
 2. Run `docker compose up`
 3. Go to `avengers/frontend/webapp` 
 4. Run `npm run dev`
-
-In the webpage, add /assistants/superhero-01-01 to the link to open the assistant
+5. In the webpage, add `/assistants/superhero-01-01` to the link to open the assistant
 ## How to use
 ### Example Usage With an External Call For Code Evaluation 
 #### Simple Code Input
