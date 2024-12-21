@@ -120,8 +120,8 @@ Additional Tips
 Link to the factsheets of each team and of each team-member:
 Team 4
 * [Daniel Nunes](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/daniel_nunes.md) (PO)
-* [Henrique Caridade](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/henrique_caridade.md) (SM)
-* [Pedro Pinto](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/pedro_pinto.md)
+* ~~[Henrique Caridade](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/henrique_caridade.md) (SM)~~
+* ~~[Pedro Pinto](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/pedro_pinto.md)~~
 * [Rui Martins](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/rui_martins.md)
 
 # Sprint 1 - Backlog Items
