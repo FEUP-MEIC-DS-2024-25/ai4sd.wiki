@@ -46,7 +46,7 @@ All teams will collaborate to co-architect, design, build, deploy and operate th
   * [1MEIC08T3: ModifAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T03:-ModifAI)
   * [1MEIC08T4: reFactorX](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC08T4:-reFactorX)
 * AI for Verification & Validation. Supervised by Mateus Silva. Classes 1MEIC01 and 1MEIC07.
-  * [1MEIC01T1: AI Assistant for Code Evaluation](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1:-AI-Assistant-for-Code-Evaluation)
+  * [1MEIC01T1: Refactor Rocket](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T1:-Refactor-Rocket)
   * [1MEIC01T2: TOOP AI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T2:-TOOP-AI)
   * [1MEIC01T4: AccessAI](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC01T4:-AccessAI)
   * [2Test](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/2Test)
