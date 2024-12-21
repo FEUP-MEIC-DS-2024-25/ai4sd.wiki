@@ -125,10 +125,10 @@ As stated before in the **Running the Code** section of this wiki, the code can 
 At this point of the semester the project should be done. The team was working on merging their work with teams 3 and 5 in class 7 for "Project Madame Web", so if someone thinks their product would fit well with this collaboration, they could try to merge these with their assistant if they wished. There aren't many rules to follow or requirements imposed, as long as it contributes to the overall goal of improving the experience of unit/mutation testing.
 
 # Contributions
-[Team 2](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
+[Team 2](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02)
 - [Ahamd Imran](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
-- [António Matos](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md) (PO)
-- [Anu Atolagbe](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
-- [Luís Tavares](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md)
-- [Pedro Paixão](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/factsheets/john_doe.md) (SM)
+- [António Matos](https://github.com/AntonioMatosGitHub) (PO)
+- [Anu Atolagbe](https://github.com/aimrangithub)
+- [Luís Tavares](https://github.com/lulvz)
+- [Pedro Paixão](https://github.com/Pjoca) (SM)
 
