@@ -272,7 +272,10 @@ This is organized in a list format, with the following scale of satisfaction:
 ![Backlog_sprint3_start_print02](https://github.com/user-attachments/assets/7fc22ddb-1b05-4d0d-ac69-b267a3900509)
 
 # Sprint 3 - Backlog Items (end of sprint)
-**TBD**
+
+![Backlog_sprint3_end_print01](https://github.com/user-attachments/assets/4a23bfef-d2e1-4fd1-8161-7913a32b18e3)
+![Backlog_sprint3_end_print02](https://github.com/user-attachments/assets/c7f74358-170b-413a-bd30-13c44cd9f23d)
+![Backlog_sprint3_end_print03](https://github.com/user-attachments/assets/5bdf6313-4c3a-428a-98f4-6b63fd28c8e1)
 
 # Sprint 3 - Sprint Retrospective
 
