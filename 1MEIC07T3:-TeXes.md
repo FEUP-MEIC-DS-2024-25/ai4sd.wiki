@@ -96,6 +96,7 @@ During this sprint, we achieved several important milestones. We successfully im
 
 Things that went well:
 * Dispite the difficulty on the implementation of the scecrets we worked well as a team to resolve it and we found the better way due to the limitation of time to implement it
+* In this sprint we faced the challenge of working with several new aspects of the infrastructure but successfully implemented all necessary solutions
 
 Things that went worng:
 * We had some dificulties in the implementation of the gcloud secret versions 
