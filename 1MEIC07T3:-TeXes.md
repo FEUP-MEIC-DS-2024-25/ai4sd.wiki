@@ -98,7 +98,6 @@ Things that went well:
 
 
 Things that went worng:
-
 * We had some dificulties in the implementation of the gcloud secret versions 
 * Also the communication between teams is always a challange with the coordination between everyone and could be better
 
