@@ -99,6 +99,27 @@ With most of the Avengers integration completed, the work for Sprint 3 should be
 ### Where can the work be seen?
 A video demonstrating the current product can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint2_demo.mp4).
 
+# Retrospective for Sprint 3
+This sprint was marked by the deployment of the GCP Cloud Build and a lot of bux fixing for the web app.
+
+### Merging with other teams
+Due to a lot of technical difficulties with the overall infrastructure, the merger of teams 7.2, 7.3 and 7.5 was not possible to be done before the end of the final sprint.
+
+### What went right?
+The app is fully working as expected in the cloud built of AI4SD.
+
+### What went wrong?
+In order to deliver UTA on time, some planned quality of life features had to be scrapped.
+
+### What plans does the team have for improving?
+If the team were to keep working on this project, the scrapped features would definitely be added. This would include the ability to specifically choose which tests are saved to the computer, multiple chat tabs and of course, the merger with the other "Madame Web" assistants.
+
+### Where can the work be seen?
+The current state of UTA can be observed in the GIF below:
+![Final Demo](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/final_uta.gif)
+To see this demo with a better image quality, there's a video that can be found [here](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/sprint3_demo.mp4).
+
+
 As stated before in the **Running the Code** section of this wiki, the code can also be executed through the main branch of AI4SD.
 
 # How to contribute
