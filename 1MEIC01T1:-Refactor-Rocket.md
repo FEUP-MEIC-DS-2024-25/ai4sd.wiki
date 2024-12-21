@@ -1,7 +1,7 @@
 
 ## Vision
 
-The “AI Assistant for Code Evaluation” provides a powerful tool that uses AI to automatically evaluate code with regard to established standards, providing feedback in practice to developers. By analyzing the code, the assistant can detect conformity to widely accepted coding guidelines. It would help developers not only to improve code quality, but also to simplify the review process, ensuring consistency, reducing human error and speeding up delivery. Such AI-driven assessment promotes high standards, improves maintainability and increases software assurance in a wide range of domains.
+The “Refactor Rocket” provides a powerful tool that uses AI to automatically evaluate code with regard to established standards, providing feedback in practice to developers. By analyzing the code, the assistant can detect conformity to widely accepted coding guidelines. It would help developers not only to improve code quality, but also to simplify the review process, ensuring consistency, reducing human error and speeding up delivery. Such AI-driven assessment promotes high standards, improves maintainability and increases software assurance in a wide range of domains.
 
 ## Research
 
@@ -117,8 +117,8 @@ To Run:
 ## Contributions
 
  * [Team 1](factsheets/team1.md)
-   * [Daniel Edim](factsheets/daniel_edim.md)
-   * [Diogo Alves](factsheets/diogo_alves.md)
-   * [João Malva](factsheets/joao_malva.md) (PO)
-   * [Marcos Costa](factsheets/marcos_costa.md)
-   * [Tomás Ramos](factsheets/tomas_ramos.md) (SM)
+   * [Daniel Edim](https://github.com/danedyy)
+   * [Diogo Alves](https://github.com/DiogoAlves03)
+   * [João Malva](https://github.com/Malva2312/) (PO)
+   * [Marcos Costa](https://github.com/MarcosCosta2022)
+   * [Tomás Ramos](https://github.com/[TomasdosBeefs](https://github.com/TomasdosBeefs)) (SM)
