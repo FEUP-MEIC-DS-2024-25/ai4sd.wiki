@@ -59,7 +59,8 @@ Below is the Figma prototype done during Sprint 0, which aims to illustrate how 
 ## Chatting (Prototype)
 ![Chatting](https://github.com/FEUP-MEIC-DS-2024-25/T07_G02/blob/main/media/prot3.gif)
 ## Running the code
-The following are the necessary commands to run the program.
+### 1st Option
+Follow these steps on your terminal:
 - Firstly, to run the backend, it's necessary to access superheroes/superhero-07-02 and execute
 ```
 docker-compose up -d 
@@ -69,6 +70,9 @@ docker-compose up -d
 docker-compose up -d 
 ```
 - Finally, to access the page in the browser, the user just needs to access http://localhost:3000/assistants/uta
+2nd Option
+Just click this link: http://104.155.4.93/assistants/uta
+
 
 # Retrospective for Sprint 0
 During Sprint 0, most of the product's concept was concieved and a lot of brainstorming was done. Most of the work consisted on laying the groundwork for things to come, so the initial prototype came out in a very basic state, where users copy pasted some code, and then the AI would respond with the bare text for the unit tests.
