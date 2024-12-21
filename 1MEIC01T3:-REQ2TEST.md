@@ -110,7 +110,7 @@ We should improve our sprint planning, as for this sprint we had many incomplete
 ## Sprint 3 - Retrospective
 
 what went well?
-We were finally able to get everything working on the cloud, which was the main thing planned for this sprint. We also did something else for the collective effort: we did the employment of the AI4SD Avengers so we were able to contribute for it to be now live and operational!
+We were finally able to get everything working on the cloud, which was the main thing planned for this sprint. We also did something else for the collective effort: we were responsible for the deployment of the AI4SD Avengers, contributing for it to be now live and operational!
 
 What didn't go well?
 Initially we thought we would be able to implement authentication related features in our tool, but unfortunately there was not enought time to do that, as getting everything working on the cloud took a lot longer than we expected.
