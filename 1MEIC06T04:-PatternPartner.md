@@ -8,7 +8,6 @@ The goal of our AI assistant, named PatternPartner, is to analyze logs from runn
 * [Technologies](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#technologies)
 * [Development Guide](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#development-guide)
 * [How to Use](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#how-to-use)
-* [How to Contribute](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#how-to-contribute)
 * [Contributions](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#contributions)
 * [Sprint 1 - Backlog Items](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-1---backlog-items)
 * [Sprint 1 - Sprint Retrospective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-1---sprint-retrospective)
@@ -17,6 +16,9 @@ The goal of our AI assistant, named PatternPartner, is to analyze logs from runn
 * [Sprint 2 - Sprint Retrospective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-2---sprint-retrospective)
 * [Sprint 2 - Happiness Meters](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-2---happiness-meters)
 * [Sprint 3 - Backlog Items (beggining of sprint)](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-3---backlog-items-beggining-of-sprint)
+* [Sprint 3 - Backlog Items (end of sprint)](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-3---backlog-items-end-of-sprint)
+* [Sprint 3 - Sprint Retrospective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-3---sprint-retrospective)
+* [Sprint 3 - Happiness Meters](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-3---happiness-meters)
 
 # Vision
 
@@ -62,14 +64,18 @@ This prototype made it possible to see the need for automation and user-friendly
 
 # Development guide
 
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
-Describe coding conventions and other guidelines adopted by the team(s).
+The main ai4sd frontend is written in JS and uses React.js logic to operate. If you follow the "[assistant/patternpartner](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/assistant/patternpartner)" branch, under "[avengers/frontend/webapp/src/app](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/assistant/patternpartner/avengers/frontend/webapp/src/app)" there are all the main shared components and styling that make it work. Inside that, under "[assistants/patternpartner](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/assistant/patternpartner/avengers/frontend/webapp/src/app/assistants/patternpartner)" there is the content of our frontend logic implementations, together with a [README file](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/assistant/patternpartner/avengers/frontend/webapp/src/app/assistants/patternpartner#readme) that has simple instructions on how to test the frontend in separate. The connection to the backend is not implemented since the cloud integration of our assistant was not achieved (see [Sprint 3: Retrospective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-3---sprint-retrospective)).
+
+The backend we developed is under "[superheroes/superhero-06-04](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/assistant/patternpartner/superheroes/superhero-06-04)". It contains all the logic that was tested in our own repository, [T06_G04](https://github.com/FEUP-MEIC-DS-2024-25/T06_G04) (see [Sprint 3: Retrospective](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/wiki/1MEIC06T04:-PatternPartner#sprint-3---sprint-retrospective) for details why it's like this instead of testing in main), and it uses Next.js to operate.
+
+Our assistant uses Gemini API to make the user be able to have the logs they inserted to be sent to an LLM, that will together with our code break it down into some chunks and perform the analysis regarding software architectural patterns, delivering to the user the final results without the need of taking time into doing prompt engineering.
+
+Commenting how the functions work in the code was also a focus and successfully achieved, improving the readability of the whole code and allowing for future maintenance to be more straightforward. There was also concern about styling (such as proper spacing and line breaks) and naming functions and variables in a way that would make it easier to understand the logic implemented.
 
 ### Tools:
 Node.js and React are the foundation of this project. 
 
-* Node.js is a well-stablished open-source software that is recognized for its asynchronous architecture and for being event driven. By being single-thread, Node.js only uses one thread that is responsible for executing the JavaScript code. Everything related to the backend will be developed using Node.js
+* Node.js is a well-stablished open-source software that is recognized for its asynchronous architecture and for being event driven. By being single-thread, Node.js only uses one thread that is responsible for executing the JavaScript code. Everything related to the backend will be developed using Node.js.
 
 * The frontend will be supported by React, a free and open-source JavaScript library for building user interfaces.
 
@@ -109,11 +115,6 @@ Step 5: Interpret Results and Plan Next Steps
 Additional Tips
 * Iterate: Regularly run PatternPartner as your system evolves to maintain a current understanding of your architectural patterns.
 * Explore Different Logs: Upload logs from various sources to gain a comprehensive view of your system’s architecture.
-
-
-# How to contribute
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment.
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool. **[TBD]**
 
 # Contributions
 Link to the factsheets of each team and of each team-member:
