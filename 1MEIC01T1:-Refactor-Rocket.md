@@ -85,6 +85,7 @@ The team still needs to carry out more frequent checks. More meetings need to be
 #### What ideas do we have?
 
 #### Scrum Board
+![DS_sprint3_end](https://github.com/user-attachments/assets/76579ee0-9162-4c4d-8af0-c989e13ba27a)
 
 
 ##  Development guide
@@ -114,7 +115,7 @@ To Run:
 
 ## Contributions
 
- * [Team 1](factsheets/team1.md)
+ * [Team 1]()
    * [Daniel Edim](https://github.com/danedyy)
    * [Diogo Alves](https://github.com/DiogoAlves03)
    * [João Malva](https://github.com/Malva2312/) (PO)
