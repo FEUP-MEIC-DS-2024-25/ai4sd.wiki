@@ -1,11 +1,13 @@
-Go to:
-1. []
-[]
-[]
-[]
-[]
-[]
-[]
+Index:
+1. [Vision](#Vision)
+2. [Research](#Research)
+3. [Domain Analysis](#Domain-Analysis)
+4. [Architecture and design](#Architecture-and-design)
+5. [Technologies](#Technologies)
+6. [Sprint Retrospective](#Sprint-Retrospective)
+7. [Development guide](#Development-guide)
+8. [How to use](#How-to-use)
+9. [Contributions](#Contributions)
 
 ## Vision
 
@@ -106,6 +108,7 @@ To Run:
 3. Go to `avengers/frontend/webapp` 
 4. Run `npm run dev`
 5. In the webpage, add `/assistants/superhero-01-01` to the link to open the assistant
+
 ## How to use
 ### Example Usage Of the assistant
 ![HowToUse-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/8f4b3a3e-30dd-4349-b2c2-fd04b752958b)
