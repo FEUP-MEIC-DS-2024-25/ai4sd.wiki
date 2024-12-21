@@ -95,12 +95,12 @@ During this sprint, we achieved several important milestones. We successfully im
 ## Sprint 3 Retrospective
 
 Things that went well:
-* Dispite the difficulty on the implementation of the scecrets we worked well as a team to resolve it and we found the better way due to the limitation of time to implement it
-* In this sprint we faced the challenge of working with several new aspects of the infrastructure but successfully implemented all necessary solutions
+* Dispite the difficulty on the implementation of the scecrets we worked well as a team to resolve it and we found the better way due to the limitation of time to implement it.
+* In this sprint we faced the challenge of working with several new aspects of the infrastructure but successfully implemented all necessary solutions.
 
 Things that went worng:
-* We had some dificulties in the implementation of the gcloud secret versions 
-* Also the communication between teams is always a challange with the coordination between everyone and could be better
+* We had some dificulties in the implementation of the gcloud secret versions.
+* Also the communication between teams is always a challange with the coordination between everyone and could be better.
 
 Conclusion:
 * Dispite these hurdles, we think that we achieved a good final outcome and we grew up as a team during the semester. 
