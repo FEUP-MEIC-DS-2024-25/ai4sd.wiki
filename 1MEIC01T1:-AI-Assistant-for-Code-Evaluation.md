@@ -77,8 +77,7 @@ The team still needs to carry out more frequent checks. More meetings need to be
 
 
 ##  Development guide
-## Security concerns
-## Quality assurance
+
 ## How to use
 ### Example Usage With an External Call For Code Evaluation 
 #### Simple Code Input
