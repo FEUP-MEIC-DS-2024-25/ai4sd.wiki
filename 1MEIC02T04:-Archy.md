@@ -73,11 +73,14 @@ The structure of the backend is described below:
 
 No specific coding conventions are followed
 
-## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+## Security Concerns
 
-## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+### Key Management and Secrets Handling:
+Managing secrets securely is a critical part of ensuring the safety and reliability of Archy. Below are the identified risks and the measures taken to mitigate them:
+
+**Use of Secrets:**
+- Risk: Sensitive secrets, such as API keys for AI tools (e.g., Gemini) and Firestore/Cloud credentials, could be exposed if not properly secured. This exposure could lead to unauthorized access, data breaches, or service disruptions.
+- Mitigation_ Environment Variables: Store keys and secrets in environment variables instead of hardcoding them into the codebase.
 
 ## How to use
 
@@ -142,7 +145,7 @@ New developers looking to contribute to the project should consider the followin
 **Setup the Development Environment**:
 - Clone the repository.
 - Install dependencies for both frontend and backend as described under their respective sections.
-- For frontend, compile the VS Code extension by running npm i followed by npm run compile inside the frontend/ directory. Launch the extension in a development host environment via the VS Code Extension Development Host.
+- For frontend, compile the VS Code extension by running ```npm i``` followed by ```npm run compile`` inside the frontend/ directory. Launch the extension in a development host environment via the VS Code Extension Development Host.
 
 **Understand the Code Structure:**
 - Familiarize yourself with the structure of both the frontend and backend.
