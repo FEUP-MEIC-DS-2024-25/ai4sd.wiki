@@ -142,20 +142,20 @@ This is how our product board looked at the end of sprint 3
 
 New developers looking to contribute to the project should consider the following steps:
 
-**Setup the Development Environment**:
+**1. Setup the Development Environment**:
 - Clone the repository.
 - Install dependencies for both frontend and backend as described under their respective sections.
 - For frontend, compile the VS Code extension by running ```npm i``` followed by ```npm run compile`` inside the frontend/ directory. Launch the extension in a development host environment via the VS Code Extension Development Host.
 
-**Understand the Code Structure:**
+**2. Understand the Code Structure:**
 - Familiarize yourself with the structure of both the frontend and backend.
 - Review key files such as frontend/src/extension.ts for frontend activation logic and backend/app.js for backend API paths.
 
-**Testing and Debugging:**
+**3. Testing and Debugging:**
 - Use webview developer tools for frontend debugging.
 - Test backend endpoints locally using the Dockerized environment (docker compose up).
 
-**Pull Request:**
+**4. Pull Request:**
 - Create a feature branch for your changes.
 - Submit a pull request (PR) with an explanation of your changes and reference the relevant issue.
 
