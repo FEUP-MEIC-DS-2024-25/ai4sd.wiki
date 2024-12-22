@@ -338,5 +338,43 @@ Eva :
 ### Final Scrum Board
 ![s3_final_backlog_3](https://github.com/user-attachments/assets/d6314d6e-0673-428e-b965-eecfa6377ba4)
 
+### Sprint Retrospective
+1. What Went Well? 🎉
+
+2. What Didn’t Go Well? ❌
+
+3. What Can We Improve? 🚀
+
+### Happiness Meters (😔 -> 😐 -> 😁)
+David:
+- Eva - 
+- Sofia - 
+- Tomás - 
+- Manuel - 
+
+Manuel:
+- Eva - 
+- Sofia - 
+- Tomás - 
+- David - 
+
+Sofia:
+- Eva - 
+- Manuel - 
+- Tomás - 
+- David - 
+
+Tomás:
+- Eva - 
+- Manuel - 
+- Sofia - 
+- David - 
+
+Eva :
+- David- 
+- Manuel - 
+- Sofia - 
+- Tomás - 
+
 ## Diagram Detective Public Link:
 * superhero-06-02: [http://104.155.4.93/assistants/diagramDetective](http://104.155.4.93/assistants/diagramDetective)
