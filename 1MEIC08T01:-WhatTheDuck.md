@@ -9,7 +9,7 @@
 
 Have you ever felt the urge to get an answer back from your Rubber Duck after you shower him with all your questions and thoughts? Well, now, thanks to **WhatTheDuck**, you can!
 
-It will lend you the friendly wing you need when your Java code is in desperate need of refactoring. By preserving functionality and adhering to coding conventions, **WhatTheDuck** promises a revolutionary way of refactoring with AI integration.
+It will lend you the friendly wing you need when your code is in desperate need of refactoring. By preserving functionality and adhering to coding conventions, **WhatTheDuck** promises a revolutionary way of refactoring with AI integration.
 
 Our main goals can be summarized in three simple statements:
  - Improve the overall readability of the code
@@ -118,11 +118,11 @@ For now, we have yet to identify any security vulnerabilities as the development
 
 ## Quality assurance
 
-As we are still in the early stages of development, we have yet to do any tests to our system. Nevertheless, every pull request is reviewed by someone else besides the code developer, which represents an extra layer of quality assurance during the development process.
+Every pull request is reviewed by two team members (other than the code developer), which represents an extra layer of quality assurance during the development process. Moreover, and although we did not build formal tests, our application was extensively tested during the development process.
 
 ## How to use
 
-Our plugin is currently available under the Extensions tab of VSCode. Simply search for **WhatTheDuck** and fill free to install it!
+Our plugin is currently available under the Extensions tab of VSCode. Simply search for **WhatTheDuck** and feel free to install it!
 
 Following the installation, you will need to open the file containing the code you wish to refactor. After selecting that portion of code, you can choose one of the refactoring options available and let **WhatTheDuck** do its magic ✨
 
@@ -264,11 +264,11 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
 ##### Retrospectives
 
  * What went well
-    * 
+    * We managed to fulfil all the US
   * What went wrong
-    * 
+    * Besides the "secret's issue" we believe that nothing went particularly wrong during this sprint
   * What is still a problem
-    * 
+    * There are no problems to solve anytime in the future
 
 #### Team 8.3.
 
