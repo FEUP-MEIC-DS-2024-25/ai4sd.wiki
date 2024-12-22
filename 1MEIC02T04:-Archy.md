@@ -161,7 +161,7 @@ New developers looking to contribute to the project should consider the followin
 
 
 
-## Archy link:
+## Archy Public Link:
 - **superhero-0X-0Y**: https://superhero-02-04-150699885662.europe-west1.run.app/query
 
 ## Contributions
