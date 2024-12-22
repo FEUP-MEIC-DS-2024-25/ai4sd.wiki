@@ -210,11 +210,10 @@ Similar to Sprint 1 and 2, an issue that continued to impact the team negatively
 
 #### "What can we do to improve?"
 
-For future work, we should focus on defining a better communication flow within teams, as it prevents repeated work and conflicting ideas.
 
 #### "What ideas do we have?"
 
-We have the idea of, off the semester, developing further the stranger and maybe a little focus on enhancing some components, as a investigation approach.
+We have the idea of creating a "Focus Day" where all the team members gather together to work on the project, where all the "desired" work for the week should be done within that "desired time", and only go over that time if things get very critical.
 
 #### Scrum Board
 
