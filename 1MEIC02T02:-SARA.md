@@ -222,19 +222,19 @@ From our perspective, the team highlighted herself again as proactive in resolvi
 
 #### "What went poorly?"
 
-Similar to Sprint 1 and 2, an issue that continued to impact the team negatively was the development of parallel projects, which took time for the team and did not make it possible to work as much as areas as wanted. Another factor that hindered the team was the dependency some elements had on an issue from a developer of another team, where they have been blocked for a pretty good part of the sprint.
+Similar to Sprint 1 and 2, an issue that continued to impact the team negatively was the development of parallel projects, which took time for the team and did not make it possible to work as much as areas as wanted. Another factor that hindered the team was the dependency some elements had on an issue from a developer of another team, where they had been blocked for a pretty good part of the sprint.
 
 #### "What can we do to improve?"
 
-For the next sprint, the team should focus on improving knowledge sharing with other teams. As a group contributing to common components of the AI4SD system, it is essential to support those who want to collaborate on or integrate with these components, such as Jarvis, for instance.
+For future work, we should focus on defining a bigger communication flow within teams, as it prevents repeated work and conflicting ideas.
 
 #### "What ideas do we have?"
 
-We suggested more meetings across all teams to address the problem of miscommunication mentioned before.
+We have the idea of, off the semester, developing further the stranger and maybe a little focus on enhancing some components, as a investigation approach.
 
 #### Scrum Board
 
-This is our scrum board status at the end of Sprint 2.
+This is our scrum board status at the end of Sprint 3.
 ![imagem](https://github.com/user-attachments/assets/99d06aad-a835-4690-affb-bc7df255abbc)
 
 
