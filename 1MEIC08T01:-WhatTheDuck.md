@@ -282,7 +282,7 @@ Moreover, it is possible to preview **WhatTheDuck**'s changes before applying th
     * **High Efficiency**: Tasks were completed effectively, with most features delivered on time and meeting the expected standards.
     * **Team Collaboration**: The team worked well together, showcasing strong communication and coordination during development.
 - What went wrong
-    * **Integration Delay**: The integration of the extension took longer than what was expected initially, preventing the implementation of one planned feature within the sprint timeline.
+    * **Integration Delay**: The integration of the extension took longer than what was expected initially, preventing the implementation of two planned features within the sprint timeline.
 - What is still a problem
     * **Feature Refinement**: Some features could still be refined to improve usability and performance.
     * **Gemini API Dependency**: Many features rely heavily on the Gemini API, which introduces a risk of bottlenecks or issues if the API does not perform as expected.
