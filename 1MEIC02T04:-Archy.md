@@ -3,12 +3,9 @@ Our tool aims to analyze local data such as commit logs and documentation in sof
 More details about the product should be found here below, including the product vision, market research and domain analysis.
 
 ## Vision
-In modern software development, the need to read the documentation of an unfamiliar project can take a long time, especially in large codebases that often have architectures that could be easier to understand. Critical insights are often spread in various files – text documentation, and commit logs – making it difficult to have a coherent architectural overview. As a result, teams face slow onboarding processes, a lack of insight into structural dependencies, growing technological debt, and a higher chance of mistakes and ineffective teamwork.
+In modern software development, understanding large codebases can be challenging and time-consuming, with critical information spread in various forms of documentation and commit logs. This complexity slows onboarding processes and increases technical debt.
 
-However, there is always a light at the end of the tunnel. In this case, that light is ***Archy*** a powerful VSCode extension that with the click of a button automatically infers architectural patterns by parsing through the project’s documentation and scraped commit logs. This extension is designed to transform how developers and teams understand, explore, and interact with their code’s architecture, making it easier to maintain, and refactor complex projects. 
-
-Archy offers a unique opportunity to tap into the developer tools market with a differentiated, high-value product that directly addresses widespread challenges in the current software development space.
-
+However, there is always a light at the end of the tunnel. In this case, that light is ***Archy***, a powerful VSCode extension that automatically infers architectural patterns by parsing through the project’s documentation and scraped commit logs with the click of a button. Archy empowers developers and teams to navigate and manage complex projects effectively, transforming the way they interact with their code.
 
 
 ## Research
