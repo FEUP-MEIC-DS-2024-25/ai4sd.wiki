@@ -122,14 +122,18 @@ The language chosen for the frontend was **TypeScript**, for multiple reasons:
 
 ## Current State Overview
 
-In Sprint 0 through 2, we implemented a **fully functional transversal program** that not only validated our technology choices but also highlighted potential challenges for the future and the level of effort required to address them, such as the complexities of accessing private GitHub repositories and the effort required for handling authentication and permissions. 
+In Sprint 0 through 3, we implemented a **transversal program** that not only validated our technology choices but also highlighted potential challenges for the future and the level of effort required to address them, such as the complexities of interacting with LLM APIs and the effort required for handling diverse usage cases. 
 
-The project includes options for remote repository analysis and local file analysis. In the first case, SARA **automatically detects** the repository the user has opened in VSCode fetches the **Python files from the remote** main branch, and sends them to the chosen Language Model for analysis. In the latter case, the VSCode workspace files are zipped and sent to SARA's backend. Currently, SARA supports analysis with Gemini or [GroqCloud models](https://console.groq.com/docs/models).
+The project includes options for remote repository analysis and local file analysis. In the first case, SARA **automatically detects** the repository the user has opened in VSCode, fetches the **Python files from the remote** main branch, and sends them to the chosen Language Model for analysis. In the latter case, the VSCode workspace Python files are zipped and sent to SARA's backend. Currently, SARA supports analysis with Gemini or [GroqCloud models](https://console.groq.com/docs/models).
 These functionalities are exposed via an API, which is called by the front end when the user requests it through the **dropdown menu**. After processing, a **temporary markdown file** opens in the workspace, containing relevant code snippets and architectural patterns identified in the analysis. 
 
 ![DEMO.GIF](https://github.com/user-attachments/assets/8fd928f6-6008-48ae-b71e-5d7870781a5e)
 
 The code for our [frontend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/ai4sd-analysers) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/superheroes/superhero-02-02) are available on FEUP-MEIC-DS-2024-25 [AI4SD repository](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd). Within X-Men, SARA is categorized as an `Analyser`.
+
+### Known Issues
+
+Currently, the analysis of remote repositories is not functional, as we are still in the process of integrating SARA with the AI4SD Jarvis service.
 
 ## Security concerns
 
@@ -142,9 +146,9 @@ Firstly, clone the [AI4SD](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd) reposi
 
 The backend is deployed in the `hero-alliance-feup-ds-24-25` Google Cloud project so there are no required actions.
 
-To run the frontend, open the AI4SD project in the folder `/x-men/ai4sd-analysers` in a new VSCode window. Then, run `npm install` and press F5. This will launch a new window where the AI4SD VSCode extension will be active. In this window, open any repository with Python files. Then, press Ctrl+Shift+P, and search for the command `AI4SD: Artificial Intelligence for Software Development`. Select `SARA`, and choose from the dropdown menu if you'd like your local, or remote repo files analyzed, and which model will analyse them. Finally, wait for the results to appear in a markdown file!
+To run the frontend, open the AI4SD project in the folder `/x-men/ai4sd-analysers` in a new VSCode window. Then, run `npm install` and press F5. This will launch a new window where the AI4SD VSCode extension will be active. In this window, open any repository with Python files. Then, press Ctrl+Shift+P, and search for the command `AI4SD Analysers: Analyse Repository`. Select `SARA`, and choose from the dropdown menu if you'd like your local, or remote repo files analyzed (currently not working!), and which model will analyse them. Finally, wait for the results to appear in a markdown file!
 
-If you'd like to try out SARA from the general AI4SD VSCode Extension, open a new window on the `/x-men` folder. Then, navigate to `/x-men/ai4sd-analysers` and run `npm i` followed by `npm run compile`. Then, press F5. A new window will open where the AI4SD Analysers extension is accessible, as well as any other sub-extensions you followed these steps for. Press Ctrl+Shift+P, select Analysers, and follow the above steps!
+If you'd like to try out SARA from the general AI4SD VSCode Extension, open a new window on the `/x-men` folder. Then, navigate to `/x-men/ai4sd-analysers` and run `npm install` followed by `npm run compile`. Then, press F5. A new window will open where the AI4SD Analysers extension is accessible, as well as any other sub-extensions you followed these steps for. Press Ctrl+Shift+P, and follow the above steps!
 
 ## Sprint Retrospective
 
