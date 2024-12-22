@@ -342,6 +342,8 @@ Eva :
 1. What Went Well? 🎉
 
 2. What Didn’t Go Well? ❌
+* We were unable to get our superhero to communicate with Jarvis.
+* The functionality for creating new conversations was not integrated into the global project due to issues with Firestore.
 
 3. What Can We Improve? 🚀
 
