@@ -137,17 +137,32 @@ This is how our product board looked at the end of sprint 3
 
 ## How to contribute
 
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
+New developers looking to contribute to the project should consider the following steps:
 
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
+**Setup the Development Environment**:
+- Clone the repository.
+- Install dependencies for both frontend and backend as described under their respective sections.
+- For frontend, compile the VS Code extension by running npm i followed by npm run compile inside the frontend/ directory. Launch the extension in a development host environment via the VS Code Extension Development Host.
+
+**Understand the Code Structure:**
+- Familiarize yourself with the structure of both the frontend and backend.
+- Review key files such as frontend/src/extension.ts for frontend activation logic and backend/app.js for backend API paths.
+
+**Testing and Debugging:*
+- Use webview developer tools for frontend debugging.
+- Test backend endpoints locally using the Dockerized environment (docker compose up).
+
+**Pull Request:**
+- Create a feature branch for your changes.
+- Submit a pull request (PR) with an explanation of your changes and reference the relevant issue.
 
 ## Contributions
 
 Link to the factsheets of each team and of each team-member. For example:
 
  * [Team 4](factsheets/team4.md)
-   * [Afonso Gouveia Dias](factsheets/john_doe.md) (PO)
-   * [Nelson Teixeira Campos](factsheets/jane_doe.md)
-   * [Óscar Gonçalo Martins Esteves](factsheets/jane_doe.md)
-   * [Pedro Miguel Meruge Esteves](factsheets/jane_doe.md)
-   * [Wallen Marcos Ribeiro](factsheets/richard_doe.md) (SM)
+   * [Afonso Gouveia Dias](https://github.com/Af0ns0836) (PO)
+   * [Nelson Teixeira Campos](https://github.com/NelsonTCampos)
+   * [Óscar Gonçalo Martins Esteves](https://github.com/Vespasiano)
+   * [Pedro Miguel Meruge Esteves](https://github.com/pedromeruge)
+   * [Wallen Marcos Ribeiro](https://github.com/Wallen-Ribeiro) (SM)
