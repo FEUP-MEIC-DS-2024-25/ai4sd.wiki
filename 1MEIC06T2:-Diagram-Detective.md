@@ -353,10 +353,10 @@ David:
 - Manuel - 
 
 Manuel:
-- Eva - 
-- Sofia - 
-- Tomás - 
-- David - 
+- Eva - 😁
+- Sofia - 😁
+- Tomás - 😁
+- David - 😁
 
 Sofia:
 - Eva - 
