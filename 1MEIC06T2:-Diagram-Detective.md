@@ -334,3 +334,6 @@ Eva :
 ### Initial Scrum Board
 ![s3_initial_backlog_1](https://github.com/user-attachments/assets/55ec8544-df22-4985-a8cb-31016a0f73f2)
 ![s3_initial_backlog_2](https://github.com/user-attachments/assets/a85e55bc-075a-49a1-9242-91ad4aa3dd2d)
+
+## Diagram Detective Public Link:
+* superhero-06-02: [http://104.155.4.93/assistants/diagramDetective](http://104.155.4.93/assistants/diagramDetective)
