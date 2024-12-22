@@ -80,7 +80,7 @@ Managing secrets securely is a critical part of ensuring the safety and reliabil
 
 **Use of Secrets:**
 - Risk: Sensitive secrets, such as API keys for AI tools (e.g., Gemini) and Firestore/Cloud credentials, could be exposed if not properly secured. This exposure could lead to unauthorized access, data breaches, or service disruptions.
-- Mitigation_ Environment Variables: Store keys and secrets in environment variables instead of hardcoding them into the codebase.
+- Mitigation: Store keys and secrets in environment variables instead of hardcoding them into the codebase.
 
 ## How to use
 
