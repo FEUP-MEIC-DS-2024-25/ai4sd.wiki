@@ -124,6 +124,10 @@ This section is focused on showing the team's progress based on the teams' Scrum
 
 ![sprint-2-final](https://github.com/user-attachments/assets/4d3a6577-b66d-4c25-a0d0-8f163c98922c)
 
+## Sprint 3
+
+![image](https://github.com/user-attachments/assets/905bd85f-221b-4c36-8444-039c2911aed7)
+
 # Happiness Meter 
 
 Levels (bad to excelent): 🗑 < 🤮 < 🤙 < 👌 < 🥰
