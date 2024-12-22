@@ -93,7 +93,20 @@ In Sprint 0, we developed a system prototype. We created a web page where the us
     <p align="center">Figure 1: Final Backlog in Sprint 2</p>
 </p>
 
+## Sprint 3 Retrospective  
 
+### What Went Well?
+- Good teamwork and collaboration.  
+- Successfully deployed the app to the cloud.  
+
+### What Went Wrong?  
+- Encountered issues with the Firebase database.  
+- Found bugs in the main app during testing.  
+
+<p align="center" id="Backlog-Sprint2">
+    <img src="https://github.com/user-attachments/assets/fee1232d-6b99-4d41-b442-f3adf3b4d599">
+    <p align="center">Figure 2: Final Backlog in Sprint 3</p>
+</p>
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
