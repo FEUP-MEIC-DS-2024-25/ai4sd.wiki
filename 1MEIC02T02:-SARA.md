@@ -129,42 +129,22 @@ These functionalities are exposed via an API, which is called by the front end w
 
 ![DEMO.GIF](https://github.com/user-attachments/assets/8fd928f6-6008-48ae-b71e-5d7870781a5e)
 
-The code for our [AI4SD frontend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/ai4sd-analysers) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) are available on FEUP-MEIC-DS-2024-25 repositories. Within X-Men, SARA is categorized as an `Analyser`.
+The code for our [frontend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/ai4sd-analysers) and [backend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/superheroes/superhero-02-02) are available on FEUP-MEIC-DS-2024-25 [AI4SD repository](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd). Within X-Men, SARA is categorized as an `Analyser`.
 
 ## Security concerns
 
-SARA is integrated with GitHub Apps, requiring users to grant access through their GitHub accounts. Note that SARA will perform actions on the user's repository, but these actions will be done under SARA's name. We made sure to request only the permissions needed for this project, following the principle of least privilege.
+SARA makes use of AI4SD's jarvis-fetcher GitHub App, requiring users to grant access through their GitHub accounts. Note that Jarvis will perform actions on the user's repository, such as adding webhooks and downloading files, but these actions will be done under Jarvis's name. We made sure to request only the permissions needed for this project, following the principle of least privilege.
 
 
 ## How to use
 
-Firstly, install the [SARA GitHub App](https://github.com/apps/ds-sara) on your account. After that, clone both the AI4SD [frontend](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd) and [SARA backend](https://github.com/FEUP-MEIC-DS-2024-25/T02_G02_BackEnd) repositories. 
+Firstly, clone the [AI4SD](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd) repository.
 
-To set up the default configurations, create the following `.env` files:
+The backend is deployed in the `hero-alliance-feup-ds-24-25` Google Cloud project so there are no required actions.
 
-#### Frontend `.env`:
-```
-API_BASE_URL="http://localhost:5432"
-API_ENDPOINT="remote"
-```
+To run the frontend, open the AI4SD project in the folder `/x-men/ai4sd-analysers` in a new VSCode window. Then, run `npm install` and press F5. This will launch a new window where the AI4SD VSCode extension will be active. In this window, open any repository with Python files. Then, press Ctrl+Shift+P, and search for the command `AI4SD: Artificial Intelligence for Software Development`. Select `SARA`, and choose from the dropdown menu if you'd like your local, or remote repo files analyzed, and which model will analyse them. Finally, wait for the results to appear in a markdown file!
 
-#### Backend `.env`:
-```
-KEY_DIR='key'
-FILES_DIR='files'
-PROMPT_DIR='prompt_feedback'
-GITHUB_APP_ID='1031054'
-GITHUB_PRIVATE_KEY_FILENAME='ds-sara.private-key.pem'
-GEMINI_PRIVATE_KEY='XXXXXXXXXXXXX'
-GROQ_PRIVATE_KEY='XXXXXXXXXXXXX'
-
-```
-
-Make sure to **request the GitHub App private key file** (`ds-sara.private-key.pem`) from the developers to properly set the `GITHUB_PRIVATE_KEY_FILENAME` in the backend `.env` file. Additionally, add your **Gemini** and **GroqCloud private keys** to `GEMINI_PRIVATE_KEY` and `GROQ_PRIVATE_KEY`, respectively.
-
-To run the backend, navigate to the backend directory and execute `make run`. 
-
-To run the frontend, open the frontend project in the folder `/x-men/ai4sd-analysers` in a new VSCode window. Then, run `npm install` and press F5. This will launch a new window where the AI4SD VSCode extension will be active. In this window, open any GitHub remote repository with Python files. Then, press Ctrl+Shift+P, and search for the command `AI4SD: Artificial Intelligence for Software Development`. Select `SARA`, and choose from the dropdown menu if you'd like your local, or remote repo files analyzed, and which model will analyse them. Finally, wait for the results to appear in a markdown file!
+If you'd like to try out SARA from the general AI4SD VSCode Extension, open a new window on the `/x-men` folder. Then, navigate to `/x-men/ai4sd-analysers` and run `npm i` followed by `npm run compile`. Then, press F5. A new window will open where the AI4SD Analysers extension is accessible, as well as any other sub-extensions you followed these steps for. Press Ctrl+Shift+P, select Analysers, and follow the above steps!
 
 ## Sprint Retrospective
 
@@ -218,15 +198,15 @@ This is our scrum board status at the end of Sprint 2.
 
 #### "What went well?"
 
-From our perspective, the team highlighted herself again as proactive in resolving problems in the AI4SD system, always available to discuss ideas, and contributing to the progress of AI4SD as a whole, maintaining a good performance. Another area where the team performed well was in fixing some features that were not with the desired performance as well. 
+From our perspective, the team highlighted itself once more as proactive in resolving problems in the AI4SD system, always available to discuss ideas, and contributing to the progress of AI4SD as a whole, maintaining a good performance. Another area where the team performed well was fixing features that did not match the desired performance.
 
 #### "What went poorly?"
 
-Similar to Sprint 1 and 2, an issue that continued to impact the team negatively was the development of parallel projects, which took time for the team and did not make it possible to work as much as areas as wanted. Another factor that hindered the team was the dependency some elements had on an issue from a developer of another team, where they had been blocked for a pretty good part of the sprint.
+Similar to Sprint 1 and 2, an issue that continued to impact the team negatively was the development of parallel projects, which took time for the team and did not make it possible to work as much as areas as wanted. Another factor that hindered the team was the dependency some elements had on an issue from a developer of another team, where they had been blocked for a pretty good part of the sprint. More constant communication would have helped on that matter too.
 
 #### "What can we do to improve?"
 
-For future work, we should focus on defining a bigger communication flow within teams, as it prevents repeated work and conflicting ideas.
+For future work, we should focus on defining a better communication flow within teams, as it prevents repeated work and conflicting ideas.
 
 #### "What ideas do we have?"
 
@@ -238,10 +218,7 @@ This is our scrum board status at the end of Sprint 3.
 ![imagem](https://github.com/user-attachments/assets/99d06aad-a835-4690-affb-bc7df255abbc)
 
 
-
 ## Contributions
-
-Link to the factsheets of each team and of each team member. For example:
 
  * [Team 2](https://github.com/orgs/FEUP-MEIC-DS-2024-25/teams/1meic02t2)
    * [João Fernandes](https://github.com/JocaFerna) (PO)
