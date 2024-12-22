@@ -346,6 +346,9 @@ Eva :
 * The functionality for creating new conversations was not integrated into the global project due to issues with Firestore.
 
 3. What Can We Improve? 🚀
+* Contribute more to the global project by assisting in the development of Jarvis.
+* Conduct more testing on the functionalities implemented in the last sprints.
+* Improve the code, particularly its structure.
 
 4. What ideas do we have? 💡
 * Instead of people needing to know what each superhero does to decide who to direct their request to, we could create a superhero capable of identifying the type of request and forwarding it to the correct superhero.
