@@ -162,11 +162,11 @@ New developers looking to contribute to the project should consider the followin
 
 
 ## Archy Public Link:
-- **superhero-0X-0Y**: https://superhero-02-04-150699885662.europe-west1.run.app/query
+- **superhero-02-04**: https://superhero-02-04-150699885662.europe-west1.run.app/query
 
 ## Contributions
 
-Link to the factsheets of each team and of each team-member. For example:
+Link to the factsheets of each team member's name and GitHub account.
 
  * [Team 4](factsheets/team4.md)
    * [Afonso Gouveia Dias](https://github.com/Af0ns0836) (PO)
