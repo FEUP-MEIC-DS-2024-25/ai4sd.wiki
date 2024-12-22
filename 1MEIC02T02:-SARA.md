@@ -210,6 +210,7 @@ Similar to Sprint 1 and 2, an issue that continued to impact the team negatively
 
 #### "What can we do to improve?"
 
+We gathered and discussed that we should focus on a set of guidelines for PR acceptance. We should take care of more special cases such as: Code Structure, fault tolerance, or even specific situations that fit that PR.
 
 #### "What ideas do we have?"
 
@@ -218,7 +219,7 @@ We have the idea of creating a "Focus Day" where all the team members gather tog
 #### Scrum Board
 
 This is our scrum board status at the end of Sprint 3.
-![imagem](https://github.com/user-attachments/assets/99d06aad-a835-4690-affb-bc7df255abbc)
+![imagem](https://github.com/user-attachments/assets/2a40aff3-7a77-45c2-a045-27a094e50187)
 
 
 ## Contributions
