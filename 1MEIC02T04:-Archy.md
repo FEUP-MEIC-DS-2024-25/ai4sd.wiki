@@ -151,7 +151,7 @@ New developers looking to contribute to the project should consider the followin
 - Familiarize yourself with the structure of both the frontend and backend.
 - Review key files such as frontend/src/extension.ts for frontend activation logic and backend/app.js for backend API paths.
 
-**Testing and Debugging:*
+**Testing and Debugging:**
 - Use webview developer tools for frontend debugging.
 - Test backend endpoints locally using the Dockerized environment (docker compose up).
 
