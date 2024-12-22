@@ -345,6 +345,9 @@ Eva :
 
 3. What Can We Improve? 🚀
 
+4. What ideas do we have? 💡
+* Instead of people needing to know what each superhero does to decide who to direct their request to, we could create a superhero capable of identifying the type of request and forwarding it to the correct superhero.
+
 ### Happiness Meters (😔 -> 😐 -> 😁)
 David:
 - Eva - 
