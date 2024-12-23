@@ -110,7 +110,7 @@ Testing: Even though there are no tests currently implemented, the system is bei
 
 Below is a example of how to use the tool (simple prompt of a User Story and its respective response with the Acceptance Test and Scenarios)
 
-https://github.com/user-attachments/assets/0fc14309-988d-4995-951b-fd58abc561b8
+https://github.com/user-attachments/assets/acaa89df-f2f2-4102-9e9d-24ff84123ea9
 
 ## How to contribute
 
