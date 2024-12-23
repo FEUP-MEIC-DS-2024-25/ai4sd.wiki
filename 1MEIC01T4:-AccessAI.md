@@ -1,4 +1,6 @@
-This project aims to develop an AI-powered assistant designed to ensure that software is accessible, inclusive and user-friendly for individuals with several disabilities. By following the best practices for accessibility and usability, the assistant will guide developers in ensuring that applications meet the needs of users with visual, hearing, motor, and cognitive impairments, among others.
+The **Access AI** project essentially developed an artificial intelligence-based tool for the assessment and improvement of the accessibility, inclusiveness, and usability of software applications. Access AI provides developers with realistic feedback to ensure applications are designed to accommodate users with a variety of disabilities, such as visual, motor, and cognitive disabilities.
+
+Access AI is integrated into development processes to help developers create more user-centric and inclusive software, thanks to the latest artificial intelligence technologies and its adherence to established accessibility standards. It serves as a critical resource for integrating accessibility considerations throughout the software development lifecycle.
 
 ## Vision
 
