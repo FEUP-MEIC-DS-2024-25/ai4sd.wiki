@@ -86,10 +86,6 @@ Each pull request goes under a review by two team members, excluding the origina
 
 ## How to use
 
-Our assistant can evaluate accessibility on html, css and javascripy file. And in order to do so, the files the user wants to evaluate must be in the project folder. All the files in this folder will be evaluate as long as they are html, css or javascript,  as mentioned previously.
-
-After that, to use our assistant, the user must open VScode on the access-ai folder. Then, on the command line, run "cd src/gemini" and "python app.py", then press F5 on the keyboard. This commands will open a new VScode window in which the user must press the CTRL+SHIFT+P keys and search for Access-ai onthe search bar.
-
 After completing the section **Development guide**, the user should have the extension running with the AI assistant fully operational. The following video demonstrates how to use the AccessAI assistant:
 
 https://github.com/user-attachments/assets/90a3dcf8-1ecb-4fb4-b725-a6ca4be0d3fd
