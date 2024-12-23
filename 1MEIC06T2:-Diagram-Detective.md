@@ -340,6 +340,9 @@ Eva :
 
 ### Sprint Retrospective
 1. What Went Well? 🎉
+* We successfully made our superhero fully functional in the cloud, including the correct use of secrets, integration with Firestore, and adding our assistant to the Avengers.
+* We maintained effective communication among team members.
+* We provided support to other groups that were facing challenges with the global project infrastructure.
 
 2. What Didn’t Go Well? ❌
 * We were unable to get our superhero to communicate with Jarvis.
