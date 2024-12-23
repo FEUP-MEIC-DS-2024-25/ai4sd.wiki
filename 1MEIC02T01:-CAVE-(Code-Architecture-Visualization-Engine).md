@@ -121,7 +121,7 @@ From the user's perspective, a web app provides several advantages: it can be ac
 
 In Sprint 0, our team created a prototype to validate the feasibility of automatically generating architectural diagrams from GitHub repositories. This prototype demonstrated the integration between the GenAI model (GPT-4-Turbo), PlantUML, and the Django framework, laying the groundwork for the full application. The prototype confirmed that our chosen architecture and technology stack could meet the project’s requirements, providing a base for expanding the functionality in subsequent sprints.
 
-The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-2024-25/T02_G01/tree/Prototype%5D-Sprint_0)
+The base prototype can be seen in: [Sprint 0](https://github.com/FEUP-MEIC-DS-2024-25/T02_G01/tree/main)
 
 We also explored the use of a vectorial database (chromaDB) to give the LLM some content about architectural patterns (not implemented in the prototype). The initial plan for the project during the development of the prototype, consisted in the following architecture:
 
