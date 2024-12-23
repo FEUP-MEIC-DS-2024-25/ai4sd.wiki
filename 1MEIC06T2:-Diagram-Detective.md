@@ -336,7 +336,8 @@ Eva :
 ![s3_initial_backlog_2](https://github.com/user-attachments/assets/a85e55bc-075a-49a1-9242-91ad4aa3dd2d)
 
 ### Final Scrum Board
-![s3_final_backlog_3](https://github.com/user-attachments/assets/d6314d6e-0673-428e-b965-eecfa6377ba4)
+![s3_final_backlog_3](https://github.com/user-attachments/assets/005def15-a86e-4263-b344-1192bd784b78)
+
 
 ### Sprint Retrospective
 1. What Went Well? 🎉
