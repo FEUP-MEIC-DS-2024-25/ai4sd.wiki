@@ -257,6 +257,65 @@ By the end of Sprint 3, our Scrum Board reflected the following status, as shown
 
 ---
 
+## Development Guide
+
+### Getting Started
+
+#### 1- Clone the Repository:
+- Clone the project using git clone.
+
+#### 2 - Install Dependencies:
+- Run `pip install -r requirements.txt` to install all required libraries.
+
+#### 3 - Run the Server:
+- First ensure Django Framework is installed;
+- Start the server using `python manage.py runserver`
+- Access the application at [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
+
+### Using docker
+```
+make build
+make run
+```
+
+## Security concerns
+
+#### Sensitive Data Protection:
+- <b>Risk:</b> Exposure of credentials or database information.
+- <b>Mitigation:</b> Use environment variables and .env files to secure sensitive data.
+
+## Quality assurance
+
+#### Automated Tests:
+
+- The tests folder includes scripts to validate core functionality, such as chromadb database interactions. 
+
+## How to use
+
+#### Generate Diagrams:
+
+- Visit http://127.0.0.1:8000/create/ to create a diagram.
+- Use <b>/12/</b> to view an existing project with ID 12 (example).
+- Diagram editing <b>(/12/edit/).</b>
+
+#### Admin Panel:
+- Access <b>/admin</b> using the credentials admin/admin (not recommended for production).
+
+#### Generate Context-Rich Responses with RAG:
+- Run python prompt.py to execute an example prompt. The system uses ChromaDB to enrich responses with contextual data.
+
+## How to contribute
+
+#### Set Up the Environment:
+
+- Clone the repository, install dependencies, and configure your environment as described above.
+
+#### Submit a Pull Request:
+
+- Provide clear and concise descriptions in your PR, explaining the changes you’ve made.
+
+---
+
 ## Contributions
 
 - **Team 1**
