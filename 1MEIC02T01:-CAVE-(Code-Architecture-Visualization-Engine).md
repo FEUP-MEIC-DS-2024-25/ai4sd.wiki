@@ -102,8 +102,8 @@ From the user's perspective, a web app provides several advantages: it can be ac
    - **Justification**: As an open-source and widely used tool, PlantUML provides straightforward text-based diagram creation that integrates seamlessly into our workflow, enabling fast and dynamic diagram generation.
 
 4. **Frontend Technologies**:
-   - **Choice**: The frontend technology is currently undefined, as we plan to coordinate with other project groups using the web app to agree on a unified frontend technology. This collaboration will ensure consistency and facilitate easier integration across projects.
-   - **Justification**: Selecting a shared frontend framework across teams will improve compatibility and collaboration, making the overall development process smoother as we integrate different parts of the application.
+   - **Choice**: The frontend technology chosen for this project is React. React was selected in coordination with other project groups using the web app to ensure a unified frontend technology. This decision supports consistency and simplifies integration across projects.
+   - **Justification**: React provides a robust and flexible framework for building user interfaces. Its component-based architecture enhances reusability and maintainability, which will improve collaboration and compatibility across teams as we integrate different parts of the application.
 
 5. **Database (SQLite)**:
    - **Choice**: For now, SQLite is used as the database to store user data, project information, and generated UML code.
