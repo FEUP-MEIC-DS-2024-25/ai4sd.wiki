@@ -125,9 +125,24 @@ This is how the workload of our team is looking like at the beginning of the las
 ![board_sprint3_init_02](https://github.com/user-attachments/assets/1bddf92a-0497-4038-8dc2-276c711c9436)
 >Boards at the beginning of Sprint 3
 
+### Sprint 3 Retrospective
+
+During the Sprint, we decided to catalog each remaining issue with its value (Must, Should, Could, and Would not), so we could easily assess how much work we had to accomplish. The only issues not completed are tagged with "Could" or "Would not".
+
+As we end this sprint, the team agrees that it was the best one as of yet, with communication flowing between members like never before. The work was accomplished and brings value to AI4SD. Another improvement was how well time was managed from the beginning of the sprint, even with other projects at hand.
+
+The team feels that there is still room to improve on following internal milestones, better workload division and time management.
+
+We are excited to see where this project will venture next, and we expect to see great things come from this big team!
+
+![board_sprint3_final](https://github.com/user-attachments/assets/eced2d60-1896-4077-9daf-f499580bd714)
+![board_sprint3_final_02](https://github.com/user-attachments/assets/c5335067-9f6a-491c-bfed-0f0e6baede5a)
+>Boards at the end of Sprint 3
+
+
 ## Happiness Metrics
 
-Here we have a table representing the level of happiness between the team members. The vertical axis has the member evaluating, and the horizontal axis the member who is being evaluated.
+Here we have a table representing the level of happiness between team members in all 3 Sprints. The vertical axis has the member evaluating, and the horizontal axis the member who is being evaluated.
 
 We use 🤠 as the best possible evaluation!
 
