@@ -74,23 +74,25 @@ The second prototype shows an interactive chat box, where developers can ask acc
 Additionally, both prototypes feature a colorblind-friendly palette generator, designed to assist developers in creating accessible color schemes. A developer can specify the number of colors, the type of colorblindness to customize the palette for, and input brand colors. The tool then generates a customized palette that ensures better accessibility for users with color vision deficiencies.
 
 ##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
+Our assistant can evaluate accessibility on html, css and javascripy file. And in order to do so, the files the user wants to evaluate must be in the project folder. All the files in this folder will be evaluate as long as they are html, css or javascript,  as mentioned previously.
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
-
-Describe coding conventions and other guidelines adopted by the team(s).
+After that, to use our assistant, the user must open VScode on the access-ai folder. Then, on the command line, run the docker container "docker compose-up". Once Docker is running, press F5 on the keyboard. This commands will open a new VScode window in which the user must press the CTRL+SHIFT+P keys and search for Access-ai on the search bar.
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
 ## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+Each pull request goes under a review by two team members, excluding the original developer, providing an additional layer of quality control in the development workflow. While formal tests were not created, the application was rigorously tested throughout the development phase so that we could be sure when checking some feature as done. All developers were responsible for testing the application, and the Product Owner (PO) verified that the results met expectations.
 
 ## How to use
 
 Our assistant can evaluate accessibility on html, css and javascripy file. And in order to do so, the files the user wants to evaluate must be in the project folder. All the files in this folder will be evaluate as long as they are html, css or javascript,  as mentioned previously.
 
 After that, to use our assistant, the user must open VScode on the access-ai folder. Then, on the command line, run "cd src/gemini" and "python app.py", then press F5 on the keyboard. This commands will open a new VScode window in which the user must press the CTRL+SHIFT+P keys and search for Access-ai onthe search bar.
+
+After completing the section **Development guide**, the user should have the extension running with the AI assistant fully operational. The following video demonstrates how to use the AccessAI assistant:
+
+https://github.com/user-attachments/assets/90a3dcf8-1ecb-4fb4-b725-a6ca4be0d3fd
 
 ## How to contribute
 
