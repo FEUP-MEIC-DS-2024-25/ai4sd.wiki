@@ -71,6 +71,18 @@ For the next sprint, the team anticipates a larger workload per developer and ai
 This is our board at the start of sprint 3:
 ![Sprint 3 Planning](https://github.com/user-attachments/assets/cee35631-797b-477f-b8dc-4d571939828e)
 
+## Sprint 3 Retrospective
+
+### What Went Well
+
+### What Went Poorly
+
+### What Could Be Improved
+
+This is our board at the end of sprint 3:
+![Sprint 3 Review](https://github.com/user-attachments/assets/d248507d-90e2-4015-8e2a-a2a2fc5bc930)
+
+
 ##  Development guide
 [//]: # (Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.Document any APIs, formats and protocols needed for development but don't forget that public APIs should also be accessible from the "How to use" above. Describe coding conventions and other guidelines adopted by the team.)
 
@@ -106,7 +118,7 @@ If using docker to check API specifications use address `http://localhost:8082`.
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+Using our assistant, FeatureCraft, is straightforward and intuitive. Start by uploading a list of project requirements into the chat interface or a .txt file. You can then engage in a conversation to refine these requirements, providing additional context about business objectives or specific needs. FeatureCraft will analyze the input, prompt engineering behind the scenes, and generate tailored feature suggestions. You can pin, edit, or remove suggestions to adapt them to your project's needs.
 
 
 ## Contributions
