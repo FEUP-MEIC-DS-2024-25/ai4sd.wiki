@@ -96,7 +96,6 @@ When pressing the button of our prototype (with a file selected), if it's the fi
 
 Better illustrated in our README file [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/easycomment)
 
-https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/easycomment
 
 Describe coding conventions and other guidelines adopted by the team(s).
 
