@@ -128,6 +128,26 @@ This section is focused on showing the team's progress based on the teams' Scrum
 
 ![image](https://github.com/user-attachments/assets/905bd85f-221b-4c36-8444-039c2911aed7)
 
+### Retrospective
+
+**What Went Well**
+
+The final product of our project resulted in an easy and well design web app. It seamlessly allows for pattern implementation evaluation in any GitHub repository. We managed to finish most of our main goals.
+
+**What Went Wrong**
+
+The start of this last sprint's work, was a little delayed and this resulted in our team not being able to tackle some problems with would like to.
+
+**What Can We Do To Improve**
+
+Instead of allocating 3 hours to do a task, trying to do it in evenly separated blocks of time can help us starting to work earlier and better predict the actual effort we need to put into our endeavors.
+
+**Future Work**
+
+In order to finish our project's vision, there are two things to be implemented:
+1. Integrate Firestore on production so the already implemented submissions history can be used
+2. Fine tune the answers provided by the LLM
+
 # Happiness Meter 
 
 Levels (bad to excelent): 🗑 < 🤮 < 🤙 < 👌 < 🥰
