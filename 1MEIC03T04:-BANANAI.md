@@ -109,6 +109,10 @@ Like the sprint before, we perfomed all planned user stories except for one, "Im
 
 This sprint organization was similar in which we only started working on user-stories mid-sprint. Communication with the other groups also is minimal as since we are a online team connecting with the other members needs to be by discord. This next sprint we will try communicate with the other groups so we can get up to speed with them. 
 
+Sprint 3 Restrospective
+
+This sprint we worked way better than all sprints before. By planning effectly the user stories to complete we implemented them in a continous way instead of waiting until the end of the sprint to start. We managed to make our product with all the requirements.
+
 ## Contributions
 
 * Team 4
