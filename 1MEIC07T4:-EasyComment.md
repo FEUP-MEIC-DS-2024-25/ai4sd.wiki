@@ -86,16 +86,17 @@ Identify main risks and justify the most important choices to show the soundness
 
 ## Technologies
 
-- For now TypeScript, RAG Gemini, VS Code API 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+-TypeScript, RAG Gemini, VS Code API 
+
+These were to most appropriate tools to make sure our project developed as similar to our vision of it.
 
 ## Prototype Overview
 
 When pressing the button of our prototype (with a file selected), if it's the first time running, it will ask for a natural language which the comments they wish to be, and then our backend will process the request and send back with the documentation of all functions
 
-##  Development guide
+Better illustrated in our README file [here](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/easycomment)
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+https://github.com/FEUP-MEIC-DS-2024-25/ai4sd/tree/main/x-men/easycomment
 
 Describe coding conventions and other guidelines adopted by the team(s).
 
@@ -175,15 +176,19 @@ We are very satisfied with the developed functionalities for the extension, in t
 - Data privacy and confidentiality: Sending code to an external API can expose sensitive information. Code may contain confidential data that must be protected from unhautorized access. To mitigate this problem the user will be allowed to choose which code is sent for comment generation. This reduces the exposure of unnecessary data.
 
 ## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+
+For quality assurance we developed some simple unit tests to make sure functionalities were working and asked other colleagues to use our application to find any bugs/suggestions we might consider helpful.
 
 ## How to use
+In order to use our app you should pull from the repository main branch, and open VS-Code in the X-MEN folder. After that, include our extension 
+in .vscode/launch.json.
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+Run npm i & npm run compile in the ai4sd-helpers folder and easycomment
+f5
 
 ## How to contribute
 
-Will be added when the project is closer to completion
+Our project is currently not taking contributions
 
 ## Contributions
 
