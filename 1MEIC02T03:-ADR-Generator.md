@@ -245,7 +245,7 @@ Assign a dedicated team member or pair to tackle high-priority PBIs to ensure th
 
 - End of sprint 3
 
-
+![image](https://github.com/user-attachments/assets/4997a211-e89c-4eaf-86ed-c682e5b9ffce)
 
 ## How to contribute
 
