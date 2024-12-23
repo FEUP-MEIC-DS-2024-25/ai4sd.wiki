@@ -221,6 +221,30 @@ By the end of Sprint 2, our Scrum Board reflected the following status, as shown
 | :----------:|
 | <img width="1085" alt="Screenshot 2024-12-09 at 11 11 46" src="https://github.com/user-attachments/assets/7b117c02-3f25-471b-a631-c3a33e1f38ff"> |
 
+### Sprint 3
+**What went well?**
+The team successfully achieved one of its main objectives: delivering a functional release of the superhero feature in the AI4SD project.
+
+Additionally, team communication improved significantly as members became more familiar with one another and built trust over time.
+
+As the deadline approached, great effort was made, which played a crucial role in ensuring the project's "successful" delivery.
+
+
+**What went poorly?**
+
+Despite increased communication and the implementation of ideas from Sprint 2—such as holding more frequent daily and weekly check-ins on team members' progress, some members still did not address the work until the final days. This had a significant impact on the distribution of tasks among team members, leaving some overwhelmed while others had lighter workloads. It also resulted in a lot of unresolved bugs in the interface.
+
+Additionally, certain PO objectives were not completed, not due to technical challenges, but rather as a result of poor time management.
+
+**What can we do to improve?**
+Enforce early task prioritization: Ensure that team members start working on assigned tasks earlier in the sprint. This can be encouraged by assigning smaller, measurable goals within the sprint to maintain momentum.
+
+
+**What ideas do we have?**
+Introduce a mid-sprint review to assess progress and address any delays before they snowball into larger issues.
+
+
+---
 
 ## Development Guide
 
