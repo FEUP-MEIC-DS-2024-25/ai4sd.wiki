@@ -225,7 +225,7 @@ By the end of Sprint 2, our Scrum Board reflected the following status, as shown
 
 At the beginning of Sprint 3, as shown in Figure 8, our board was updated to reflect the new priorities and tasks for the sprint.
 
-| *Figure 7: Scrum Board at the beginning of Sprint 2* |
+| *Figure 8: Scrum Board at the beginning of Sprint 3* |
 | :----------:|
 | <img width="1054" alt="Screenshot 2024-12-23 at 00 52 39" src="https://github.com/user-attachments/assets/8131bedd-a6df-4a3a-a2fd-392e0a5cb250" /> |
 
@@ -252,7 +252,7 @@ Introduce a mid-sprint review to assess progress and address any delays before t
 
 By the end of Sprint 3, our Scrum Board reflected the following status, as shown in Figure 9:
 
-| *Figure 9: Scrum Board at the end of Sprint 2* |
+| *Figure 9: Scrum Board at the end of Sprint 3* |
 | :----------:|
 | <img width="1073" alt="Screenshot 2024-12-23 at 00 51 58" src="https://github.com/user-attachments/assets/462a8470-dbd4-499a-ba03-e467d6889dff" /> |
 
