@@ -359,10 +359,10 @@ Eva :
 
 ### Happiness Meters (😔 -> 😐 -> 😁)
 David:
-- Eva - 
-- Sofia - 
-- Tomás - 
-- Manuel - 
+- Eva - 😁
+- Sofia - 😁
+- Tomás - 😁
+- Manuel - 😁
 
 Manuel:
 - Eva - 😁
