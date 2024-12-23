@@ -20,20 +20,55 @@ Such tools found were:
 * MAXQDA - This tool excels in pattern recognition, statistical analysis and visual data representations. Since it lacks the direct use of an AI assistance that allows the automation of the process.
 
 ## Domain Analysis
+With Domain Analysis we aim to provide a clear overview of the project's main concepts and define the structure and behaviour of the final envisioned system. For this purpose we created two graphs:
+
+* Class diagram: define the key entities in the domain and their interaction 
+
+* Sequence diagram: illustrate the behavior and flow of messages between components when a user utilizes the tool. 
+
 ### Class Diagram
+In the class diagram we highlight four core concepts:
+
+* User - entity that interacts with the system
+
+* Prompt - textual input sent to Gemini. Includes initial converted data from different file types (pdf, docx, rtf..) to .txt; also includes user queries to refine Gemini's response, after an initial architectural pattern inference.
+
+* Output - textual response returned from Gemini, after a request.
+
+* Chat - bundle of prompts/outputs created when user interacts with the tool to infer one repository's architecture.
+
+Currently, we don't have the "chat" component concept implemented, since all user requests consist of a single prompt, and a Gemini output, without the ability to refine a response.
+
 ![class_diagram](https://github.com/user-attachments/assets/ed51e52e-7c57-4eb9-91d9-1d16d8c849e3)
 
 ### Sequence Diagram
-![sequence_diagram](https://github.com/user-attachments/assets/e16a3688-d884-4d7d-87c8-be3db474706c)
+In the sequence diagram, we describe 3 message flows that occur in the assistant:
 
-### Activity diagram
-![Activity diagram](https://github.com/user-attachments/assets/2fd3fcbc-d4b7-4258-abe4-c07cb0f18d3e)
+* Steps 1 - 1.3 describe the start-up of the extension. The user opens the assistant, prompting a request to Firestore, in order to build the list of previous requests in the extension UI.
+
+* Steps 2 - 3.3 describe an inference of architectural patterns of a repository. The files present in the locally opened repository in VSCode are sent to the backend, which processes the data before sending it to Gemini. The Gemini output is stored in Firestore, and also returned to the user's frontend. In our idealized assistant, the user also has the ability to refine an output provided by Gemini, and write what he would like changed, which is covered in the loop condition of the diagram.
+
+* Steps 4 - 4.3 describe analyzing a previous request. A specific output id is fetched from Firestore to present in the frontend, covered in the opt condition of the diagram.
+
+![Sequence diagram](https://github.com/user-attachments/assets/237b0d2a-fd6c-40ff-91af-90b3a137842f)
 
 ## Architecture and design
 
-![Architecture and design](https://github.com/user-attachments/assets/2b876c02-cc51-4570-a972-c688d31e5094)
+To create the prototype for sprint 0 as fast as possible, initially, we developed our assistant with the backend logic glued to the VSCode extension user interface, resulting in a monolithic architecture, that should be separated in order to adapt to a microservices format.
 
-To create the prototype as fast as possible, we developed it with the backend logic glued with the VSCode extension user interface. Still, we intend to change it to be separated in order to adapt to a microservices format.
+![Architecture and design old](https://github.com/user-attachments/assets/36d950ee-1086-48b3-8064-86eed7155c55)
+
+After sprint 1, we separated the frontend and backend logic into different components.
+
+After sprint 3, the backend server application communicates with Firestore.
+
+Currently, the implemented architecture corresponds to the envisioned one, adopting the following format:
+- A user interacts with the assistant through the VSCode extension.
+- The VSCode extension communicates with a backend API, making requests and receiving responses.
+- In the backend, the server application communicates with the Gemini API, making requests and receiving responses.
+- In the backend, the server application communicates with the Firestore API, saving and retrieving Gemini outputs.
+
+![Architecture and design new](https://github.com/user-attachments/assets/730b34a6-68ee-45ac-9f2d-d610875f7a72)
 
 ## Technologies
 
