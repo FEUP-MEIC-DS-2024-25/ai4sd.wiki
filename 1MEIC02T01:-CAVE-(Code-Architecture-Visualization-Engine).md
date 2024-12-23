@@ -222,6 +222,13 @@ By the end of Sprint 2, our Scrum Board reflected the following status, as shown
 | <img width="1085" alt="Screenshot 2024-12-09 at 11 11 46" src="https://github.com/user-attachments/assets/7b117c02-3f25-471b-a631-c3a33e1f38ff"> |
 
 ### Sprint 3
+
+At the beginning of Sprint 3, as shown in Figure 8, our board was updated to reflect the new priorities and tasks for the sprint.
+
+| *Figure 7: Scrum Board at the beginning of Sprint 2* |
+| :----------:|
+| <img width="1054" alt="Screenshot 2024-12-23 at 00 52 39" src="https://github.com/user-attachments/assets/8131bedd-a6df-4a3a-a2fd-392e0a5cb250" /> |
+
 **What went well?**
 The team successfully achieved one of its main objectives: delivering a functional release of the superhero feature in the AI4SD project.
 
@@ -243,6 +250,11 @@ Enforce early task prioritization: Ensure that team members start working on ass
 **What ideas do we have?**
 Introduce a mid-sprint review to assess progress and address any delays before they snowball into larger issues.
 
+By the end of Sprint 3, our Scrum Board reflected the following status, as shown in Figure 9:
+
+| *Figure 9: Scrum Board at the end of Sprint 2* |
+| :----------:|
+| <img width="1073" alt="Screenshot 2024-12-23 at 00 51 58" src="https://github.com/user-attachments/assets/462a8470-dbd4-499a-ba03-e467d6889dff" /> |
 
 ---
 
