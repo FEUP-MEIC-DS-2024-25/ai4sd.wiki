@@ -383,10 +383,10 @@ Tomás:
 - David - 😁
 
 Eva :
-- David- 
-- Manuel - 
-- Sofia - 
-- Tomás - 
+- David- 😁
+- Manuel - 😁
+- Sofia - 😁
+- Tomás - 😁
 
 ## Diagram Detective Public Link:
 * superhero-06-02: [http://104.155.4.93/assistants/diagramDetective](http://104.155.4.93/assistants/diagramDetective)
