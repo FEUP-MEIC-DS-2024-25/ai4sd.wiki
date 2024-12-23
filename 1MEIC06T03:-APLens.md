@@ -119,10 +119,37 @@ This section is focused on showing the team's progress based on the teams' Scrum
 ## Sprint 1
 
 ![image](https://github.com/user-attachments/assets/ffc44ebe-ca0f-4005-b42e-ec359e3a9625)
+### Retrospective
+
+**What Went Well**
+
+Everything we planned was implemented. In an early stage we already have a well composed product.
+
+**What Went Wrong**
+
+Even though we managed to successfully achieve our goal in this sprint, it would be undoubtedly better do distribute the workload evenly throughout the sprint. 
+
+**What Can We Do To Improve**
+
+Try to do little tasks more often instead of allocating a lot of time on a specific day.
 
 ## Sprint 2
 
 ![sprint-2-final](https://github.com/user-attachments/assets/4d3a6577-b66d-4c25-a0d0-8f163c98922c)
+
+### Retrospective
+
+**What Went Well**
+
+A lot of work was done in the history of submissions and on the UI and UX of our web-app. The progression of our work was visible.
+
+**What Went Wrong**
+
+There were two tasks we didn't manage to finish. 
+
+**What Can We Do To Improve**
+
+Be more thorough on the work we commit ourselves into.
 
 ## Sprint 3
 
