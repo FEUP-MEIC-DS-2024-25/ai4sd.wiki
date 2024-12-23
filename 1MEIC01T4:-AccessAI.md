@@ -74,9 +74,9 @@ The second prototype shows an interactive chat box, where developers can ask acc
 Additionally, both prototypes feature a colorblind-friendly palette generator, designed to assist developers in creating accessible color schemes. A developer can specify the number of colors, the type of colorblindness to customize the palette for, and input brand colors. The tool then generates a customized palette that ensures better accessibility for users with color vision deficiencies.
 
 ##  Development guide
-Our assistant can evaluate accessibility on html, css and javascripy file. And in order to do so, the files the user wants to evaluate must be in the project folder. All the files in this folder will be evaluate as long as they are html, css or javascript,  as mentioned previously.
+Our assistant can evaluate accessibility in HTML, CSS, and JavaScript files. To perform these evaluations, the files the user wants to evaluate must be placed in the testfile folder. This folder is located within the gemini directory, which is inside the src folder, nested under the project's root directory, access-ai. The full path is: `/access-ai/src/gemini/testfile`. All files within this folder will be evaluated, provided they are in HTML, CSS, or JavaScript formats, as specified earlier.
 
-After that, to use our assistant, the user must open VScode on the src folder inside access-ai folder `/access-ai/src`. Then, on the command line, run the docker container "docker compose-up". Once Docker is running, press F5 on the keyboard. This commands will open a new VScode window in which the user must press the CTRL+SHIFT+P keys and search for Access-ai on the search bar in order to open the chatbox to interact with the AI assistant.
+To use our assistant, the user needs to open VSCode in the src folder located inside the access-ai directory `/access-ai/src`. Next, run the Docker container by executing the command `docker compose up` in the terminal. Once Docker is running, press `F5` to launch a new VSCode window. In this new window, the user needs to press `CTRL + SHIFT + P` to open the command palette, then search for "Access-ai" in the search bar to open the chatbox and start interacting with the AI assistant.
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
