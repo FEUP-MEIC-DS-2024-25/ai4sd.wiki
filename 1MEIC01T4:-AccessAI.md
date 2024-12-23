@@ -100,23 +100,47 @@ Defer technical details to the technical documentation below, which should inclu
 
 ## Sprint 1 Retrospective
 
-The team has kept the habit, started before sprint 1, of having weekly meetings to discuss progress, assign tasks and encourage the discussion of ideas with the group. These meetings always have a fun and informal tone and environment which promotes team building. All of this had supported a productive workflow and a positive team dynamic.
+**What went well?**
 
-During this sprint, we were able to integrate VSCode Gemini and develop a script for prompt testing, however this was not integrated on the main branch. We also started developing some of the features for our accessibility assistant, which are still in review because they were not tested.
+The team has kept the habit, started before sprint 1, of having weekly meetings to discuss progress, assign tasks and encourage the discussion of ideas with the group. These meetings always have a fun and informal tone and environment which promotes team building. All of this had supported a productive workflow and a positive team dynamic. During this sprint, we were able to integrate VSCode Gemini and develop a script for prompt testing.
+
+**What went poorly?**
+
+Even though we were able to integrate VSCode Gemini and develop a script for prompt testing, this was still not integrated on the main branch. 
+
+**What can we do to improve?**
+
+We also started developing some of the features for our accessibility assistant, which are still in review because they were not tested. So, in addition to the integration on the main branch, we intend to continue developing and test features for our acessibility assistant.
  
+**What ideas do we have?**
+
 On the next sprint, we expect to maintain the positive practises that helped the team until now, and complete the tasks left from this sprint (integration on main and feature testing). We also count on advancing in more features development, but only after ensuring everything already started is done and acessing the time we may have left.
 
 ## Sprint 2 Retrospective
 
-The team has kept the habit, started before sprint 1, of having weekly meetings to discuss progress, assign tasks and encourage the discussion of ideas with the group. These meetings always have a fun and informal tone and environment which promotes team building. All of this had supported a productive workflow and a positive team dynamic.
+**What went well?**
 
-During this sprint, we were able to start integrating the extension on the main branch and some features testing. Due to the heavy work load, we did not implement any new features.
+The team has kept the habit, started before sprint 1, of having weekly meetings to discuss progress, assign tasks and encourage the discussion of ideas with the group. These meetings always have a fun and informal tone and environment which promotes team building. All of this had supported a productive workflow and a positive team dynamic. During this sprint, we were able to start integrating the extension on the main branch and some features testing. 
+
+**What went poorly?**
+
+Due to the heavy work load, we did not implement any new features.
+
+**What can we do to improve?**
+
+We can try to improve the organization of each team member's tasks by aligning them with their available time and skills. This approach ensures efficient allocation of resources in order to implement new features.
+
+**What ideas do we have?**
 
 On the next sprint, we expect to maintain the positive practises that helped the team until now, and complete the tasks left from this sprint. We will be completing and refining what we already have focusing, prioritizing the quality of the product instead of the quantity of fetaures.
 
 ## Sprint 3 Retrospective
 
-During this sprint, we were able to complete and refine what we had planned for this spint. We integrated the extension on my and implemneted and test the features we thought would be most useful to potential users.
+**What went well?**
+
+During this sprint, we were able to complete and refine what we had planned for this spint. We integrated the extension on the main branch and implemented and tested the features we thought would be most useful to potential users.
+
+**What went poorly?**
 
 Due to time constraints, the weekly meetings that were done in the last to sprints did not happen, which at first create some communication problems. However, the team was able to overcome those problems in order to assure the progress of the project.
 
