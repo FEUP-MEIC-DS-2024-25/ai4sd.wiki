@@ -144,6 +144,10 @@ During this sprint, we were able to complete and refine what we had planned for 
 
 Due to time constraints, the weekly meetings that were done in the last to sprints did not happen, which at first create some communication problems. However, the team was able to overcome those problems in order to assure the progress of the project.
 
+**Final Scrum Board **
+
+![finalSB](https://github.com/user-attachments/assets/09de254d-de06-4cf8-b3f8-c0ac477274a9)
+
 ## Contributions
 
  * [Team 4](factsheets/team1.md)
