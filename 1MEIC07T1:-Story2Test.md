@@ -124,6 +124,15 @@ After that, create a Pull Request in order to merge your changes to the project 
 
 In this sprint we worked on some features such as conversation history, ability do delete and edit conversations, prompt enchacement, and providing a tutorial on how to use correctly our assistant. We did exactly what we planned for this sprint, so we can say that our objective was achieved. For sprint 2, we will integrate our assistant in the main, along with the other assistants from all the teams.
 
+## Sprint 2 - Retrospective
+
+We were able to integrate our assistant in the main, and along with REQ2TEST assistant, we created 2Test, a merge between both assistants. We wanted to start doing other features, but unfortunately, we lost some time with the integration and merge of our product, as we had to almost do the assistant again.
+
+## Sprint 3 - Retrospective
+
+We had everything working in the cloud, as excpected, and our product is working well, with some more features such as history chat.
+We couldn't implement authentication, as we planned, because the rest took us some time.
+
 ## Contributions
 
  * Team
