@@ -26,10 +26,38 @@ In contrast, our AI assistant for accessibility evaluation offers real-time acce
 ![Architecture diagram (1)](https://github.com/user-attachments/assets/d9d93342-1bd8-4dd6-911d-3735b6543551)
 
 ## Technologies
+When planning the development of the AI-powered accessibility assistant, we identified several core technologies and frameworks that fit the project’s needs. These decisions were made by the development team based on project requirements. Below is an overview of the main technologies and their roles:
 
-When planning the development of the AI-powered accessibility assistant, we identified several core technologies and frameworks that fit the project’s needs. These decisions were made by the development team based on project requirements.
+### **Python**
+*  The backend of the project is built using **Python** with the **Flask** web framework. Flask provides a lightweight and flexible environment for:
+> * Hosting the AI processing logic
+> * Providing API endpoints to handle user requests
+> * Integrating with the Google Generative AI library to process accessibility prompts
+> * Ensuring cross-origin communication with the frontend using Flask-CORS
 
-For this project, we chose TypeScript for its type safety and improved tooling, paired with Node.js as the runtime environment. We’re building the VSCode extension using the VSCode API and managing it with VSCE for easy publishing. Git is used for version control, ensuring smooth collaboration, and Docker helps maintain consistent development environments. Finally, Gemini is used for visual testing to catch any UI issues early.
+### **Google Gemini AI**
+* The project incorporates **Google Gemini AI** as its core artificial intelligence platform to evaluate and generate accessibility reports based on predefined prompts. These prompts are mainly focused on:
+> * **Vision Accessibility**: Addressing needs for users with visual impairments
+> * **Motor Accessibility**: Ensuring usability for individuals with motor limitations
+> * **Usability Accessibility**: Checking for error prevention and user-friendly design
+
+### **Node.js and TypeScript**
+* The project’s frontend, built as a VSCode extension, utilizes:
+> * **Node.js**: Provides the runtime environment for developing and running the extension
+> * **TypeScript**: Used for writing strongly typed code to build a robust extension functionality
+> * **NPM**: Manages dependencies for building and testing the extension
+
+### **VSCode API**
+* The project integrates with Visual Studio Code through its API. The extension uses:
+> * **Webview API**: For creating interactive user interfaces within the VSCode editor
+> * **Command Registration**: To define custom commands, like opening the chatbot panel
+> * **Event Handling**: To respond to user actions and extension events dynamically
+
+### **Docker**
+* The project is containerized using Docker, ensuring a consistent development environment.
+
+### **Git**
+* Git is used for version control, ensuring smooth collaboration
 
 ## Prototype Overview
 
