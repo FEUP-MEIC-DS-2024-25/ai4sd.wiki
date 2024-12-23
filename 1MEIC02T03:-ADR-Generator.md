@@ -209,6 +209,44 @@ Consider having a mid-sprint checkpoint for critical tasks to identify blockers 
 
 ![image](https://github.com/user-attachments/assets/2e5d0848-9671-453c-bdd8-f9802470a112)
 
+### Sprint 3
+
+- What Went Well?
+
+3 out of 5 PBIs were successfully implemented.
+
+The team demonstrated great focus and collaboration to tackle multiple tasks from the product backlog.
+
+We made significant progress overall, addressing a variety of PBIs efficiently.
+
+- What Went Poorly?
+
+A key PBI from Sprint 2 was returned to the sprint backlog as it wasn’t completed again.
+
+The repeated PBI and a new one were not prioritized effectively, despite being critical to the project’s success.
+
+- What Can We Do to Improve?
+
+Clearly define priorities at the start of the sprint to ensure the most important PBIs get the attention they need.
+
+Allocate more resources or effort to critical PBIs to avoid delays.
+
+Conduct a mid-sprint review to reassess progress and adjust priorities if necessary.
+
+- What Ideas Do We Have?
+
+Highlight critical PBIs during sprint planning and make them the team's primary focus.
+
+Assign a dedicated team member or pair to tackle high-priority PBIs to ensure they get done.
+
+- Start of sprint 3
+
+![image](https://github.com/user-attachments/assets/66ab2261-d842-4b00-a0a6-59732bb30828)
+
+- End of sprint 3
+
+
+
 ## How to contribute
 
 To contribute to the project, you can [fork](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) our repository and then submit a pull request. You can also create an issue on GitHub (for potential errors or bugs) or request a feature that you think is necessary.
