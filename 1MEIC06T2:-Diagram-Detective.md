@@ -371,10 +371,10 @@ Manuel:
 - David - 😁
 
 Sofia:
-- Eva - 
-- Manuel - 
-- Tomás - 
-- David - 
+- Eva - 😁
+- Manuel - 😁
+- Tomás - 😁
+- David - 😁
 
 Tomás:
 - Eva - 😁
