@@ -4,11 +4,11 @@ Access AI is integrated into development processes to help developers create mor
 
 ## Vision
 
-Our product vision for the AI-powered accessibility assistant is to create an inclusive digital space where everyone can easily interact with web applications, regardless of their abilities. We believe technology should break down barriers rather than create them. Our tool will be able to bring AI into automatically identifying the various accessibility issues, suggesting fixes, and guiding a developer on best practices.
+The product vision of Access AI is to nurture a digital environment that is inclusive, where individuals of all abilities can interact with web applications without encountering friction. We believe technology should be used to lift barriers, not create them. Access AI uses the power of state-of-the-art artificial intelligence to automatically find accessibility problems, offer actionable suggestions on how to resolve those problems, and then guide best practices for inclusion.
 
-The aim is that this assistant should be user-friendly, where developers can easily implement various features of accessibility without any extra training. Clear recommendations will be granted to assure equal access to information and services for all users.
+The assistant is intuitive and user-friendly, to help developers without specialized training improve accessibility features. It guarantees equal access to information and services for all users, providing clear and actionable recommendations.
 
-Ultimately, we would like to make accessibility an integral part of user experience, contributing to the creation of a digital world where everyone feels welcome.
+In a nutshell, Access AI aims at accessibility being one of the fundamental parts of user experience design in order to make everyone feel valued and included in the digital space.
 
 ## Research
 
