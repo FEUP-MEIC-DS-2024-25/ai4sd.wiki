@@ -377,10 +377,10 @@ Sofia:
 - David - 
 
 Tomás:
-- Eva - 
-- Manuel - 
-- Sofia - 
-- David - 
+- Eva - 😁
+- Manuel - 😁
+- Sofia - 😁
+- David - 😁
 
 Eva :
 - David- 
