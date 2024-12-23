@@ -86,7 +86,7 @@ Each pull request goes under a review by two team members, excluding the origina
 
 ## How to use
 
-After completing the section **Development guide**, the user should have the extension running with the AI assistant fully operational. The following video demonstrates how to use the AccessAI assistant:
+After completing the section **Development Guide**, the user should have the extension running with the AI assistant fully operational. The following video demonstrates how to use the AccessAI assistant:
 
 https://github.com/user-attachments/assets/90a3dcf8-1ecb-4fb4-b725-a6ca4be0d3fd
 
