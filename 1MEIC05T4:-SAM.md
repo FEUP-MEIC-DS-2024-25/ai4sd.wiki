@@ -193,6 +193,28 @@ So what is SAM and how to use this AI companion? SAM is designed to provide AI-a
     * SAM in Google Cloud could not access his secret key, which must be corrected (because SAM won't do anything useful without the key)
     * Maybe we could have completed more work this sprint if we planned on doing more, because we were able to complete things relatively fast
 
+### Sprint 3
+
+#### Board at the beginning
+
+![image](https://github.com/user-attachments/assets/f4673bf4-e98d-494e-a729-003d73351180)
+
+#### Board at the end
+
+![image](https://github.com/user-attachments/assets/06d2ef28-d27d-405a-aa86-360a163e3323)
+
+Note: 'Issue Priority' was something we found rather not possible too implement reliably, since it depends on subjective tags that can't be automatically ordered, therefore we marked it as 'Not going to be implemented' and closed it.
+
+#### Retrospective
+
+ * What went well
+    * Sam is now complete! The team was able to implement everything as envisioned.
+    * Sam is also integrated with all the other superheroes!
+    * In this final sprint we managed to release a solid and complete piece of software with all the features we intended to have, ready to be used!
+   
+  * What went wrong
+    * Nothing went particularly wrong, there are always things that can be improved and more ideas of features to have, but that would be work for a non-existent next sprint!
+
 ## How to contribute
 
 We’re grateful for your interest in joining the development of SAM! This page has already provided you with an overview of the main aspects of our project. To get started, please connect with our Scrum Master, who will guide you through the process and help identify the areas where your skills can make the most impact, as there are several ways you can contribute. These may include enhancing existing options and expanding our capabilities to support additional programming languages.
