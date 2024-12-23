@@ -75,9 +75,16 @@ This is our board at the start of sprint 3:
 
 ### What Went Well
 
+The team successfully implemented the most critical features, delivering a functional product aligned with expectations.
+Members demonstrated exceptional dedication, working long hours to ensure all major tasks were completed.
+
 ### What Went Poorly
 
+Some least important tasks could not be addressed due to insufficient time for enhancements, such as adding support for uploading additional file types.
+
 ### What Could Be Improved
+
+Work distribution should be more balanced, reducing pressure on certain members.
 
 This is our board at the end of sprint 3:
 ![Sprint 3 Review](https://github.com/user-attachments/assets/d248507d-90e2-4015-8e2a-a2a2fc5bc930)
