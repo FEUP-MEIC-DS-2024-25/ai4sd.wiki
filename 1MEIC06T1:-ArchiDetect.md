@@ -82,14 +82,44 @@ Document any APIs, formats and protocols needed for development (but don't forge
 Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
+
+ArchiDetect is designed to be safe and is free of prompt injection vulnerabilities. To ensure this, we have implemented strict input validation and specified JSON schemas for communication between components. This structured approach ensures that only well-formed and expected data is processed, minimizing the risk of malicious input influencing system behavior.
 
 ## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+
+Continuous Integration/Continuous Deployment (CI/CD): Automated pipelines are configured using tools like GitHub Actions to enforce testing and quality gates before merging code.
+
+Peer Code Reviews: All code changes undergo peer review to maintain coding standards and improve design.
+
+User Feedback: Collecting user feedback during early releases (e.g., alpha/beta versions) to identify usability issues and enhance features.
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+ArchiDetect integrates with Visual Studio to provide a seamless experience. Here is a step-by-step guide for users:
+
+### Installation:
+
+Download the ArchiDetect plugin from the Visual Studio Marketplace.
+
+Install the plugin following the prompts.
+
+### Running an Analysis:
+
+Open a project in Visual Studio,
+
+<img width="720" alt="Screenshot 2024-12-23 at 15 19 16" src="https://github.com/user-attachments/assets/cc8734e6-891c-4780-ba0d-20aa5d969445" />
+<img width="720" alt="Screenshot 2024-12-23 at 15 28 35" src="https://github.com/user-attachments/assets/5549fd39-640e-4147-9bdc-862a2efff4be" />
+<img width="720" alt="Screenshot 2024-12-23 at 15 28 41" src="https://github.com/user-attachments/assets/1a336df9-6a35-4c36-9cd6-9208c9dca62c" />
+<img width="720" alt="Screenshot 2024-12-23 at 15 28 46" src="https://github.com/user-attachments/assets/bdb2c660-3b72-43e4-9a6d-f6d453ce7345" />
+
+### Click "Run Analysis."
+
+<img width="720" alt="Screenshot 2024-12-23 at 15 28 53" src="https://github.com/user-attachments/assets/6875f841-4dc5-4f5b-9890-0b5c3fffb451" />
+
+### Viewing Results:
+
+<img width="720" alt="Screenshot 2024-12-23 at 15 29 20" src="https://github.com/user-attachments/assets/f035e908-3347-4d7e-a049-f1ee47d9d4dc" />
+
 
 ## Process of Development
 
