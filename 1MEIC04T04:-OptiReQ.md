@@ -105,6 +105,18 @@ We were able to achieve the planned tasks for this sprint.
     <p align="center">Figure 5: Final Backlog in Sprint 2</p>
 </p>
 
+## Sprint 3 Retrospective  
+
+### What went well
+- **Meeting Realization**: The team continued to effectively organize meetings, allowing alignment on priorities and addressing any challenges.  
+- **Task Planning**: Tasks were well-distributed and structured, ensuring smooth progress throughout the sprint.
+
+### What went wrong 
+- **Communication Challenges**: Despite improvements, occasional gaps in communication persisted, causing minor delays in task execution.
+
+### Improvements to be made 
+- **Pair Programming**: The team still hasn’t implemented pair programming. Establishing regular sessions could improve collaboration, enhance problem-solving, and increase code quality.
+
 ##  Development guide 
 Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment.  
  
