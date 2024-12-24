@@ -87,7 +87,7 @@ Some least important tasks could not be addressed due to insufficient time for e
 Work distribution should be more balanced, reducing pressure on certain members.
 
 This is our board at the end of sprint 3:
-![Sprint 3 Review](https://github.com/user-attachments/assets/d248507d-90e2-4015-8e2a-a2a2fc5bc930)
+![Sprint 3 Review](https://github.com/user-attachments/assets/aaf66afb-b3e9-4f20-b16b-f3c1af873ef1)
 
 
 ##  Development guide
