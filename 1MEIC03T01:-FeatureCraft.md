@@ -127,6 +127,7 @@ If using docker to check API specifications use address `http://localhost:8082`.
 
 Using our assistant, FeatureCraft, is straightforward and intuitive. Start by uploading a list of project requirements into the chat interface or a .txt file. You can then engage in a conversation to refine these requirements, providing additional context about business objectives or specific needs. FeatureCraft will analyze the input, prompt engineering behind the scenes, and generate tailored feature suggestions. You can pin, edit, or remove suggestions to adapt them to your project's needs.
 
+![demo](https://github.com/user-attachments/assets/b93aa468-015a-4c49-b907-1d64cbfcb0ee)
 
 ## Contributions
 
