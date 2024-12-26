@@ -186,9 +186,6 @@ We managed to integrate our system within AI4SD's X-Men and have a complete, wor
 
 Some issues out of our control arived when trying to add secrets, so we wasted time. We also didn't finish as soon as we wanted to, which left things in the end to be slightly rushed. We also developed the new modular system for the extension of AI4SD X-Men, which couldn't be merged as early as we would've wanted since we had to handle concurrent changes from other groups from time to time.
 
-#### What do we want to do differently?
-
-
 
 ## Contributions
 
