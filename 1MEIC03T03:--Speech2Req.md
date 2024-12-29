@@ -33,9 +33,9 @@ Key domains:
 
 Routes are configured in `app.js`, which also includes *middleware* for general setup. The modular design ensures scalability, and the use of services abstracts external API and database (**Firebase**) details.
 
-### High Level Class Diagram:
+### Class Diagram:
 
-
+![high_level_class_diagram](https://github.com/user-attachments/assets/f2d81cc9-0300-4e2a-9e25-303fdc57c974)
 
 ## Architecture and design
 
