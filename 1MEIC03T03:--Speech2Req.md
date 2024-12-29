@@ -65,12 +65,24 @@ In Sprint 1, we implemented improvements on the **basic API prototype** from spr
 
 ### Sprint 2 Implementation and Impact
 
-In Sprint 2, we began migrating our local system to the **AI4SD** *superheroes* interface, with the most notable developments being related to the app's Dockerization (in order to be able to run it remotely on the server)
+In Sprint 2, we began migrating our local system to the **AI4SD** *superheroes* interface, with the most notable developments being related to the app's Dockerization (in order to be able to run it remotely on the server). Error handling was also improved, along with other
 
 Backlog after sprint 2:
 ![sprint2_1](https://github.com/user-attachments/assets/4568d385-82bb-44eb-98ca-12a868e850f7)
 ![sprint2_2](https://github.com/user-attachments/assets/93b82db6-2532-4c17-a024-15a6da1459ac)
 ![sprint2_3](https://github.com/user-attachments/assets/42b46265-66ea-4559-88ea-db898686ebee)
+
+### Sprint 3 Implementation and Impact
+
+In Sprint 3, we
+
+![Screenshot_from_2024-12-20_15-00-06](https://github.com/user-attachments/assets/3a2cd05d-1b52-4913-b64b-a507fb342460)
+![Screenshot_from_2024-12-20_15-00-17](https://github.com/user-attachments/assets/8e3603df-2845-40dc-963f-a5d656e3a38e)
+![Screenshot_from_2024-12-20_15-00-28](https://github.com/user-attachments/assets/00dce331-d348-4733-9e15-487905395e25)
+![Screenshot_from_2024-12-20_15-00-36](https://github.com/user-attachments/assets/81ea54a4-735d-4c0e-99c9-c4882d6ed419)
+![Screenshot_from_2024-12-20_15-00-43](https://github.com/user-attachments/assets/49a2665e-fee3-4814-96d9-0214c6534e83)
+![Screenshot_from_2024-12-20_15-00-53](https://github.com/user-attachments/assets/7f31b3c6-4da1-441b-b97b-b58cd0a8073a)
+![Screenshot_from_2024-12-20_15-01-01](https://github.com/user-attachments/assets/dc063f3f-589d-49e8-9159-bab41ff80aac)
 
 
 ##  Development guide
