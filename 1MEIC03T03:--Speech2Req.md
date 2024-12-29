@@ -59,6 +59,18 @@ The client imposed **no restrictions** on technology choices; all selections wer
 
 In Sprint 0, a **basic API prototype** was built with core routes and middleware. This initial setup established a scalable backend structure and validated Google AI integration, giving a clear path for future development.
 
+### Sprint 1 Implementation and Impact
+
+In Sprint 1, we implemented improvements on the **basic API prototype** from sprint 0. This included improvements on the UI, such as better user experience with better error handling, and other general AI improvements.
+
+### Sprint 2 Implementation and Impact
+
+In Sprint 2, we began migrating our local system to the **AI4SD** *superheroes* interface.
+
+![sprint2_1](https://github.com/user-attachments/assets/42b46265-66ea-4559-88ea-db898686ebee)
+![sprint2_2](https://github.com/user-attachments/assets/93b82db6-2532-4c17-a024-15a6da1459ac)
+![sprint2_3](https://github.com/user-attachments/assets/4568d385-82bb-44eb-98ca-12a868e850f7)
+
 
 ##  Development guide
 Explain what a new developer to the project should know in order to develop the system, including how to build, run and test it in a development environment. 
