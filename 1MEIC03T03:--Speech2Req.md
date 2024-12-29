@@ -65,11 +65,11 @@ In Sprint 1, we implemented improvements on the **basic API prototype** from spr
 
 ### Sprint 2 Implementation and Impact
 
-In Sprint 2, we began migrating our local system to the **AI4SD** *superheroes* interface.
+In Sprint 2, we began migrating our local system to the **AI4SD** *superheroes* interface, with the most notable developments being related to the app's Dockerization (in order to be able to run it remotely on the server)
 
-![sprint2_1](https://github.com/user-attachments/assets/42b46265-66ea-4559-88ea-db898686ebee)
+![sprint2_3](https://github.com/user-attachments/assets/42b46265-66ea-4559-88ea-db898686ebee)
 ![sprint2_2](https://github.com/user-attachments/assets/93b82db6-2532-4c17-a024-15a6da1459ac)
-![sprint2_3](https://github.com/user-attachments/assets/4568d385-82bb-44eb-98ca-12a868e850f7)
+![sprint2_1](https://github.com/user-attachments/assets/4568d385-82bb-44eb-98ca-12a868e850f7)
 
 
 ##  Development guide
