@@ -24,8 +24,18 @@ Listed here below are some similar tools and projects that we found during our r
 > A real AI-based tool that helps automate requirements analysis. It uses NLP to extract and structure requirements from documents and stakeholder communications. It offers strong pros such as the automation of requirements gathering from text and support of documentation processing. On the other hand, NLP models might struggle with complex or ambiguous language. While Speech2Req can't simply ignore the limitations of NLP, we have in mind different strategies to work around this. For instance, the mode, upon detection of ambiguous language, could prompt the stakeholder to confirm their intent.
 
 ## Domain Analysis
+The frontend is a **Node.js** application using the **Express.js** framework, focusing on two main domains: managing chat interactions and integrating with the **Google Generative AI API** (referred to as `Gemini` in the code). The code follows a simplified *MVC* (Model-View-Controller) pattern, with controllers handling route logic and services encapsulating business logic.
 
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
+Key domains:
+
+- Chat: Covers managing chat interactions, such as sending, retrieving messages, and listing histories. This logic is centralized in `chatService.js`, with dedicated routes in `chatRoutes.js` and a specific controller (`chatController.js`).
+- Gemini: Handles communication with the generative AI API to process prompts and return responses. This is encapsulated in `geminiService.js` and accessed through `geminiController.js`.
+
+Routes are configured in `app.js`, which also includes *middleware* for general setup. The modular design ensures scalability, and the use of services abstracts external API and database (**Firebase**) details.
+
+### High Level Class Diagram:
+
+
 
 ## Architecture and design
 
