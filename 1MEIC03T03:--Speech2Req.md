@@ -44,6 +44,8 @@ Describe the architecture and design of the tool. Use component/deployment diagr
 Be clear about what is the current architecture/design and what is the one you envision in the future, in case they are different. 
 Identify main risks and justify the most important choices to show the soundness of the architecture and design that you have implemented or plan to implement.
 
+----- missing diagrams do this tomororw ----
+
 ## Technologies
 
 ### Backend
