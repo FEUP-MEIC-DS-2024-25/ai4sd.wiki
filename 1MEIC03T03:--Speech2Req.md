@@ -101,7 +101,7 @@ Describe which tools are used for quality assurance and link to relevant resourc
 
 ## How to use
 
-Explain how to use your tool from an user standpoint. This can include short videos, screenshots, or API documentation, depending on what makes sense for your particular software and target users. If needed, link to external resources or additional markdown files with further details (please add them to this wiki).
+Any user with access to the *superhero frontend* can use our application. It's as simple as selecting *Speech2Req* from the sidebar and sending a prompt, either via text or speech. This prompt can even be something as simple as "I want to build a game". The system will then reply with relevant questions, such as "Is it a mobile or desktop game?", "Will it include 2D or 3D graphics?", and so on. This is obviously an extreme example, used to demonstrate how our system can help with the *elicitation* process or requirement engineering, and in a real context, the user would give a more specific/specialized prompt, which would make the process less cumbersome and more efficient. The user can then choose to export the generated requirements in different formats. Conversations with this chat bot are also stored in a database, meaning logged in users can continue their work throughout multiple sessions.
 
 ## How to contribute
 
