@@ -74,7 +74,8 @@ Backlog after sprint 2:
 
 ### Sprint 3 Implementation and Impact
 
-In Sprint 3, we
+In Sprint 3, our main focus was to complete the integration with the *superhero* interface. Our application now runs on the cloud, with new code updates being pushed directly to the server and new images built remotely. 
+Our team performed a lot of work on the global project, such as important optimizations for the pipeline's build process, and also in the *docker secrets* implementation. In this sprint we also performed further work on the *frontend*, and integrated *firebase* in our *backend*, allowing for persistent user chats. The chats themselves were also improved, now with the ability to utilize context from previous messages. Finally, we also implemented our key functionality of speech to text conversion, allowing for a hands free experience.
 
 ![Screenshot_from_2024-12-20_15-00-06](https://github.com/user-attachments/assets/3a2cd05d-1b52-4913-b64b-a507fb342460)
 ![Screenshot_from_2024-12-20_15-00-17](https://github.com/user-attachments/assets/8e3603df-2845-40dc-963f-a5d656e3a38e)
