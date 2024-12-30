@@ -94,10 +94,7 @@ Document any APIs, formats and protocols needed for development (but don't forge
 Describe coding conventions and other guidelines adopted by the team(s).
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
-
-## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+The project faces potential security vulnerabilities such as injection attacks, cross-site scripting (XSS), and cross-site request forgery (CSRF). To mitigate these risks, we employed input validation, escaping techniques, and content security policies. Authentication and authorization flaws are addressed through role-based access control (RBAC) and secure token management. Sensitive data exposure is minimized using encryption and environment variables, while dependency vulnerabilities are managed through regular updates and audits. Docker configurations follow best practices like using non-root users and minimal base images. Rate limiting and payload size checks prevent denial-of-service attacks, ensuring a robust, secure application infrastructure.
 
 ## How to use
 
