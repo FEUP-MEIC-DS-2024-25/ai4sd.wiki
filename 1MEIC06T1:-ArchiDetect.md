@@ -100,7 +100,6 @@ Install the plugin following the prompts.
 
 Open a project in Visual Studio,
 
-<img width="720" alt="Screenshot 2024-12-23 at 15 19 16" src="https://github.com/user-attachments/assets/cc8734e6-891c-4780-ba0d-20aa5d969445" />
 <img width="720" alt="Screenshot 2024-12-23 at 15 28 35" src="https://github.com/user-attachments/assets/5549fd39-640e-4147-9bdc-862a2efff4be" />
 <img width="720" alt="Screenshot 2024-12-23 at 15 28 41" src="https://github.com/user-attachments/assets/1a336df9-6a35-4c36-9cd6-9208c9dca62c" />
 <img width="720" alt="Screenshot 2024-12-23 at 15 28 46" src="https://github.com/user-attachments/assets/bdb2c660-3b72-43e4-9a6d-f6d453ce7345" />
