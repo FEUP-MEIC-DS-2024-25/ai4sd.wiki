@@ -7,13 +7,11 @@ The primary goal of this product is to develop an analysis tool that assesses th
 * [Domain Analysis](#domain-analysis)
 * [Architecture and design](#architecture-and-design)
 * [Technologies](#technologies)
-* [Development guide](#development-guide)
 * [Security concerns](#security-concerns)
 * [Quality assurance](#quality-assurance)
 * [How to use](#how-to-use)
 * [Process of Development](#process-of-development)
 * [Happiness Metrics](#happiness-metrics)
-* [How to contribute](#how-to-contribute)
 * [Contributions](#contributions)
 
 ## Vision
@@ -70,16 +68,11 @@ Moreover, the user will also be able to select which data is to be fed to the LL
 
 ## Technologies
 
-Identify the main technologies, languages and frameworks used. Clearly identify which ones were restrictions imposed by the client and which were your own choices. Justify your choices and explain in your own words the motivation for the restrictions of your client.
+Our tool was developed using Python and Django for the backend.
 
-Explain the prototype or base implementation that you have implemented in Sprint 0, and how that has informed the rest of the development.
+The client gave us total control over which language and technologies to use, as long as the tool could be integrated in the AI4SD context, either as a web app or a Visual Studio extension. We decided on the latter, because we thought the user experience would be more seamless this way, having the tool's analysis right beside the codebase.
 
-##  Development guide
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
-
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
-
-Describe coding conventions and other guidelines adopted by the team(s).
+During the development of the prototype in Sprint 0, we decided to build a web based tool, After some objective changes within the project, we modified our tool to be an extension.
 
 ## Security concerns
 
@@ -177,12 +170,6 @@ Here we have a table representing the level of happiness between team members in
 We use 🤠 as the best possible evaluation!
 
 ![metrics](https://github.com/user-attachments/assets/562aaa35-e6aa-4622-b38b-8c36b05a2f6e)
-
-## How to contribute
-
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
 ## Contributions
 
