@@ -96,7 +96,7 @@ Acceptance tests will be carried out to ensure that SPARK meets the requirements
 
 Here's a short demonstration of what SPARK is already capable of and our work during this project:
 
-![Design sem nome](https://github.com/user-attachments/assets/9b005129-739e-439c-97af-cee19cee8203)
+![Design sem nome](https://github.com/user-attachments/assets/346f7ad0-8fee-4247-be9e-dd7cdcadeeb0)
 
 ## Sprint Retrospectives 
 
