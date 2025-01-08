@@ -92,14 +92,9 @@ Acceptance tests will be carried out to ensure that SPARK meets the requirements
 * With the Miro API, it takes the information from the PB tasks and creates sticky notes in the Miro Product Backlog. 
 * Also with the Miro API, create the tags that were on GitHub in the Miro tasks. 
 * Changes Miro's tasks from the Product Backlog to the Iteration Backlog based on what the Gemini API has provided and is receptive to changes from the user.
-* Exports the Miro information from the tasks in the Iteration Backlog.
+* Exports the Miro information from the tasks in the Iteration Backlog and change the tasks on GitHub based on the information exported from Miro.
 
-### What's still missing?
-* At the moment it is not yet possible to create the Miro Board template.
-* We were unable to change the tasks on GitHub based on the information exported from Miro.
-* The frontend is not yet developed ;
-
-Here's a short demonstration of what SPARK is already capable of and our work until the end of Sprint 1:
+Here's a short demonstration of what SPARK is already capable of and our work during this project:
 
 ![Design sem nome](https://github.com/user-attachments/assets/9b005129-739e-439c-97af-cee19cee8203)
 
@@ -125,6 +120,14 @@ For Sprint 2 we aim to start developing the overall: AI4SD project with a focus 
 At the end of Sprint 2, SPARK is already fully functional in terms of features, but in this sprint we were unable to implement the frontend.
 
 During this sprint, the team suffered a few setbacks, with a member leaving, which made work a little difficult during this period, but quickly, after a conversation, we came up with a strategic plan to get back to good work.
+
+### Sprint 3
+At the end of Sprint 3 and our overall project, we've managed to cover all the basic pillars for the success of our assistant: SPARK.
+All the items that were initially in the product backlog were successfully executed, with the exception of one which, if you look at it now, was too ambitious and didn't fit in with the time and resources we had available.
+The development of SPARK was very enriching, not only in terms of knowledge but also in terms of knowing how to work in an agile team.
+The whole project was marked by excellent teamwork, dynamism and open, efficient communication. 
+
+You can check out SPARK's features in the Current State Overview section
 
 ## Contributions
 This work was carried out equally by all members.
