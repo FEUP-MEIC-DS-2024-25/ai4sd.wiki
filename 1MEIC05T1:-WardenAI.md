@@ -10,14 +10,6 @@ The aim of the tool is to point out vulnerabilities induced by the user's code. 
 
 In essence, this VS Code extension aims to help developers address security risks early in the software development process. Being the team's aim that the tool provides real-time feedback on potential vulnerabilities, it serves as a proactive assistant for writing secure code, supporting developers in creating resilient software with security built-in from the start.
 
-## Research
-
-Survey of similar projects and analysis of their pros and cons when compared to the product to be developed.
-
-## Domain Analysis
-
-Include high-level class diagram with key domain concepts. Complement this diagram with other high-level diagrams has appropriate (activity, sequence, etc.).
-
 ## Architecture and design
 
 The prototype is able to generate a vulnerabilities report on one file with code in any language.
@@ -90,7 +82,7 @@ You can edit its source code under ```src/```.
 
 You can just build and run it as a normal Docker service.
 
-### Webapp (frontend)
+### Webapp
 
 The code for a webapp providing a web UI access to the assistant (along with many other tools) is under ```avengers/frontend/webapp```.
 
@@ -99,6 +91,10 @@ From there, install the necessary dependencies with ```npm install```.
 You can edit the source code under ```src/app```. Pay special attention to `assistants/wardenAI`: it defines the actual page that will serve as the web UI to interact with the tool, as well as implementing the actual interaction with the tool's backend API.
 
 Run `docker compose up [-d]` to start the frontend.
+
+### VS Code extension
+
+The code for the VS Code frontend is under `x-men/ai4sd`. Install dependencies using `npm install` and you can start editing the code for the WardenAI interaction and UI under `src/superheroes/warden_ai`.
 
 ## Security concerns
 
