@@ -80,11 +80,23 @@ It is worth highlighting that the prototype is containerized, which already cont
 
 ##  Development guide
 
-Explain what a new developer to the project should know in order to develop the system, including who to build, run and test it in a development environment. 
+Clone the [ai4sd](https://github.com/FEUP-MEIC-DS-2024-25/ai4sd) repository.
 
-Document any APIs, formats and protocols needed for development (but don't forget that public APIs should also be accessible from the "How to use" above).
+### Assistant service (backend)
 
-Describe coding conventions and other guidelines adopted by the team(s).
+The code for the assistant containerized service is under ```superheroes/superhero-05-01```.
+
+You can edit its source code under ```src/```.
+
+You can just build and run it as a normal Docker service.
+
+### Webapp (frontend)
+
+The code for a webapp providing a UI access to the assistant (along with many other tools) is under ```avengers/frontend/webapp```.
+
+From there, install the necessary dependencies with ```npm install```.
+
+You can edit the source code under ```src/app```
 
 ## Security concerns
 Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
