@@ -92,29 +92,25 @@ You can just build and run it as a normal Docker service.
 
 ### Webapp (frontend)
 
-The code for a webapp providing a UI access to the assistant (along with many other tools) is under ```avengers/frontend/webapp```.
+The code for a webapp providing a web UI access to the assistant (along with many other tools) is under ```avengers/frontend/webapp```.
 
 From there, install the necessary dependencies with ```npm install```.
 
-You can edit the source code under ```src/app```
+You can edit the source code under ```src/app```. Pay special attention to `assistants/wardenAI`: it defines the actual page that will serve as the web UI to interact with the tool, as well as implementing the actual interaction with the tool's backend API.
+
+Run `docker compose up [-d]` to start the frontend.
 
 ## Security concerns
-Identify potential security vulnerabilities classes and explain what the team has done to mitigate them.
 
-## Quality assurance
-Describe which tools are used for quality assurance and link to relevant resources. Namely, provide access to reports for coverage and mutation analysis, static analysis, and other tools that may be used for QA.
+Given that the tool relies on Google's Gemini service, all the data that serves as the tool's input is sent to Gemini. For this reason, a privacy concern arises, since any information provided by the user is further processed by Gemini in ways that the team does not have any control over.
+
+The API for the tool's backend does not natively support HTTPS. However, the in the ai4sd integration/deployment pipeline makes the service run on Google Cloud Platform, which actually makes it available via HTTPS.
 
 ## How to use
 
 You can access the web app interface via http://104.155.4.93/assistants/wardenAI
 
 You can also try the assistant's API via its OpenAPI specification tool on https://superhero-05-01-150699885662.europe-west1.run.app/docs
-
-## How to contribute
-
-Explain what a new developer should know in order to develop the tool, including how to build, run and test it in a development environment. 
-
-Defer technical details to the technical documentation below, which should include information and decisions on architectural, design and technical aspects of the tool.
 
 ---
 
